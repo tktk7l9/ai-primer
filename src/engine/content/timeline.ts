@@ -46,9 +46,7 @@ export interface TimelineEvent {
 // entries — gymnastics judging support 2019 and its extension to all apparatus 2023, FIFA's semi-automated offside 2022, the
 // J.League's 3D offside lines and Wimbledon's AI commentary 2023, the online abuse study 2024, and MLB's ABS Challenge 2025 — also
 // added on 2026-10-13; the AI-and-nature entries — Google's humpback whale call detector 2018, AI Bird and NOAA's humpback song
-// study 2021, the NACS-J and Nikon camera-trap app 2022, and the new Perch release 2025 — also added on 2026-10-13;
-// the November and December 2026 model releases — Claude Fable 5.2, Gemini 4 Carbon, GPT-6.2, GPT-6.3 Astra, Gemini Helium
-// and Claude Opus/Sonnet 5.6 — added on 2026-12-21 from the vendors' own pages).
+// study 2021, the NACS-J and Nikon camera-trap app 2022, and the new Perch release 2025 — also added on 2026-10-13).
 export const TIMELINE: readonly TimelineEvent[] = [
   {
     id: "1950-turing-test",
@@ -2467,24 +2465,22 @@ export const TIMELINE: readonly TimelineEvent[] = [
     precision: "day",
     title: { ja: "Claude Fable 5.2 / Mythos 5.2発表", en: "Claude Fable 5.2 and Mythos 5.2 Announced" },
     summary: {
-      ja: "AnthropicがFable 5.2を一般提供。最も難しい技術的な課題に向けたモデルとし、コーディング・金融・科学で新しい水準を示すとした。同時に発表したMythos 5.2は、審査を通ったサイバーセキュリティ・生命科学の利用者に限って提供される。",
-      en: "Anthropic made Fable 5.2 generally available, describing it as a model for the hardest technical challenges that sets a new bar in coding, finance and the sciences. Mythos 5.2, announced alongside it, is limited to vetted cybersecurity and life-sciences users.",
+      ja: "AnthropicがFable 5.1の後継となるFable 5.2を、APIと主要クラウドで一般提供した。Mythos 5.2は5.1と同じく一般提供せず、審査を通ったサイバーセキュリティと生命科学の組織に限って提供する。",
+      en: "Anthropic made Fable 5.2, the successor to Fable 5.1, generally available through its API and the major clouds. As with 5.1, Mythos 5.2 is not generally available and goes only to vetted cybersecurity and life-sciences organizations.",
     },
-    sources: [
-      { label: "Anthropic: Introducing Claude Fable 5.2 and Claude Mythos 5.2", url: "https://www.anthropic.com/claude-fable-and-mythos-5-2" },
-    ],
+    sources: [{ label: "Anthropic: Introducing Claude Fable 5.2 and Claude Mythos 5.2", url: "https://www.anthropic.com/claude-fable-and-mythos-5-2" }],
   },
   {
     id: "2026-gemini-4-carbon",
     date: "2026-11-10",
     precision: "day",
-    title: { ja: "Gemini 4 Carbon公開", en: "Gemini 4 Carbon Released" },
+    title: { ja: "Gemini 4 Carbonの提供開始", en: "Gemini 4 Carbon Becomes Available" },
     summary: {
-      ja: "GoogleがGemini 4 Carbonを開発者・企業・消費者向けに公開。同社が最も強力とするモデルで、トークンを多く使う難しい作業向けとし、通常の開発や知的作業にはArgonを勧めた。APIは有料の開発者と企業向けに、GeminiアプリはGoogle AI Ultraの契約者から提供を始めた。",
-      en: "Google made Gemini 4 Carbon available to developers, enterprises, scientists and consumers. It calls Carbon its strongest model, built for harder tasks that use more tokens, while recommending Argon for most software engineering and knowledge work. The API opened to paying developers and enterprises, and the Gemini app rolled it out to Google AI Ultra subscribers first.",
+      ja: "GoogleがGemini 4世代の最も高性能なモデルCarbonを、有料のAPIとGoogle AI Ultraの利用者向けに提供し始めた。多くの開発や知的作業にはArgonを勧めつつ、Carbonは複雑なコーディングや研究のように、より多く考えて確かめる作業に向けるとした。",
+      en: "Google began offering Gemini 4 Carbon, the most capable model of the Gemini 4 generation, through its paid API and to Google AI Ultra subscribers. It still recommends Argon for most software and knowledge work, positioning Carbon for harder tasks such as complex coding and research that spend more effort reasoning and checking.",
     },
     sources: [
-      { label: "Google: Gemini 4 Carbon is now available", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/" },
+      { label: "Google: Gemini 4 Carbon is now available（2026-11-10）", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/" },
     ],
   },
   {
@@ -2502,17 +2498,51 @@ export const TIMELINE: readonly TimelineEvent[] = [
     ],
   },
   {
+    id: "2026-cursor-grok-build",
+    date: "2026-11-30",
+    precision: "day",
+    title: { ja: "CursorがGrok Buildに改称", en: "Cursor Renamed Grok Build" },
+    summary: {
+      ja: "8月にSpaceXが開発元のAnysphereを買収したAIエディタCursorが、SpaceXSIのコーディング製品とまとめられてGrok Buildに改称された。OpenAIは買収後にモデルの提供を打ち切る方針を示していたが、12月2日にSpaceXと新たに合意し、Grok BuildでOpenAIのモデルを使い続けられることになった。",
+      en: "Cursor, the AI editor whose maker Anysphere SpaceX had acquired in August, was merged with SpaceXSI's coding products and renamed Grok Build. OpenAI had said it would stop supplying its models after the acquisition, but on December 2 it reached a new agreement with SpaceX that keeps OpenAI models available in Grok Build.",
+    },
+    sources: [
+      { label: "Grok: Cursor is now Grok Build（2026-11-30）", url: "https://grok.com/news/cursor-is-now-grok-build" },
+      { label: "OpenAI: Our decision on Cursor following its acquisition by SpaceX", url: "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/" },
+      { label: "Wikipedia: Cursor (company)", url: "https://en.wikipedia.org/wiki/Cursor_(company)" },
+    ],
+  },
+  {
     id: "2026-gpt-6-3-astra",
     date: "2026-12-11",
     precision: "day",
     title: { ja: "GPT-6.3 Astra公開", en: "GPT-6.3 Astra Released" },
     summary: {
-      ja: "OpenAIがGPT-6.3 AstraをResponses APIとChat Completionsで公開。複雑な推論とコーディング、最も難しいプロジェクトに向けた最上位モデルと位置づける。",
-      en: "OpenAI released GPT-6.3 Astra in the Responses API and Chat Completions, positioning it as its flagship for complex reasoning, coding and the hardest projects.",
+      ja: "OpenAIが最上位モデルGPT-6.3 Astraを、ChatGPT・Codex・APIで公開した。11月17日に出たGPT-6.2 Astra / Solに続くもので、音声と動画を直接読み取れるようになり、長い作業を続けて進めるモードも加わった。",
+      en: "OpenAI released GPT-6.3 Astra, its top model, in ChatGPT, Codex and the API. It follows GPT-6.2 Astra and Sol from November 17, reads audio and video directly, and adds a mode for keeping long tasks going.",
     },
     sources: [
+      { label: "OpenAI: Introducing GPT-6.3 Astra", url: "https://openai.com/index/introducing-gpt-6-3-astra/" },
       { label: "OpenAI API: Changelog", url: "https://developers.openai.com/api/docs/changelog" },
-      { label: "OpenAI Docs: Models", url: "https://developers.openai.com/api/docs/models" },
+    ],
+  },
+  {
+    id: "2026-digital-agency-ai-driven-development",
+    date: "2026-12-17",
+    precision: "day",
+    title: {
+      ja: "デジタル庁が「AI駆動開発実践ガイドブック」を公表",
+      en: "Japan's Digital Agency Publishes a Guidebook on AI-Driven Development",
+    },
+    summary: {
+      ja: "デジタル庁が、AIを使って政府の情報システムを開発するための指針をデジタル社会推進標準ガイドライン（DS-930）として公表した。開発作業の多くをAIに任せても、判断と責任は人が負うという考え方で、AIに入力してよい情報や役割分担のルール、工程ごとのプロンプト例、チェックリストをまとめている。",
+      en: "Japan's Digital Agency published guidance on using AI to build government information systems as one of its standard guidelines (DS-930). Its premise is that AI may do much of the development work while people keep the judgment and the responsibility, and it sets out rules on what may be given to AI and who does what, prompt examples for each phase, and checklists.",
+    },
+    sources: [
+      {
+        label: "デジタル庁: 「AI駆動開発実践ガイドブック」を公表します（2026-12-17）",
+        url: "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+      },
     ],
   },
   {

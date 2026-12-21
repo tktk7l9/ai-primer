@@ -65,9 +65,13 @@ export const MODELS: readonly ModelEntry[] = [
     officialUrl: "https://deepmind.google/models/gemini/",
     sources: [
       { label: "Google DeepMind: Gemini", url: "https://deepmind.google/models/gemini/" },
-      { label: "Google: Gemini 4 Argon is now available for everyone", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/" },
+      { label: "Google: Gemini 4 Carbon is now available", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/" },
+      {
+        label: "Google Workspace: Introducing the Gemini agent and minis in Google Workspace",
+        url: "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      },
     ],
-    lastVerified: "2026-11-02",
+    lastVerified: "2026-12-21",
   },
   {
     id: "grok",
@@ -130,7 +134,7 @@ export const MODELS: readonly ModelEntry[] = [
       { label: "GitHub: Copilot", url: "https://github.com/features/copilot/" },
       { label: "GitHub Docs: Plans for GitHub Copilot", url: "https://docs.github.com/en/copilot/get-started/plans" },
     ],
-    lastVerified: "2026-11-02",
+    lastVerified: "2026-12-21",
   },
   {
     id: "claude-code",
@@ -162,22 +166,22 @@ export const MODELS: readonly ModelEntry[] = [
       { label: "ChatGPT Learn: Codex CLI", url: "https://learn.chatgpt.com/docs/codex/cli" },
       { label: "ChatGPT Learn: Pricing", url: "https://learn.chatgpt.com/docs/pricing" },
     ],
-    lastVerified: "2026-11-02",
+    lastVerified: "2026-12-21",
   },
   {
     id: "grok-build",
-    vendor: "SpaceXSI",
-    name: "Grok Build",
+    vendor: "SpaceXSI (formerly Cursor / Anysphere)",
+    name: "Grok Build (formerly Cursor)",
     kind: "coding",
     strengths: {
-      ja: "旧Cursor。AIエージェントでの開発を前提に設計されたエディタで、2026年11月にSpaceXSIのAIコーディング製品と統合されて名前が変わった。Grokに加えて他社のモデルも使える。",
-      en: "Formerly Cursor. A code editor designed from the ground up for agentic development, renamed in November 2026 when it was merged with SpaceXSI's AI coding products. Works with Grok and with models from other providers.",
+      ja: "AIエージェントでの開発を前提に設計されたエディタ（2026年11月にCursorから改称）。複数社のモデルをタスクに応じて選べ、クラウドのエージェントに作業を任せられる。",
+      en: "An editor designed from the ground up for agentic development (renamed from Cursor in November 2026). Choose models across providers per task, and hand work to cloud agents.",
     },
     freeTier: true,
     officialUrl: "https://grok.com/product/build",
     sources: [
-      { label: "Grok: Cursor is now Grok Build", url: "https://grok.com/news/cursor-is-now-grok-build" },
-      { label: "Grok Build", url: "https://grok.com/product/build" },
+      { label: "Grok: Grok Build", url: "https://grok.com/product/build" },
+      { label: "Grok: Cursor is now Grok Build（2026-11-30）", url: "https://grok.com/news/cursor-is-now-grok-build" },
       { label: "Grok: Pricing", url: "https://grok.com/pricing" },
     ],
     lastVerified: "2026-12-21",
@@ -222,7 +226,7 @@ export const MODELS: readonly ModelEntry[] = [
       { label: "OpenAI Docs: Image generation", url: "https://developers.openai.com/api/docs/guides/image-generation" },
       { label: "OpenAI Docs: Deprecations", url: "https://developers.openai.com/api/docs/deprecations" },
     ],
-    lastVerified: "2026-11-02",
+    lastVerified: "2026-12-21",
   },
   {
     id: "stable-diffusion",
@@ -257,7 +261,7 @@ export const MODELS: readonly ModelEntry[] = [
       { label: "Runway: Introducing Runway Gen-4.5", url: "https://runway.com/research/introducing-runway-gen-4.5" },
       { label: "Runway: Pricing", url: "https://runway.com/pricing" },
     ],
-    lastVerified: "2026-11-02",
+    lastVerified: "2026-12-21",
   },
   {
     id: "veo",
@@ -285,7 +289,7 @@ export const MODELS: readonly ModelEntry[] = [
     freeTier: true,
     officialUrl: "https://suno.com/",
     sources: [{ label: "Suno", url: "https://suno.com/" }],
-    lastVerified: "2026-11-02",
+    lastVerified: "2026-12-21",
   },
   {
     id: "elevenlabs",

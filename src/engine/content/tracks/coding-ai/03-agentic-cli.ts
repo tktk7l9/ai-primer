@@ -39,7 +39,7 @@ export const agenticCli: Lesson = {
 
 Tools built on the same idea include OpenAI's **Codex** (an agent available as a CLI, an IDE extension, in the cloud, and from the ChatGPT apps), **GitHub Copilot CLI**, Google's **Antigravity CLI**, and SpaceXSI's **Grok Build**.
 
-Agentic CLI tools like this overlap in role with GitHub Copilot's agent mode and AI editors like Grok Build, formerly Cursor (next lesson), but they share a common premise: **working from the terminal, across the whole codebase.**`,
+Agentic CLI tools like this overlap in role with GitHub Copilot's agent mode and AI editors like Grok Build (formerly Cursor; next lesson), but they share a common premise: **working from the terminal, across the whole codebase.**`,
   },
   quiz: [
     {
