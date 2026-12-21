@@ -86,9 +86,9 @@ export const MODELS: readonly ModelEntry[] = [
     officialUrl: "https://grok.com/product/grok",
     sources: [
       { label: "SpaceXSI: Grok", url: "https://grok.com/product/grok" },
-      { label: "SpaceXSI Docs: Welcome to Grok", url: "https://docs.x.ai/grok/overview" },
-      { label: "SpaceXSI Docs: X Search", url: "https://docs.x.ai/developers/tools/x-search" },
-      { label: "SpaceXSI Docs: Release notes", url: "https://docs.x.ai/developers/release-notes" },
+      { label: "SpaceXSI Docs: Welcome to Grok", url: "https://docs.grok.com/grok/overview" },
+      { label: "SpaceXSI Docs: X Search", url: "https://docs.grok.com/developers/tools/x-search" },
+      { label: "SpaceXSI Docs: Release notes", url: "https://docs.grok.com/developers/release-notes" },
     ],
     lastVerified: "2026-12-21",
   },
@@ -117,7 +117,7 @@ export const MODELS: readonly ModelEntry[] = [
         url: "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
       },
     ],
-    lastVerified: "2026-10-20",
+    lastVerified: "2026-12-21",
   },
   {
     id: "github-copilot",
@@ -142,8 +142,8 @@ export const MODELS: readonly ModelEntry[] = [
     name: "Claude Code",
     kind: "coding",
     strengths: {
-      ja: "ターミナル起点でコードベース全体を理解し、横断的に作業するエージェント型CLI。",
-      en: "A terminal-first agentic CLI that understands and works across an entire codebase.",
+      ja: "コードベース全体を理解し、横断的に作業するエージェント型のコーディングツール。ターミナル・IDE・デスクトップアプリ・ブラウザから使える。",
+      en: "An agentic coding tool that understands and works across an entire codebase, available in the terminal, IDEs, a desktop app and the browser.",
     },
     freeTier: false,
     officialUrl: "https://claude.com/product/claude-code",
@@ -209,7 +209,7 @@ export const MODELS: readonly ModelEntry[] = [
       },
       { label: "Midjourney Docs: Video", url: "https://docs.midjourney.com/hc/en-us/articles/37460773864589-Video" },
     ],
-    lastVerified: "2026-10-20",
+    lastVerified: "2026-12-21",
   },
   {
     id: "gpt-image",

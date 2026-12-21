@@ -65,7 +65,7 @@ Agentic CLI tools like this overlap in role with GitHub Copilot's agent mode and
     { label: "ChatGPT Learn: Overview (Codex surfaces)", url: "https://learn.chatgpt.com/docs" },
     { label: "ChatGPT Learn: Codex CLI", url: "https://learn.chatgpt.com/docs/codex/cli" },
     { label: "Google Antigravity", url: "https://antigravity.google/" },
-    { label: "SpaceXSI Docs: Grok Build", url: "https://docs.x.ai/build/overview" },
+    { label: "SpaceXSI Docs: Grok Build", url: "https://docs.grok.com/build/overview" },
     { label: "Claude Code Docs: Overview", url: "https://code.claude.com/docs/en/overview" },
   ],
   lastVerified: "2026-11-02",

@@ -2191,9 +2191,9 @@ export const TIMELINE: readonly TimelineEvent[] = [
       en: "SpaceX announced it had acquired xAI, the maker of Grok, which has framed its mission as \"understanding the universe.\" That July the company was renamed SpaceXAI, and in October it took the name SpaceX Super Intelligence (SpaceXSI).",
     },
     sources: [
-      { label: "xAI: xAI joins SpaceX", url: "https://x.ai/news/xai-joins-spacex" },
+      { label: "SpaceXSI: xAI joins SpaceX", url: "https://spacexsi.com/news/xai-joins-spacex" },
       { label: "Wikipedia: SpaceXAI", url: "https://en.wikipedia.org/wiki/SpaceXAI" },
-      { label: "SpaceXSI Docs: Welcome to Grok", url: "https://docs.x.ai/grok/overview" },
+      { label: "SpaceXSI Docs: Welcome to Grok", url: "https://docs.grok.com/grok/overview" },
     ],
   },
   {
@@ -2484,6 +2484,20 @@ export const TIMELINE: readonly TimelineEvent[] = [
     ],
   },
   {
+    id: "2026-gpt-6-2",
+    date: "2026-11-17",
+    precision: "day",
+    title: { ja: "GPT-6.2 Astra / Sol公開", en: "GPT-6.2 Astra and Sol Released" },
+    summary: {
+      ja: "OpenAIがGPT-6.2 AstraとGPT-6.2 SolをAPIで公開。Solは、コーディングから大規模なエージェントの運用までの日常の仕事に向けた標準モデルと位置づけられている。",
+      en: "OpenAI released GPT-6.2 Astra and GPT-6.2 Sol in the API. Sol is positioned as the go-to model for everyday work, from coding to running agents at scale.",
+    },
+    sources: [
+      { label: "OpenAI API: Changelog", url: "https://developers.openai.com/api/docs/changelog" },
+      { label: "OpenAI Docs: Models", url: "https://developers.openai.com/api/docs/models" },
+    ],
+  },
+  {
     id: "2026-cursor-grok-build",
     date: "2026-11-30",
     precision: "day",
@@ -2529,6 +2543,32 @@ export const TIMELINE: readonly TimelineEvent[] = [
         label: "デジタル庁: 「AI駆動開発実践ガイドブック」を公表します（2026-12-17）",
         url: "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
       },
+    ],
+  },
+  {
+    id: "2026-gemini-helium",
+    date: "2026-12-18",
+    precision: "day",
+    title: { ja: "Gemini Helium公開", en: "Gemini Helium Released" },
+    summary: {
+      ja: "GoogleがGemini Heliumを公開。大量の処理を速く効率よくこなす用途に向けたモデルで、Gemini API・Google AI Studio・Geminiアプリ（無料の利用者には内容に応じた自動選択で）などで提供を始め、Geminiのエージェントの既定モデルにした。",
+      en: "Google released Gemini Helium, a model for high-volume work with speed and efficiency. It began rolling out in the Gemini API, Google AI Studio and the Gemini app (for free users through automatic model selection when it fits the prompt), and became the default for the Gemini agent.",
+    },
+    sources: [
+      { label: "Google: Introducing Gemini Helium", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" },
+    ],
+  },
+  {
+    id: "2026-claude-opus-sonnet-5-6",
+    date: "2026-12-21",
+    precision: "day",
+    title: { ja: "Claude Opus 5.6 / Sonnet 5.6発表", en: "Claude Opus 5.6 and Sonnet 5.6 Announced" },
+    summary: {
+      ja: "AnthropicがClaude Opus 5.6とSonnet 5.6を発表。コーディング・分析・デザイン向けの2つのモデルとし、危険性の高い分野での安全策を強めたとした。Claudeアプリでは有料プラン全体で使え、無料プランの既定はSonnet 5.6になった。",
+      en: "Anthropic announced Claude Opus 5.6 and Sonnet 5.6, two models for coding, analysis and design with strong safeguards in high-risk areas. Both are on all paid plans in the Claude apps, and Sonnet 5.6 became the default for free users.",
+    },
+    sources: [
+      { label: "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6", url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" },
     ],
   },
 ];
