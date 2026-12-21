@@ -50,7 +50,7 @@ export const MODELS: readonly ModelEntry[] = [
     sources: [
       { label: "Anthropic: Models overview", url: "https://platform.claude.com/docs/en/about-claude/models/overview" },
     ],
-    lastVerified: "2026-11-02",
+    lastVerified: "2026-12-21",
   },
   {
     id: "gemini",
@@ -79,14 +79,14 @@ export const MODELS: readonly ModelEntry[] = [
       en: "Real-time access to posts on X (formerly Twitter), making it strong on fast-moving, current topics.",
     },
     freeTier: true,
-    officialUrl: "https://x.ai/grok",
+    officialUrl: "https://grok.com/product/grok",
     sources: [
-      { label: "SpaceXSI: Grok", url: "https://x.ai/grok" },
-      { label: "SpaceXSI Docs: Welcome to Grok", url: "https://docs.x.ai/grok/overview" },
-      { label: "SpaceXSI Docs: X Search", url: "https://docs.x.ai/developers/tools/x-search" },
-      { label: "SpaceXSI Docs: Release notes", url: "https://docs.x.ai/developers/release-notes" },
+      { label: "SpaceXSI: Grok", url: "https://grok.com/product/grok" },
+      { label: "SpaceXSI Docs: Welcome to Grok", url: "https://docs.grok.com/grok/overview" },
+      { label: "SpaceXSI Docs: X Search", url: "https://docs.grok.com/developers/tools/x-search" },
+      { label: "SpaceXSI Docs: Release notes", url: "https://docs.grok.com/developers/release-notes" },
     ],
-    lastVerified: "2026-11-02",
+    lastVerified: "2026-12-21",
   },
   {
     id: "perplexity",

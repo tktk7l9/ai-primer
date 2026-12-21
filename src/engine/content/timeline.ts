@@ -2191,9 +2191,9 @@ export const TIMELINE: readonly TimelineEvent[] = [
       en: "SpaceX announced it had acquired xAI, the maker of Grok, which has framed its mission as \"understanding the universe.\" That July the company was renamed SpaceXAI, and in October it took the name SpaceX Super Intelligence (SpaceXSI).",
     },
     sources: [
-      { label: "xAI: xAI joins SpaceX", url: "https://x.ai/news/xai-joins-spacex" },
+      { label: "SpaceXSI: xAI joins SpaceX", url: "https://spacexsi.com/news/xai-joins-spacex" },
       { label: "Wikipedia: SpaceXAI", url: "https://en.wikipedia.org/wiki/SpaceXAI" },
-      { label: "SpaceXSI Docs: Welcome to Grok", url: "https://docs.x.ai/grok/overview" },
+      { label: "SpaceXSI Docs: Welcome to Grok", url: "https://docs.grok.com/grok/overview" },
     ],
   },
   {
