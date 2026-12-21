@@ -113,7 +113,7 @@ export const MODELS: readonly ModelEntry[] = [
         url: "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
       },
     ],
-    lastVerified: "2026-10-20",
+    lastVerified: "2026-12-21",
   },
   {
     id: "github-copilot",
@@ -138,13 +138,13 @@ export const MODELS: readonly ModelEntry[] = [
     name: "Claude Code",
     kind: "coding",
     strengths: {
-      ja: "ターミナル起点でコードベース全体を理解し、横断的に作業するエージェント型CLI。",
-      en: "A terminal-first agentic CLI that understands and works across an entire codebase.",
+      ja: "コードベース全体を理解し、横断的に作業するエージェント型のコーディングツール。ターミナル・IDE・デスクトップアプリ・ブラウザから使える。",
+      en: "An agentic coding tool that understands and works across an entire codebase, available in the terminal, IDEs, a desktop app and the browser.",
     },
     freeTier: false,
     officialUrl: "https://claude.com/product/claude-code",
     sources: [{ label: "Claude Code Docs: Overview", url: "https://code.claude.com/docs/en/overview" }],
-    lastVerified: "2026-11-02",
+    lastVerified: "2026-12-21",
   },
   {
     id: "codex",
