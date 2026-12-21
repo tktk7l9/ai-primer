@@ -205,7 +205,7 @@ export const MODELS: readonly ModelEntry[] = [
       },
       { label: "Midjourney Docs: Video", url: "https://docs.midjourney.com/hc/en-us/articles/37460773864589-Video" },
     ],
-    lastVerified: "2026-10-20",
+    lastVerified: "2026-12-21",
   },
   {
     id: "gpt-image",
