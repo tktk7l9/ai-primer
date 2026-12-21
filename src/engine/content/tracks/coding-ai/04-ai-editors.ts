@@ -18,7 +18,7 @@ export const aiEditors: Lesson = {
 
 ### 特徴
 - デスクトップアプリで、エージェントとの会話とコードの編集画面を行き来しながら作業する。
-- Grok・OpenAI・Anthropic・Googleのモデルや、オープンウェイトのモデルから選べる。「Auto」にすると、タスクごとに性能と費用のバランスを見てモデルを選ぶ。
+- Grok・OpenAI・Anthropic・Googleのモデルや、オープンウェイトのモデルから選べる（他社のモデルを使えるのは上位の有料プランから。無料プランでは使えない）。「Auto」にすると、タスクごとに性能と費用のバランスを見てモデルを選ぶ。
 - 計画をクラウドのエージェントに渡すと、パソコンを閉じていても作業が続く。クラウドのエージェントはそれぞれ専用の仮想マシンでコードとテストを動かし、結果をプルリクエストにして返す。
 - スマートフォンから作業を始めたり、結果を確認してマージしたりできる。
 
@@ -33,7 +33,7 @@ Googleの **Antigravity** も、複数のエージェントを並行して管理
 
 ### Features
 - A desktop app where you move between conversations with agents and the code editor.
-- Lets you choose models from Grok, OpenAI, Anthropic and Google, or open-weight models. With "Auto", it picks a model for each task, balancing capability against cost.
+- Lets you choose models from Grok, OpenAI, Anthropic and Google, or open-weight models (other providers' models need one of the higher paid plans; the free plan doesn't include them). With "Auto", it picks a model for each task, balancing capability against cost.
 - Hand a plan to a cloud agent and the work carries on even with your computer closed. Each cloud agent runs the code and tests in its own virtual machine and returns the result as a pull request.
 - You can start work, review results and merge from your phone.
 
@@ -52,8 +52,8 @@ Product names and owners can change this quickly. When choosing a tool, check th
       },
       answer: true,
       explanation: {
-        ja: "運営会社のモデルだけに固定されておらず、複数の提供元のモデルから選べる設計です。",
-        en: "It isn't locked to its owner's models; you can choose across providers.",
+        ja: "運営会社のモデルだけに固定されておらず、複数の提供元のモデルから選べる設計です（他社のモデルは上位の有料プランで使えます）。",
+        en: "It isn't locked to its owner's models; you can choose across providers (other providers' models come with the higher paid plans).",
       },
     },
   ],
@@ -62,6 +62,7 @@ Product names and owners can change this quickly. When choosing a tool, check th
     { label: "Grok: Grok Build", url: "https://grok.com/product/build" },
     { label: "Grok: Cursor is now Grok Build（2026-11-30）", url: "https://grok.com/news/cursor-is-now-grok-build" },
     { label: "Grok: Pricing", url: "https://grok.com/pricing" },
+    { label: "Grok Build Docs: Models & Pricing", url: "https://docs.grok.com/build/agents-window/models-and-pricing" },
   ],
   lastVerified: "2026-12-21",
 };
