@@ -46,7 +46,9 @@ export interface TimelineEvent {
 // entries — gymnastics judging support 2019 and its extension to all apparatus 2023, FIFA's semi-automated offside 2022, the
 // J.League's 3D offside lines and Wimbledon's AI commentary 2023, the online abuse study 2024, and MLB's ABS Challenge 2025 — also
 // added on 2026-10-13; the AI-and-nature entries — Google's humpback whale call detector 2018, AI Bird and NOAA's humpback song
-// study 2021, the NACS-J and Nikon camera-trap app 2022, and the new Perch release 2025 — also added on 2026-10-13).
+// study 2021, the NACS-J and Nikon camera-trap app 2022, and the new Perch release 2025 — also added on 2026-10-13;
+// the November and December 2026 model releases — Claude Fable 5.2, Gemini 4 Carbon, GPT-6.2, GPT-6.3 Astra, Gemini Helium
+// and Claude Opus/Sonnet 5.6 — added on 2026-12-21 from the vendors' own pages).
 export const TIMELINE: readonly TimelineEvent[] = [
   {
     id: "1950-turing-test",
@@ -2457,6 +2459,86 @@ export const TIMELINE: readonly TimelineEvent[] = [
     sources: [
       { label: "OpenAI API: Changelog", url: "https://developers.openai.com/api/docs/changelog" },
       { label: "ChatGPT Learn: Models", url: "https://learn.chatgpt.com/docs/models" },
+    ],
+  },
+  {
+    id: "2026-claude-fable-5-2",
+    date: "2026-11-09",
+    precision: "day",
+    title: { ja: "Claude Fable 5.2 / Mythos 5.2発表", en: "Claude Fable 5.2 and Mythos 5.2 Announced" },
+    summary: {
+      ja: "AnthropicがFable 5.2を一般提供。最も難しい技術的な課題に向けたモデルとし、コーディング・金融・科学で新しい水準を示すとした。同時に発表したMythos 5.2は、審査を通ったサイバーセキュリティ・生命科学の利用者に限って提供される。",
+      en: "Anthropic made Fable 5.2 generally available, describing it as a model for the hardest technical challenges that sets a new bar in coding, finance and the sciences. Mythos 5.2, announced alongside it, is limited to vetted cybersecurity and life-sciences users.",
+    },
+    sources: [
+      { label: "Anthropic: Introducing Claude Fable 5.2 and Claude Mythos 5.2", url: "https://www.anthropic.com/claude-fable-and-mythos-5-2" },
+    ],
+  },
+  {
+    id: "2026-gemini-4-carbon",
+    date: "2026-11-10",
+    precision: "day",
+    title: { ja: "Gemini 4 Carbon公開", en: "Gemini 4 Carbon Released" },
+    summary: {
+      ja: "GoogleがGemini 4 Carbonを開発者・企業・消費者向けに公開。同社が最も強力とするモデルで、トークンを多く使う難しい作業向けとし、通常の開発や知的作業にはArgonを勧めた。APIは有料の開発者と企業向けに、GeminiアプリはGoogle AI Ultraの契約者から提供を始めた。",
+      en: "Google made Gemini 4 Carbon available to developers, enterprises, scientists and consumers. It calls Carbon its strongest model, built for harder tasks that use more tokens, while recommending Argon for most software engineering and knowledge work. The API opened to paying developers and enterprises, and the Gemini app rolled it out to Google AI Ultra subscribers first.",
+    },
+    sources: [
+      { label: "Google: Gemini 4 Carbon is now available", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/" },
+    ],
+  },
+  {
+    id: "2026-gpt-6-2",
+    date: "2026-11-17",
+    precision: "day",
+    title: { ja: "GPT-6.2 Astra / Sol公開", en: "GPT-6.2 Astra and Sol Released" },
+    summary: {
+      ja: "OpenAIがGPT-6.2 AstraとGPT-6.2 SolをAPIで公開。Solは、コーディングから大規模なエージェントの運用までの日常の仕事に向けた標準モデルと位置づけられている。",
+      en: "OpenAI released GPT-6.2 Astra and GPT-6.2 Sol in the API. Sol is positioned as the go-to model for everyday work, from coding to running agents at scale.",
+    },
+    sources: [
+      { label: "OpenAI API: Changelog", url: "https://developers.openai.com/api/docs/changelog" },
+      { label: "OpenAI Docs: Models", url: "https://developers.openai.com/api/docs/models" },
+    ],
+  },
+  {
+    id: "2026-gpt-6-3-astra",
+    date: "2026-12-11",
+    precision: "day",
+    title: { ja: "GPT-6.3 Astra公開", en: "GPT-6.3 Astra Released" },
+    summary: {
+      ja: "OpenAIがGPT-6.3 AstraをResponses APIとChat Completionsで公開。複雑な推論とコーディング、最も難しいプロジェクトに向けた最上位モデルと位置づける。",
+      en: "OpenAI released GPT-6.3 Astra in the Responses API and Chat Completions, positioning it as its flagship for complex reasoning, coding and the hardest projects.",
+    },
+    sources: [
+      { label: "OpenAI API: Changelog", url: "https://developers.openai.com/api/docs/changelog" },
+      { label: "OpenAI Docs: Models", url: "https://developers.openai.com/api/docs/models" },
+    ],
+  },
+  {
+    id: "2026-gemini-helium",
+    date: "2026-12-18",
+    precision: "day",
+    title: { ja: "Gemini Helium公開", en: "Gemini Helium Released" },
+    summary: {
+      ja: "GoogleがGemini Heliumを公開。大量の処理を速く効率よくこなす用途に向けたモデルで、Gemini API・Google AI Studio・Geminiアプリ（無料の利用者には内容に応じた自動選択で）などで提供を始め、Geminiのエージェントの既定モデルにした。",
+      en: "Google released Gemini Helium, a model for high-volume work with speed and efficiency. It began rolling out in the Gemini API, Google AI Studio and the Gemini app (for free users through automatic model selection when it fits the prompt), and became the default for the Gemini agent.",
+    },
+    sources: [
+      { label: "Google: Introducing Gemini Helium", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" },
+    ],
+  },
+  {
+    id: "2026-claude-opus-sonnet-5-6",
+    date: "2026-12-21",
+    precision: "day",
+    title: { ja: "Claude Opus 5.6 / Sonnet 5.6発表", en: "Claude Opus 5.6 and Sonnet 5.6 Announced" },
+    summary: {
+      ja: "AnthropicがClaude Opus 5.6とSonnet 5.6を発表。コーディング・分析・デザイン向けの2つのモデルとし、危険性の高い分野での安全策を強めたとした。Claudeアプリでは有料プラン全体で使え、無料プランの既定はSonnet 5.6になった。",
+      en: "Anthropic announced Claude Opus 5.6 and Sonnet 5.6, two models for coding, analysis and design with strong safeguards in high-risk areas. Both are on all paid plans in the Claude apps, and Sonnet 5.6 became the default for free users.",
+    },
+    sources: [
+      { label: "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6", url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" },
     ],
   },
 ];
