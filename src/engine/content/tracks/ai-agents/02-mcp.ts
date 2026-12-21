@@ -20,7 +20,7 @@ export const mcp: Lesson = {
 
 ### 登場人物
 - **MCPサーバー**: 外部システム側に置かれ、AIに提供できる**ツール**（実行できる操作）、**リソース**（読める情報）、**プロンプト**（定型のやり方）を公開する。
-- **MCPクライアント／ホスト**: ChatGPT・Claude・VS Code・CursorなどのAIアプリ側。サーバーに接続し、モデルがツール使用の要求を出したら、それをサーバーに中継する。
+- **MCPクライアント／ホスト**: ChatGPT・Claude・VS Code・Grok Build（旧Cursor）などのAIアプリ側。サーバーに接続し、モデルがツール使用の要求を出したら、それをサーバーに中継する。
 
 サーバーを一度作れば、対応するどのAIアプリからでも使えます。「一度作って、どこでもつなぐ」のが利点です。
 
@@ -37,7 +37,7 @@ Tool use (previous lesson) had a practical problem. Calendars, internal database
 
 ### The cast
 - **MCP servers** sit on the external system's side and expose what the AI may use: **tools** (actions it can run), **resources** (information it can read), and **prompts** (reusable workflows).
-- **MCP clients/hosts** are the AI applications — ChatGPT, Claude, VS Code, Cursor, and others. They connect to servers and, when the model asks for a tool call, relay it to the server.
+- **MCP clients/hosts** are the AI applications — ChatGPT, Claude, VS Code, Grok Build (formerly Cursor), and others. They connect to servers and, when the model asks for a tool call, relay it to the server.
 
 Build a server once and any supporting AI app can use it — "build once, integrate everywhere."
 

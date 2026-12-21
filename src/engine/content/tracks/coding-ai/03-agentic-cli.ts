@@ -25,7 +25,7 @@ export const agenticCli: Lesson = {
 
 同じ発想のツールに、OpenAIの **Codex**（CLI・IDE拡張・クラウドのほか、ChatGPTのアプリからも使えるエージェント）、**GitHub Copilot CLI**、Googleの **Antigravity CLI**、SpaceXSIの **Grok Build** があります。
 
-こうしたエージェント型CLIツールは、GitHub Copilotのエージェント機能や、後述するCursorのようなAIエディタとも役割が重なる部分がありますが、「**ターミナル操作を起点に、コードベース全体を横断して作業する**」という位置づけが共通点です。`,
+こうしたエージェント型CLIツールは、GitHub Copilotのエージェント機能や、後述するGrok Build（旧Cursor）のようなAIエディタとも役割が重なる部分がありますが、「**ターミナル操作を起点に、コードベース全体を横断して作業する**」という位置づけが共通点です。`,
     en: `## Terminal-first, autonomous tools
 
 **Claude Code** (Anthropic) is an **agentic** coding tool that reads and edits a codebase, runs commands, and integrates with development tools.
@@ -39,7 +39,7 @@ export const agenticCli: Lesson = {
 
 Tools built on the same idea include OpenAI's **Codex** (an agent available as a CLI, an IDE extension, in the cloud, and from the ChatGPT apps), **GitHub Copilot CLI**, Google's **Antigravity CLI**, and SpaceXSI's **Grok Build**.
 
-Agentic CLI tools like this overlap in role with GitHub Copilot's agent mode and AI editors like Cursor (next lesson), but they share a common premise: **working from the terminal, across the whole codebase.**`,
+Agentic CLI tools like this overlap in role with GitHub Copilot's agent mode and AI editors like Grok Build, formerly Cursor (next lesson), but they share a common premise: **working from the terminal, across the whole codebase.**`,
   },
   quiz: [
     {
