@@ -4,8 +4,8 @@ export const aiEditors: Lesson = {
   id: "coding-ai-04",
   slug: "ai-editors",
   title: {
-    ja: "AIエディタ — Cursorなど",
-    en: "AI-Native Editors: Cursor and Others",
+    ja: "AIエディタ — Grok Build（旧Cursor）など",
+    en: "AI-Native Editors: Grok Build (formerly Cursor) and Others",
   },
   summary: {
     ja: "エディタそのものがAIエージェントを中心に設計されたツール群。",
@@ -14,51 +14,54 @@ export const aiEditors: Lesson = {
   body: {
     ja: `## エディタ自体がAI前提で設計されている
 
-**Cursor** は、AIエージェントでソフトウェアを構築することを前提に設計されたコードエディタです。
+**Grok Build** は、AIエージェントでソフトウェアを作ることを前提に設計されたコードエディタです。もとは **Cursor** という名前で、2026年8月にSpaceXが開発元のAnysphereを買収し、11月30日にSpaceXSIのコーディング製品とまとめてGrok Buildに改称しました。
 
 ### 特徴
-- 作業を始める前にコードベース全体を自動的に把握し、複数の**サブエージェント**を並行して動かしてコードベースを探索する。
-- タスクに応じて、OpenAI・Anthropic・Google・SpaceXSIなど複数の提供元のモデルから選べる。
-- 複雑なタスクでは、確認の質問→計画立案→バックグラウンドでの実行、という流れを取る。
-- クラウド上で動くエージェントを、ブラウザやスマートフォンから起動できる。
-- ブラウザ上のUI要素を選んで書き換え・サイズ変更・移動を指示すると、裏でエージェントがコードを編集する「見たまま編集」の機能も持つ。
+- デスクトップアプリで、エージェントとの会話とコードの編集画面を行き来しながら作業する。
+- Grok・OpenAI・Anthropic・Googleのモデルや、オープンウェイトのモデルから選べる。「Auto」にすると、タスクごとに性能と費用のバランスを見てモデルを選ぶ。
+- 計画をクラウドのエージェントに渡すと、パソコンを閉じていても作業が続く。クラウドのエージェントはそれぞれ専用の仮想マシンでコードとテストを動かし、結果をプルリクエストにして返す。
+- スマートフォンから作業を始めたり、結果を確認してマージしたりできる。
 
-**コード補完型（レッスン2）やエージェント型CLI（レッスン3）との違い**は、エディタというアプリケーション全体が「AIエージェントと一緒に作業する」という前提で設計し直されている点です。既存のエディタにAI機能を追加するのではなく、AI活用を軸にゼロから作られています。
+**コード補完型（レッスン2）やエージェント型CLI（レッスン3）との違い**は、エディタというアプリケーション全体が「AIエージェントと一緒に作業する」という前提で設計し直されている点です。既存のエディタにAI機能を追加するのではなく、AI活用を軸に作られています。
 
-Googleの **Antigravity** も、複数のエージェントを並行して管理するアプリ、エージェント前提のIDE、CLIをそろえた開発プラットフォームです。`,
+Googleの **Antigravity** も、複数のエージェントを並行して管理するアプリ、エージェント前提のIDE、CLIをそろえた開発プラットフォームです。
+
+製品の名前や運営会社は、このように短い期間で変わることがあります。ツールを選ぶときは、公式サイトで現在の名前・料金・使えるモデルを確かめましょう。`,
     en: `## The editor itself is built around AI
 
-**Cursor** is a code editor designed from the ground up for building software with AI agents.
+**Grok Build** is a code editor designed from the ground up for building software with AI agents. It used to be called **Cursor**: SpaceX acquired its maker, Anysphere, in August 2026, and on November 30 it was merged with SpaceXSI's coding products and renamed Grok Build.
 
 ### Features
-- Automatically maps out the whole codebase before starting work, running multiple **subagents** in parallel to explore it.
-- Lets you choose between models from multiple providers — OpenAI, Anthropic, Google, SpaceXSI — depending on the task.
-- For complex tasks, it asks clarifying questions, builds a plan, then executes in the background.
-- Cloud agents can be launched from a browser or phone.
-- Visual editing: select a UI element in the browser and ask for it to be rewritten, resized, or moved while agents edit the code underneath.
+- A desktop app where you move between conversations with agents and the code editor.
+- Lets you choose models from Grok, OpenAI, Anthropic and Google, or open-weight models. With "Auto", it picks a model for each task, balancing capability against cost.
+- Hand a plan to a cloud agent and the work carries on even with your computer closed. Each cloud agent runs the code and tests in its own virtual machine and returns the result as a pull request.
+- You can start work, review results and merge from your phone.
 
 **What sets it apart from completion tools (Lesson 2) or agentic CLIs (Lesson 3)**: the whole editor application is redesigned around working alongside an AI agent, rather than bolting AI features onto an existing editor.
 
-Google's **Antigravity** is a similar development platform: an app for managing several agents in parallel, an agent-first IDE, and a CLI.`,
+Google's **Antigravity** is a similar development platform: an app for managing several agents in parallel, an agent-first IDE, and a CLI.
+
+Product names and owners can change this quickly. When choosing a tool, check the official site for its current name, pricing and supported models.`,
   },
   quiz: [
     {
       kind: "boolean",
       prompt: {
-        ja: "CursorはOpenAI・Anthropic・Google等、複数の提供元のモデルをタスクに応じて選べる。",
-        en: "Cursor lets you choose between models from multiple providers — OpenAI, Anthropic, Google — depending on the task.",
+        ja: "Grok Build（旧Cursor）では、Grokだけでなく、OpenAI・Anthropic・Googleなど複数の提供元のモデルから選べる。",
+        en: "Grok Build (formerly Cursor) lets you choose models from several providers, such as OpenAI, Anthropic and Google, not only Grok.",
       },
       answer: true,
       explanation: {
-        ja: "単一の自社モデルに固定されておらず、複数のモデルから選べる設計です。",
-        en: "It's not locked to a single in-house model — you can choose across providers.",
+        ja: "運営会社のモデルだけに固定されておらず、複数の提供元のモデルから選べる設計です。",
+        en: "It isn't locked to its owner's models; you can choose across providers.",
       },
     },
   ],
   sources: [
     { label: "Google Antigravity", url: "https://antigravity.google/" },
-    { label: "Cursor: Pricing", url: "https://cursor.com/pricing" },
-    { label: "Cursor: Product", url: "https://cursor.com/product" },
+    { label: "Grok: Grok Build", url: "https://grok.com/product/build" },
+    { label: "Grok: Cursor is now Grok Build（2026-11-30）", url: "https://grok.com/news/cursor-is-now-grok-build" },
+    { label: "Grok: Pricing", url: "https://grok.com/pricing" },
   ],
-  lastVerified: "2026-11-02",
+  lastVerified: "2026-12-21",
 };
