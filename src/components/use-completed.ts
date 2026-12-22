@@ -21,11 +21,17 @@ function subscribe(callback: () => void): () => void {
   };
 }
 
+// With cookies blocked, reading window.localStorage throws, and a throw here would take the
+// whole page down. Progress is then kept only until the page is reloaded.
 function getSnapshot(): readonly string[] {
-  const raw = window.localStorage.getItem(PROGRESS_KEY);
-  if (raw !== cacheRaw) {
-    cacheRaw = raw;
-    cacheParsed = loadCompleted(window.localStorage);
+  try {
+    const raw = window.localStorage.getItem(PROGRESS_KEY);
+    if (raw !== cacheRaw) {
+      cacheRaw = raw;
+      cacheParsed = loadCompleted(window.localStorage);
+    }
+  } catch {
+    // cacheParsed holds what was completed on this page.
   }
   return cacheParsed;
 }
@@ -39,6 +45,10 @@ export function useCompleted(): readonly string[] {
 }
 
 export function markCompleteClient(lessonId: string): void {
-  markComplete(window.localStorage, lessonId);
+  try {
+    markComplete(window.localStorage, lessonId);
+  } catch {
+    if (!cacheParsed.includes(lessonId)) cacheParsed = [...cacheParsed, lessonId];
+  }
   window.dispatchEvent(new Event(EVENT));
 }

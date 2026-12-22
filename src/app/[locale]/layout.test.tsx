@@ -31,11 +31,26 @@ describe("LocaleLayout", () => {
     expect(generateStaticParams().map((p) => p.locale).sort()).toEqual(["en", "ja"]);
   });
 
+  it("leaves the shared title, description and URL to each page, and names the image", async () => {
+    const { openGraph, twitter } = await generateMetadata(params("ja"));
+    for (const card of [openGraph, twitter]) {
+      expect(card).not.toHaveProperty("title");
+      expect(card).not.toHaveProperty("description");
+      expect(JSON.stringify(card?.images)).toContain("/opengraph-image");
+    }
+    expect(openGraph?.url).toBe("./");
+  });
+
+  it("sets the document language", async () => {
+    render(await LocaleLayout({ children: null, ...params("en") }));
+    expect(document.documentElement.lang).toBe("en");
+  });
+
   it("builds per-language metadata with Open Graph locale", async () => {
     const ja = await generateMetadata(params("ja"));
     expect(ja.openGraph).toMatchObject({ locale: "ja_JP" });
     const enMeta = await generateMetadata(params("en"));
-    expect(enMeta.openGraph).toMatchObject({ locale: "en_US", title: en.meta.title });
+    expect(enMeta.openGraph).toMatchObject({ locale: "en_US", siteName: en.meta.title });
     expect(await generateMetadata(params("fr"))).toEqual({});
   });
 });
