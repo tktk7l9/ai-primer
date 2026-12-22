@@ -53,5 +53,5 @@ The conference is now widely called the "birthplace of AI." The attendees' expec
       url: "https://home.dartmouth.edu/about/artificial-intelligence-ai-coined-dartmouth",
     },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
 };

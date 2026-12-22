@@ -36,6 +36,7 @@ const ja = {
     correct: "正解！",
     incorrect: "もう一度考えてみよう",
     explanationHeading: "解説",
+    termsHeading: "このレッスンの用語",
     sourcesHeading: "出典・引用元",
     lastVerified: "最終確認",
     staleNotice: "この内容は90日以上前に確認されたものです",
@@ -51,6 +52,12 @@ const ja = {
     completedNotice: "このレッスンを完了しました",
     positionLabel: "レッスン",
     backToCourse: "コース一覧へ戻る",
+  },
+  lessonSearch: {
+    label: "レッスンを探す",
+    matchCount: "{n}件",
+    noMatch: "該当するレッスンがありません。",
+    clear: "検索を解除",
   },
   track: {
     lessonsIn: "このトラックのレッスン",

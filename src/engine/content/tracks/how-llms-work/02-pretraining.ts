@@ -48,6 +48,6 @@ But pre-training alone optimizes a model to "continue plausible text," not to fo
       url: "https://www.ibm.com/think/topics/rlhf",
     },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
   glossaryRefs: ["token"],
 };

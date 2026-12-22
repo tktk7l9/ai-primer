@@ -22,7 +22,7 @@ export const automatingRoutineWork: Lesson = {
 まずはワークフロー型で始め、手順を決めきれない作業にだけエージェントを使うのが無難です。手順が決まっていれば動きを予測でき、問題が起きたときに原因を追いやすいからです。アプリとの接続には、各ツールの連携機能（コネクタ）や[MCP](/ja/learn/ai-agents/mcp)が使われます。
 
 ### 任せすぎのリスク — 過剰なエージェンシー
-OWASPの「LLMアプリケーション向けTop 10（2025年版）」は、LLMの出力が想定外・曖昧・操作されたものだったときに、有害な操作が実行されてしまう脆弱性を「**過剰なエージェンシー**」と呼んでいます。根本原因として挙げられているのは次の3つです。
+OWASPの「LLMアプリケーション向けTop 10（2026年版）」は、LLMの出力が想定外・曖昧・操作されたものだったときに、有害な操作が実行されてしまう脆弱性を「**過剰なエージェンシー**」と呼び、2025年版の6位から3位に引き上げました。根本原因として挙げられているのは次の3つです。
 1. **機能が多すぎる**: 読むだけでよいのに、送信や削除もできる連携を使っている。
 2. **権限が大きすぎる**: 接続先のシステムに、必要以上の権限でつないでいる。
 3. **自律性が大きすぎる**: 影響の大きい操作を、人が確かめないまま実行できる。
@@ -53,7 +53,7 @@ Saving incoming invoices, sorting inquiries and routing them to the right person
 Start with a workflow, and use an agent only for work whose steps you can't pin down. Fixed steps make the behavior predictable and make problems easier to trace. Connections to apps go through each tool's integrations (connectors) or [MCP](/en/learn/ai-agents/mcp).
 
 ### The risk of handing over too much: excessive agency
-The OWASP Top 10 for LLM Applications (2025) uses the name "**excessive agency**" for the vulnerability that lets damaging actions be performed in response to unexpected, ambiguous, or manipulated output from an LLM. It lists three root causes:
+The OWASP Top 10 for LLM Applications (2026) uses the name "**excessive agency**" for the vulnerability that lets damaging actions be performed in response to unexpected, ambiguous, or manipulated output from an LLM, and ranks it third, up from sixth in 2025. It lists three root causes:
 1. **Excessive functionality**: the integration can send or delete, when reading is all the job needs.
 2. **Excessive permissions**: it connects to other systems with more permissions than it needs.
 3. **Excessive autonomy**: it can take high-impact actions without anyone checking them.
@@ -108,7 +108,7 @@ Keep approvals for the moments that **really matter**, such as hard-to-undo acti
     },
   ],
   sources: [
-    { label: "OWASP: LLM06:2025 Excessive Agency", url: "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/" },
+    { label: "OWASP: LLM03:2026 Excessive Agency", url: "https://genai.owasp.org/llm2026/llm032026-excessive-agency/" },
     {
       label: "Claude by Anthropic: Auto mode is now the default in Claude Code for Pro, Max, and Team plans (2026-08-07)",
       url: "https://claude.com/resources/articles/auto-mode-default-in-claude-code",

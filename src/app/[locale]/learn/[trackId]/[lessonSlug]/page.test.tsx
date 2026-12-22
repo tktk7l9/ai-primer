@@ -2,6 +2,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import { render, screen, within } from "@testing-library/react";
 import userEvent, { type UserEvent } from "@testing-library/user-event";
 import { ALL_LESSONS } from "@/engine/content";
+import { glossaryTerms } from "@/engine/content/glossary";
 import type { QuizSpec } from "@/engine/quiz/spec";
 import ja from "@/i18n/dictionaries/ja";
 import en from "@/i18n/dictionaries/en";
@@ -76,6 +77,22 @@ describe("LessonPage", () => {
     expect(within(meta).getByText(/約\d+分/)).toBeInTheDocument();
     // The phone outline names itself and carries the same position, not just the track title.
     expect(screen.getByText(`${ja.nav.outline} · 2 / ${total}`, { selector: "summary" })).toBeInTheDocument();
+  });
+
+  it("links the lesson's terms to their glossary entries", async () => {
+    const { track, lesson } = ALL_LESSONS.find((ref) => (ref.lesson.glossaryRefs ?? []).length > 1)!;
+    await renderLesson({ locale: "en", trackId: track.id, lessonSlug: lesson.slug });
+    const nav = screen.getByRole("navigation", { name: en.lesson.termsHeading });
+    const terms = glossaryTerms(lesson.glossaryRefs!);
+    const links = within(nav).getAllByRole("link");
+    expect(links.map((a) => a.textContent)).toEqual(terms.map((t) => t.term.en));
+    expect(links.map((a) => a.getAttribute("href"))).toEqual(terms.map((t) => `/en/glossary#${t.id}`));
+  });
+
+  it("shows no term list on a lesson without terms", async () => {
+    const { track, lesson } = ALL_LESSONS.find((ref) => !ref.lesson.glossaryRefs)!;
+    await renderLesson({ locale: "ja", trackId: track.id, lessonSlug: lesson.slug });
+    expect(screen.queryByRole("navigation", { name: ja.lesson.termsHeading })).toBeNull();
   });
 
   it("labels the outline and pager landmarks in Japanese on Japanese pages", async () => {

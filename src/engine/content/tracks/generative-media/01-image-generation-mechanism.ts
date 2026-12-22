@@ -67,5 +67,5 @@ Understanding this mechanism makes the practical tips in the next lesson easier 
       url: "https://www.britannica.com/technology/diffusion-model",
     },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
 };

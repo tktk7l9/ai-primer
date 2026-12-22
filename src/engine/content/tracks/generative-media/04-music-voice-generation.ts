@@ -70,5 +70,5 @@ If you plan to publish or commercially use generated music or voice, always chec
     { label: "Suno", url: "https://suno.com/" },
     { label: "ElevenLabs", url: "https://elevenlabs.io/" },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
 };

@@ -16,7 +16,7 @@ export const jailbreaks: Lesson = {
 
 生成AIは、危険な情報を求める依頼などを断るように訓練されています。この安全対策（ガードレール）をすり抜けさせ、本来は断るはずの内容を出力させようとする入力が**ジェイルブレイク**（脱獄）です。米国立標準技術研究所（NIST）は2025年3月の報告書で、モデルの出力にかけられた制限、たとえば断る振る舞いを回避して悪用できるようにするための、直接的なプロンプト攻撃と定義しています。
 
-OWASPは、入力によってモデルの振る舞いを変えさせる**プロンプトインジェクション**の一種として、安全のための決まりを丸ごと無視させるものをジェイルブレイクと呼んでいます。読ませた文書に指示を仕込む型のプロンプトインジェクションについては、[プロンプトインジェクションとエージェントの安全](/ja/learn/ai-agents/prompt-injection)のレッスンを見てください。
+OWASPは、入力によってモデルの振る舞いを変えさせる**プロンプトインジェクション**の一種として、安全のための決まりを破らせることを狙うものをジェイルブレイクと呼んでいます。読ませた文書に指示を仕込む型のプロンプトインジェクションについては、[プロンプトインジェクションとエージェントの安全](/ja/learn/ai-agents/prompt-injection)のレッスンを見てください。
 
 ## なぜすり抜けられるのか
 NISTの報告書は、先行研究をもとに、人が手で作るジェイルブレイクの代表的な型として次の2つを挙げています。
@@ -42,14 +42,14 @@ Anthropic自身も、この方法ですべての万能のジェイルブレイ�
 ## 「完全に防ぐ方法」はまだない
 NISTの報告書は、いまの機械学習には暗号のような理論上の安全の証明がなく、対策の多くは「実際に効くように見える」ことを根拠に使われているので、新しい攻撃の発見によって破られうると指摘しています。モデルが望ましくない振る舞いをする確率が少しでも残っていれば、それを引き出すプロンプトが存在する、という研究結果も紹介しています。そのうえで、事前の試験で多くの攻撃の道を閉ざし、攻撃にかかる手間を上げることには意味がある、としています。
 
-OWASPも、プロンプトインジェクションを確実に防ぐ方法があるかはわからないとしたうえで、入力と出力のフィルタリング、権限を必要最小限にすること、危険な操作の前に人の承認を挟むこと、攻撃を想定した試験などで、影響を抑えることを勧めています。
+OWASPも2026年版の解説で、プロンプトインジェクションを確実に防ぐ方法は今のところないとしたうえで、すり抜けられることを前提に、入力と出力のフィルタリング、権限を必要最小限にすること、取り消せない操作の前に人の承認を挟むこと、攻撃を想定した試験などで、影響を抑えることを勧めています。
 
 利用者にとっての実践的な意味は、「AIが断るから安全」と考えないことです。断るしくみは、すり抜けられることを前提に重ねる守りの1枚です。実際に攻撃者が安全対策をすり抜けようとした例は、[攻撃者はAIをどう使っているか](/ja/learn/ai-and-security/attackers-using-ai)のレッスンで見ます。`,
     en: `## Inputs that make an AI answer what it should refuse
 
 Generative AI models are trained to refuse requests such as those seeking dangerous information. A **jailbreak** is an input designed to get the model past these safeguards (its guardrails) and make it produce what it would normally refuse. In its March 2025 report, the US National Institute of Standards and Technology (NIST) defines a jailbreak as a direct prompting attack intended to circumvent restrictions placed on model outputs — for example, getting around refusal behavior to enable misuse.
 
-OWASP describes jailbreaking as a form of **prompt injection** — where inputs alter a model's behavior — in which the attacker gets the model to disregard its safety protocols entirely. For the kind of prompt injection that plants instructions in documents an AI reads, see [prompt injection and agent safety](/en/learn/ai-agents/prompt-injection).
+OWASP describes jailbreaking as a form of **prompt injection** — where inputs alter a model's behavior — in which the attacker's goal is to make the model violate its safety protocols. For the kind of prompt injection that plants instructions in documents an AI reads, see [prompt injection and agent safety](/en/learn/ai-agents/prompt-injection).
 
 ## Why safeguards can be bypassed
 Drawing on earlier research, the NIST report names two typical patterns behind jailbreaks crafted by hand:
@@ -75,7 +75,7 @@ Anthropic itself says the method may not prevent every universal jailbreak and r
 ## No complete fix yet
 The NIST report points out that today's machine learning lacks the kind of theoretical security proofs that cryptography has; many mitigations are adopted because they appear to work in practice, so new attack discoveries can break them. It also cites research showing that as long as a model has any probability of an undesired behavior, there exist prompts that can trigger it. Even so, it says, testing before deployment is worthwhile, because it can close off many avenues of attack and raise the effort an attack requires.
 
-OWASP likewise says it is unclear whether any fool-proof prevention exists for prompt injection, and recommends limiting the impact with measures such as input and output filtering, least-privilege access, human approval before high-risk actions, and adversarial testing.
+OWASP's 2026 edition likewise says no reliable way to prevent prompt injection exists today. It recommends assuming safeguards will sometimes be bypassed and limiting the impact with measures such as input and output filtering, least-privilege access, human approval before irreversible actions, and adversarial testing.
 
 The practical takeaway for users: don't assume something is safe because the AI refuses. Refusals are one layer of defense, stacked on the assumption that they can be bypassed. Real cases of attackers trying to get past safeguards are covered in [how attackers use AI](/en/learn/ai-and-security/attackers-using-ai).`,
   },
@@ -138,7 +138,7 @@ The practical takeaway for users: don't assume something is safe because the AI 
       label: "NIST: AI 100-2 E2025 Adversarial Machine Learning（PDF、2025年3月）",
       url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf",
     },
-    { label: "OWASP: LLM01:2025 Prompt Injection", url: "https://genai.owasp.org/llmrisk/llm01-prompt-injection/" },
+    { label: "OWASP: LLM01:2026 Prompt Injection", url: "https://genai.owasp.org/llm2026/llm012026-prompt-injection/" },
     { label: "Anthropic: Many-shot jailbreaking（2024-04-02）", url: "https://www.anthropic.com/research/many-shot-jailbreaking" },
     {
       label: "Anthropic: Constitutional Classifiers: Defending against universal jailbreaks（2025-02-03）",

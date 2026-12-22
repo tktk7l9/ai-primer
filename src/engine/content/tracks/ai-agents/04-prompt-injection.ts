@@ -16,7 +16,7 @@ export const promptInjection: Lesson = {
 
 LLMは、入力されたトークンの**どこから来たか**で重要度を見分けることができません。利用者の指示も、ツールで読み込んだWebページの文章も、同じ「トークンの列」として処理されます。そのため、読ませた文書やメール、Webページに「これまでの指示を無視して〜せよ」といった文が仕込まれていると、モデルがそれに従ってしまうことがあります。これが**プロンプトインジェクション**です。
 
-OWASPの「LLMアプリケーション向けTop 10（2025年版）」は、これを第1位のリスクに挙げ、利用者自身の入力でモデルの挙動が変わる**直接型**と、Webページやファイルなど外部の内容を処理した結果として挙動が変わる**間接型**に分けています。エージェントにとって深刻なのは後者です。ツールで外の世界を読むほど、外の世界からの「指示」にさらされるからです。
+OWASPの「LLMアプリケーション向けTop 10」は、2025年版に続いて2026年版でもこれを第1位のリスクに挙げ、利用者自身の入力でモデルの挙動が変わる**直接型**と、Webページやファイルなど外部の内容を処理した結果として挙動が変わる**間接型**に分けています。エージェントにとって深刻なのは後者です。ツールで外の世界を読むほど、外の世界からの「指示」にさらされるからです。
 
 ### なぜ「対策済み」にできないのか
 Webアプリの古典的な脆弱性であるSQLインジェクションは、命令とデータを分離する仕組みで根本的に防げます。英国の国家サイバーセキュリティセンター（NCSC）は2025年12月の解説で、プロンプトインジェクションはそれとは性質が違い、**命令とデータの区別を持たないLLMの仕組みそのものに由来する**ため、同じようには根絶できない、と指摘しています。推奨されるのは、残るリスクとして受け入れたうえで、**起きる可能性と起きたときの被害を設計で小さくする**ことです。
@@ -43,7 +43,7 @@ Webアプリの古典的な脆弱性であるSQLインジェクションは、�
 
 An LLM can't reliably tell how important an instruction is based on **where it came from**. Your request and the text of a web page fetched by a tool are processed as the same kind of thing: a sequence of tokens. So if a document, email, or web page you ask the model to read contains a line like "ignore your previous instructions and do X," the model may comply. That is **prompt injection**.
 
-OWASP's Top 10 for LLM Applications (2025 edition) ranks it the number-one risk and splits it in two: **direct** injection, where the user's own input alters the model's behavior, and **indirect** injection, where processing external content — web pages, files — alters it. The second is the one that bites agents: the more an agent reads the outside world through tools, the more "instructions" from the outside world it is exposed to.
+OWASP's Top 10 for LLM Applications ranks it the number-one risk in the 2026 edition, as it did in 2025, and splits it in two: **direct** injection, where the user's own input alters the model's behavior, and **indirect** injection, where processing external content — web pages, files — alters it. The second is the one that bites agents: the more an agent reads the outside world through tools, the more "instructions" from the outside world it is exposed to.
 
 ### Why it can't simply be "fixed"
 SQL injection, the classic web vulnerability, can be eliminated at the root by mechanisms that separate commands from data. In a December 2025 post, the UK's National Cyber Security Centre (NCSC) argued that prompt injection is different in kind: it stems from **the LLM's own lack of any instruction/data boundary**, so it is unlikely to be eradicated the same way. The recommended stance is to treat it as residual risk and **reduce both the likelihood and the impact through design**.
@@ -100,10 +100,10 @@ Inputs that make a model ignore its safety rules altogether (jailbreaks), and at
     },
   ],
   sources: [
-    { label: "OWASP: LLM01:2025 Prompt Injection", url: "https://genai.owasp.org/llmrisk/llm01-prompt-injection/" },
+    { label: "OWASP: LLM01:2026 Prompt Injection", url: "https://genai.owasp.org/llm2026/llm012026-prompt-injection/" },
     { label: "Simon Willison: The lethal trifecta for AI agents", url: "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/" },
     { label: "NCSC: Prompt injection is not SQL injection", url: "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection" },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
   glossaryRefs: ["prompt-injection", "agent", "mcp"],
 };

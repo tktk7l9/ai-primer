@@ -90,7 +90,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     },
     relatedLessonIds: ["ai-basics-03", "ai-agents-03", "understanding-ai-01", "understanding-ai-02", "ai-and-japanese-02"],
     sources: [{ label: "IBM: What is a context window?", url: "https://www.ibm.com/think/topics/context-window" }],
-    lastVerified: "2026-10-06",
+    lastVerified: "2026-12-22",
   },
   {
     id: "hallucination",
@@ -101,7 +101,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     },
     relatedLessonIds: ["ai-basics-04", "ai-agents-05", "society-06", "ai-at-work-01", "ai-at-work-02", "ai-and-society-04", "ai-and-society-06", "understanding-ai-02", "understanding-ai-06", "ai-in-daily-life-01", "ai-in-daily-life-02", "ai-in-daily-life-03", "ai-in-daily-life-04", "ai-in-daily-life-05", "ai-and-historical-records-06", "ai-in-finance-01", "ai-in-finance-04"],
     sources: [{ label: "IBM: What Are AI Hallucinations?", url: "https://www.ibm.com/think/topics/ai-hallucinations" }],
-    lastVerified: "2026-10-06",
+    lastVerified: "2026-12-22",
   },
   {
     id: "multimodal",
@@ -112,7 +112,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     },
     relatedLessonIds: ["ai-basics-05", "chat-ais-07", "ai-and-society-04", "ai-and-sports-04"],
     sources: [{ label: "IBM: What is Multimodal AI?", url: "https://www.ibm.com/think/topics/multimodal-ai" }],
-    lastVerified: "2026-10-06",
+    lastVerified: "2026-12-22",
   },
   {
     id: "rag",
@@ -139,7 +139,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     },
     relatedLessonIds: ["ai-basics-06", "ai-agents-01", "ai-agents-05", "ai-at-work-06", "ai-and-society-02"],
     sources: [{ label: "IBM: What Are AI Agents?", url: "https://www.ibm.com/think/topics/ai-agents" }],
-    lastVerified: "2026-10-06",
+    lastVerified: "2026-12-22",
   },
   {
     id: "fine-tuning",
@@ -161,7 +161,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     },
     relatedLessonIds: ["ai-basics-02", "how-llms-work-02", "ai-at-work-03", "understanding-ai-06", "ai-and-sports-04"],
     sources: [{ label: "Wikipedia: Large language model", url: "https://en.wikipedia.org/wiki/Large_language_model" }],
-    lastVerified: "2026-10-06",
+    lastVerified: "2026-12-22",
   },
   {
     id: "transformer",
@@ -172,7 +172,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     },
     relatedLessonIds: ["history-04", "how-llms-work-01"],
     sources: [{ label: "Wikipedia: Attention Is All You Need", url: "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need" }],
-    lastVerified: "2026-10-06",
+    lastVerified: "2026-12-22",
   },
   {
     id: "attention",
@@ -183,7 +183,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     },
     relatedLessonIds: ["how-llms-work-01", "understanding-ai-03"],
     sources: [{ label: "Wikipedia: Attention Is All You Need", url: "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need" }],
-    lastVerified: "2026-10-06",
+    lastVerified: "2026-12-22",
   },
   {
     id: "rlhf",
@@ -194,7 +194,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     },
     relatedLessonIds: ["how-llms-work-03", "ai-and-society-03", "understanding-ai-05"],
     sources: [{ label: "IBM: What Is RLHF?", url: "https://www.ibm.com/think/topics/rlhf" }],
-    lastVerified: "2026-10-06",
+    lastVerified: "2026-12-22",
   },
   {
     id: "temperature",
@@ -205,7 +205,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     },
     relatedLessonIds: ["how-llms-work-04", "ai-at-work-04"],
     sources: [{ label: "IBM: What is LLM Temperature?", url: "https://www.ibm.com/think/topics/llm-temperature" }],
-    lastVerified: "2026-10-06",
+    lastVerified: "2026-12-22",
   },
   {
     id: "few-shot",
@@ -216,7 +216,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     },
     relatedLessonIds: ["prompting-02", "understanding-ai-04"],
     sources: [{ label: "Prompt Engineering Guide: Few-Shot Prompting", url: "https://www.promptingguide.ai/techniques/fewshot" }],
-    lastVerified: "2026-10-06",
+    lastVerified: "2026-12-22",
   },
   {
     id: "chain-of-thought",
@@ -227,7 +227,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     },
     relatedLessonIds: ["prompting-03", "understanding-ai-01"],
     sources: [{ label: "PromptHub: Chain of Thought Prompting Guide", url: "https://www.prompthub.us/blog/chain-of-thought-prompting-guide" }],
-    lastVerified: "2026-10-06",
+    lastVerified: "2026-12-22",
   },
   {
     id: "diffusion-model",
@@ -241,7 +241,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
       { label: "Britannica: Diffusion model", url: "https://www.britannica.com/technology/diffusion-model" },
       { label: "Wikipedia: Diffusion model", url: "https://en.wikipedia.org/wiki/Diffusion_model" },
     ],
-    lastVerified: "2026-10-06",
+    lastVerified: "2026-12-22",
   },
   {
     id: "ai-winter",
@@ -252,7 +252,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     },
     relatedLessonIds: ["history-02"],
     sources: [{ label: "Wikipedia: AI winter", url: "https://en.wikipedia.org/wiki/AI_winter" }],
-    lastVerified: "2026-10-06",
+    lastVerified: "2026-12-22",
   },
   {
     id: "machine-learning",
@@ -263,7 +263,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     },
     relatedLessonIds: ["ai-basics-01"],
     sources: [{ label: "IBM: What is artificial intelligence?", url: "https://www.ibm.com/think/topics/artificial-intelligence" }],
-    lastVerified: "2026-10-06",
+    lastVerified: "2026-12-22",
   },
   {
     id: "deep-learning",
@@ -274,7 +274,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     },
     relatedLessonIds: ["ai-basics-01", "history-03"],
     sources: [{ label: "IBM: What is artificial intelligence?", url: "https://www.ibm.com/think/topics/artificial-intelligence" }],
-    lastVerified: "2026-10-06",
+    lastVerified: "2026-12-22",
   },
   {
     id: "prompt",
@@ -284,8 +284,8 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
       en: "The instruction given to an AI. The more concrete its role, context, task, and format, the more targeted the answer.",
     },
     relatedLessonIds: ["prompting-01", "ai-at-work-02"],
-    sources: [{ label: "Prompt Engineering Guide", url: "https://www.promptingguide.ai/" }],
-    lastVerified: "2026-10-06",
+    sources: [{ label: "Prompt Engineering Guide", url: "https://www.promptingguide.ai/introduction/elements" }],
+    lastVerified: "2026-12-22",
   },
   {
     id: "expert-system",
@@ -296,7 +296,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     },
     relatedLessonIds: ["history-02"],
     sources: [{ label: "Wikipedia: AI winter", url: "https://en.wikipedia.org/wiki/AI_winter" }],
-    lastVerified: "2026-10-06",
+    lastVerified: "2026-12-22",
   },
   {
     id: "human-authorship",
@@ -307,7 +307,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     },
     relatedLessonIds: ["generative-media-05"],
     sources: [{ label: "U.S. Copyright Office: Copyright and Artificial Intelligence", url: "https://www.copyright.gov/ai/" }],
-    lastVerified: "2026-10-06",
+    lastVerified: "2026-12-22",
   },
   {
     id: "tool-use",
@@ -320,14 +320,14 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     sources: [
       { label: "Anthropic Docs: Tool use with Claude", url: "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview" },
     ],
-    lastVerified: "2026-10-06",
+    lastVerified: "2026-12-22",
   },
   {
     id: "mcp",
     term: { ja: "MCP（Model Context Protocol）", en: "MCP (Model Context Protocol)" },
     definition: {
-      ja: "AIアプリと外部システム（ツール・データ）の接続方法を統一するオープン規格。2024年11月にAnthropicが公開し、2025年12月にLinux Foundation傘下のAgentic AI Foundationへ寄贈された。",
-      en: "An open standard for connecting AI applications to external systems (tools and data). Released by Anthropic in November 2024 and donated to the Agentic AI Foundation under the Linux Foundation in December 2025.",
+      ja: "AIアプリと外部システム（ツール・データ）の接続方法を統一するオープン規格。2024年11月にAnthropicが公開し、2025年12月にLinux Foundation傘下のAgentic AI Foundationへ寄贈された。2026年7月28日の版で、接続の状態を保たない方式（ステートレス）に変わった。",
+      en: "An open standard for connecting AI applications to external systems (tools and data). Released by Anthropic in November 2024 and donated to the Agentic AI Foundation under the Linux Foundation in December 2025. The July 28, 2026 version made it stateless.",
     },
     relatedLessonIds: ["ai-agents-02", "ai-agents-04", "ai-at-work-06"],
     sources: [
@@ -337,7 +337,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
         url: "https://blog.modelcontextprotocol.io/posts/2025-12-09-mcp-joins-agentic-ai-foundation/",
       },
     ],
-    lastVerified: "2026-10-06",
+    lastVerified: "2026-12-22",
   },
   {
     id: "context-engineering",
@@ -353,7 +353,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
         url: "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
       },
     ],
-    lastVerified: "2026-10-06",
+    lastVerified: "2026-12-22",
   },
   {
     id: "prompt-injection",
@@ -363,8 +363,8 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
       en: "A vulnerability where text in the input, or in external content fetched by a tool, alters an LLM's behavior in unintended ways. Cases via web pages or documents are called \"indirect\" injection.",
     },
     relatedLessonIds: ["ai-agents-04", "ai-at-work-04", "ai-at-work-06", "understanding-ai-02", "ai-and-security-01", "ai-and-security-02", "ai-in-finance-05"],
-    sources: [{ label: "OWASP: LLM01:2025 Prompt Injection", url: "https://genai.owasp.org/llmrisk/llm01-prompt-injection/" }],
-    lastVerified: "2026-10-06",
+    sources: [{ label: "OWASP: LLM01:2026 Prompt Injection", url: "https://genai.owasp.org/llm2026/llm012026-prompt-injection/" }],
+    lastVerified: "2026-12-22",
   },
   {
     id: "open-weight",
@@ -377,7 +377,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     sources: [
       { label: "Open Source Initiative: The Open Source AI Definition 1.0", url: "https://opensource.org/ai/open-source-ai-definition" },
     ],
-    lastVerified: "2026-10-06",
+    lastVerified: "2026-12-22",
   },
   {
     id: "shadow-ai",
@@ -388,7 +388,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     },
     relatedLessonIds: ["society-05", "ai-at-work-01", "ai-and-security-01"],
     sources: [{ label: "IBM: What is shadow AI?", url: "https://www.ibm.com/think/topics/shadow-ai" }],
-    lastVerified: "2026-10-06",
+    lastVerified: "2026-12-22",
   },
   {
     id: "speech-to-speech",
@@ -569,17 +569,37 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     lastVerified: "2026-10-07",
   },
   {
+    id: "statistics-creation-exception",
+    term: { ja: "統計作成等の特例（個人情報保護法）", en: "Statistics-creation exception (Japan's personal information law)" },
+    definition: {
+      ja: "2026年7月に公布された改正個人情報保護法で新設された特例。大量の情報を分析する「統計作成等」（該当するAI開発を含む）だけに使う場合、双方の公表や書面での合意などを条件に、本人の同意なしで個人データを第三者へ提供できる。目的外の利用と再提供は禁止。公布から2年以内に施行される。",
+      en: "An exception added by the amendment to Japan's Act on the Protection of Personal Information promulgated in July 2026. When personal data is used only for \"statistics creation,\" meaning analysis of large amounts of information and including AI development that qualifies, it can be provided to a third party without the individual's consent if conditions such as disclosure by both sides and a written agreement are met. Other uses and onward transfer are prohibited. It takes effect within two years of promulgation.",
+    },
+    relatedLessonIds: ["society-05", "society-07"],
+    sources: [
+      {
+        label: "個人情報保護委員会: 個人情報の保護に関する法律等の一部を改正する法律（概要）（PDF、2026年7月）",
+        url: "https://www.ppc.go.jp/files/pdf/260717_kaiseihounitsuite.pdf",
+      },
+      {
+        label: "衆議院: 個人情報の保護に関する法律等の一部を改正する法律（令和8年法律第56号）",
+        url: "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22120260717056.htm",
+      },
+    ],
+    lastVerified: "2026-12-22",
+  },
+  {
     id: "eu-ai-act",
     term: { ja: "EU AI Act（AI規則）", en: "EU AI Act" },
     definition: {
-      ja: "EUの包括的なAI規制。AIをリスクの大きさで分け、禁止・厳しい義務・透明性の義務などを段階的に適用する。2024年8月1日に発効し、2026年8月2日に本格適用（高リスクAIの義務は改正により2027年12月以降に延期）。",
-      en: "The EU's comprehensive AI regulation. It sorts AI by level of risk and phases in prohibitions, strict obligations, and transparency duties. It entered into force on August 1, 2024 and became broadly applicable on August 2, 2026, with high-risk obligations postponed by amendment to December 2027 and later.",
+      ja: "EUの包括的なAI規制。AIをリスクの大きさで分け、禁止・厳しい義務・透明性の義務などを段階的に適用する。2024年8月1日に発効し、2026年8月2日に本格適用（高リスクAIの義務は改正により2027年12月以降に延期）。同年12月2日には、同意なく性的な画像などを作るAIも禁止対象に加わった。",
+      en: "The EU's comprehensive AI regulation. It sorts AI by level of risk and phases in prohibitions, strict obligations, and transparency duties. It entered into force on August 1, 2024 and became broadly applicable on August 2, 2026, with high-risk obligations postponed by amendment to December 2027 and later. AI that creates non-consensual sexual imagery was added to the prohibited practices on December 2, 2026.",
     },
     relatedLessonIds: ["society-07"],
     sources: [
       { label: "European Commission: AI Act", url: "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" },
     ],
-    lastVerified: "2026-10-07",
+    lastVerified: "2026-12-22",
   },
   {
     id: "speech-recognition",
@@ -664,7 +684,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     relatedLessonIds: ["ai-at-work-06", "ai-agents-01", "ai-agents-04", "ai-in-finance-04", "ai-and-sports-05", "ai-and-sports-06", "ai-and-nature-05"],
     sources: [
       { label: "IBM: What Is Human In The Loop (HITL)?", url: "https://www.ibm.com/think/topics/human-in-the-loop" },
-      { label: "OWASP: LLM06:2025 Excessive Agency", url: "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/" },
+      { label: "OWASP: LLM03:2026 Excessive Agency", url: "https://genai.owasp.org/llm2026/llm032026-excessive-agency/" },
     ],
     lastVerified: "2026-10-07",
   },
@@ -672,12 +692,12 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     id: "excessive-agency",
     term: { ja: "過剰なエージェンシー", en: "Excessive agency" },
     definition: {
-      ja: "LLMの出力が想定外・曖昧・操作されたものだったときに、有害な操作が実行されてしまう脆弱性。OWASPの「LLMアプリケーション向けTop 10（2025年版）」のLLM06。根本原因は、機能・権限・自律性のいずれか（または複数）が大きすぎること。",
-      en: "The vulnerability that enables damaging actions to be performed in response to unexpected, ambiguous, or manipulated outputs from an LLM — LLM06 in OWASP's Top 10 for LLM Applications (2025). Its root cause is typically one or more of excessive functionality, excessive permissions, and excessive autonomy.",
+      ja: "LLMの出力が想定外・曖昧・操作されたものだったときに、有害な操作が実行されてしまう脆弱性。OWASPの「LLMアプリケーション向けTop 10（2026年版）」のLLM03（2025年版ではLLM06）。根本原因は、機能・権限・自律性のいずれか（または複数）が大きすぎること。",
+      en: "The vulnerability that enables damaging actions to be performed in response to unexpected, ambiguous, or manipulated outputs from an LLM — LLM03 in OWASP's Top 10 for LLM Applications (2026), up from LLM06 in 2025. Its root cause is typically one or more of excessive functionality, excessive permissions, and excessive autonomy.",
     },
     relatedLessonIds: ["ai-at-work-06", "ai-agents-04"],
-    sources: [{ label: "OWASP: LLM06:2025 Excessive Agency", url: "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/" }],
-    lastVerified: "2026-10-07",
+    sources: [{ label: "OWASP: LLM03:2026 Excessive Agency", url: "https://genai.owasp.org/llm2026/llm032026-excessive-agency/" }],
+    lastVerified: "2026-12-22",
   },
   {
     id: "approval-fatigue",
@@ -2028,8 +2048,8 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     id: "jailbreak",
     term: { ja: "ジェイルブレイク（脱獄）", en: "Jailbreak" },
     definition: {
-      ja: "生成AIの安全対策（危険な依頼を断るしくみなど）をすり抜けさせ、本来は断るはずの内容を出力させようとする入力。NISTは、モデルの出力にかけられた制限を回避するための直接的なプロンプト攻撃と定義し、OWASPは、プロンプトインジェクションの一種で、安全のための決まりを丸ごと無視させるものと位置づける。",
-      en: "An input designed to get a generative AI model past its safeguards (such as refusing dangerous requests) so that it produces what it would normally refuse. NIST defines it as a direct prompting attack intended to circumvent restrictions placed on model outputs; OWASP describes it as a form of prompt injection that makes the model disregard its safety protocols entirely.",
+      ja: "生成AIの安全対策（危険な依頼を断るしくみなど）をすり抜けさせ、本来は断るはずの内容を出力させようとする入力。NISTは、モデルの出力にかけられた制限を回避するための直接的なプロンプト攻撃と定義し、OWASPは、プロンプトインジェクションのうち、安全のための決まりを破らせることを狙うものと位置づける。",
+      en: "An input designed to get a generative AI model past its safeguards (such as refusing dangerous requests) so that it produces what it would normally refuse. NIST defines it as a direct prompting attack intended to circumvent restrictions placed on model outputs; OWASP describes it as a form of prompt injection whose goal is to make the model violate its safety protocols.",
     },
     relatedLessonIds: ["ai-and-security-02", "ai-and-security-05"],
     sources: [
@@ -2037,7 +2057,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
         label: "NIST: AI 100-2 E2025 Adversarial Machine Learning（PDF、2025年3月）",
         url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf",
       },
-      { label: "OWASP: LLM01:2025 Prompt Injection", url: "https://genai.owasp.org/llmrisk/llm01-prompt-injection/" },
+      { label: "OWASP: LLM01:2026 Prompt Injection", url: "https://genai.owasp.org/llm2026/llm012026-prompt-injection/" },
     ],
     lastVerified: "2026-10-13",
   },
@@ -2045,14 +2065,14 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     id: "data-poisoning",
     term: { ja: "データポイズニング", en: "Data poisoning" },
     definition: {
-      ja: "AIの学習に使うデータに細工して、モデルに脆弱性、バックドア、偏りを持ち込む攻撃。OWASPの「LLMアプリケーション向けTop 10（2025年版）」のLLM04「データとモデルのポイズニング」に当たり、事前学習、ファインチューニング、埋め込みのどの段階のデータも狙われうる。",
-      en: "An attack that tampers with the data used to train an AI model in order to introduce vulnerabilities, backdoors, or biases. It falls under LLM04, \"Data and Model Poisoning,\" in OWASP's Top 10 for LLM Applications (2025), and data at any stage — pre-training, fine-tuning, or embedding — can be targeted.",
+      ja: "AIの学習に使うデータに細工して、モデルに脆弱性、バックドア、偏りを持ち込む攻撃。OWASPの「LLMアプリケーション向けTop 10（2026年版）」のLLM05「データとモデルのポイズニング」に当たり、事前学習、ファインチューニング、埋め込みのどの段階のデータも狙われうる。",
+      en: "An attack that tampers with the data used to train an AI model in order to introduce vulnerabilities, backdoors, or biases. It falls under LLM05, \"Data and Model Poisoning,\" in OWASP's Top 10 for LLM Applications (2026), and data at any stage — pre-training, fine-tuning, or embedding — can be targeted.",
     },
     relatedLessonIds: ["ai-and-security-03", "ai-in-finance-05"],
     sources: [
       {
-        label: "OWASP: LLM04:2025 Data and Model Poisoning",
-        url: "https://genai.owasp.org/llmrisk/llm042025-data-and-model-poisoning/",
+        label: "OWASP: LLM05:2026 Data and Model Poisoning",
+        url: "https://genai.owasp.org/llm2026/llm052026-data-and-model-poisoning/",
       },
       {
         label: "NIST: AI 100-2 E2025 Adversarial Machine Learning（PDF、2025年3月）",
@@ -2075,8 +2095,8 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
         url: "https://www.anthropic.com/research/small-samples-poison",
       },
       {
-        label: "OWASP: LLM04:2025 Data and Model Poisoning",
-        url: "https://genai.owasp.org/llmrisk/llm042025-data-and-model-poisoning/",
+        label: "OWASP: LLM05:2026 Data and Model Poisoning",
+        url: "https://genai.owasp.org/llm2026/llm052026-data-and-model-poisoning/",
       },
     ],
     lastVerified: "2026-10-13",
@@ -2101,12 +2121,12 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     id: "ai-supply-chain",
     term: { ja: "AIのサプライチェーン", en: "AI supply chain" },
     definition: {
-      ja: "AIを使うアプリができあがるまでに取り込む、外部の部品の連なり。ライブラリなどのソフトウェアに加えて、学習済みモデル、データ、LoRAアダプターなども含まれ、どこかが改ざんされるとアプリ全体が危うくなる。OWASPの「LLMアプリケーション向けTop 10（2025年版）」のLLM03。",
-      en: "The chain of outside components an AI application is built from. Besides software such as libraries, it includes pre-trained models, data, and add-ons such as LoRA adapters, and tampering anywhere along it puts the whole application at risk. It is LLM03 in OWASP's Top 10 for LLM Applications (2025).",
+      ja: "AIを使うアプリができあがるまでに取り込む、外部の部品の連なり。ライブラリなどのソフトウェアに加えて、学習済みモデル、データ、LoRAアダプターなども含まれ、どこかが改ざんされるとアプリ全体が危うくなる。OWASPの「LLMアプリケーション向けTop 10（2026年版）」のLLM04。",
+      en: "The chain of outside components an AI application is built from. Besides software such as libraries, it includes pre-trained models, data, and add-ons such as LoRA adapters, and tampering anywhere along it puts the whole application at risk. It is LLM04 in OWASP's Top 10 for LLM Applications (2026).",
     },
     relatedLessonIds: ["ai-and-security-04"],
-    sources: [{ label: "OWASP: LLM03:2025 Supply Chain", url: "https://genai.owasp.org/llmrisk/llm032025-supply-chain/" }],
-    lastVerified: "2026-10-13",
+    sources: [{ label: "OWASP: LLM04:2026 Supply Chain", url: "https://genai.owasp.org/llm2026/llm042026-supply-chain/" }],
+    lastVerified: "2026-12-22",
   },
   {
     id: "safetensors",
@@ -3206,3 +3226,8 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     lastVerified: "2026-10-13",
   },
 ];
+
+/** The entries for `ids`, in the order given; unknown ids are skipped (content.test.ts rejects them). */
+export function glossaryTerms(ids: readonly string[]): GlossaryTerm[] {
+  return ids.flatMap((id) => GLOSSARY.find((g) => g.id === id) ?? []);
+}

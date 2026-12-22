@@ -65,6 +65,6 @@ When "invent a plausible-sounding answer" looks more natural in the training dat
     { label: "Anthropic Docs: Models overview (knowledge cutoff)", url: "https://platform.claude.com/docs/en/about-claude/models/overview" },
     { label: "IBM: What Are AI Hallucinations?", url: "https://www.ibm.com/think/topics/ai-hallucinations" },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
   glossaryRefs: ["hallucination", "rag"],
 };

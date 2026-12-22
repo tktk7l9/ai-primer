@@ -1,9 +1,11 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { ALL_LESSONS, lessonBySlug, nextLesson, prevLesson } from "@/engine/content";
+import { glossaryTerms } from "@/engine/content/glossary";
 import { isLocale, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { LessonBody } from "@/components/lesson-body";
+import { LessonTerms } from "@/components/lesson-terms";
 import { LessonSidebar } from "@/components/lesson-sidebar";
 import { QuizBlock } from "@/components/quiz/quiz-block";
 import { SourcesList } from "@/components/sources-list";
@@ -125,6 +127,8 @@ export default async function LessonPage({
         </div>
 
         <LessonBody markdown={lesson.body[locale]} />
+
+        <LessonTerms terms={glossaryTerms(lesson.glossaryRefs ?? [])} locale={locale} dict={dict} />
 
         <QuizBlock
           lessonId={lesson.id}

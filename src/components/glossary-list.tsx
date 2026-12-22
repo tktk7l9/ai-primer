@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { useId, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { matchesQuery } from "@/engine/search/filter";
+import { FilterField } from "./filter-field";
 
 export interface GlossaryItem {
   readonly id: string;
@@ -32,7 +33,6 @@ export function GlossaryList({
   items: readonly GlossaryItem[];
   labels: GlossaryListLabels;
 }) {
-  const inputId = useId();
   const [query, setQuery] = useState("");
   const inputRef = useRef<HTMLInputElement>(null);
   const shown = items.filter((g) => matchesQuery([g.term, g.definition], query));
@@ -40,23 +40,15 @@ export function GlossaryList({
 
   return (
     <>
-      <div className="glossary-filter">
-        <label htmlFor={inputId}>{labels.filter}</label>
-        <input
-          ref={inputRef}
-          id={inputId}
-          type="search"
-          autoComplete="off"
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-        />
-        {/* Announced as it changes so the effect of typing is heard, not only seen (SHIG 66, 94). */}
-        <p className="glossary-count" role="status">
-          {filtering ? labels.matchCount.replace("{n}", String(shown.length)) : ""}
-        </p>
-      </div>
+      <FilterField
+        label={labels.filter}
+        query={query}
+        onQueryChange={setQuery}
+        status={filtering ? labels.matchCount.replace("{n}", String(shown.length)) : ""}
+        inputRef={inputRef}
+      />
       {shown.length === 0 && (
-        <p className="glossary-empty">
+        <p className="filter-empty">
           {labels.noMatch}{" "}
           <button
             type="button"
@@ -74,7 +66,8 @@ export function GlossaryList({
       )}
       <dl className="glossary-list">
         {shown.map((g) => (
-          <div key={g.id} className="glossary-item">
+          // The id is the target of the term links on lesson pages (/glossary#rag).
+          <div key={g.id} id={g.id} className="glossary-item">
             <dt>{g.term}</dt>
             <dd>{g.definition}</dd>
             {g.related.length > 0 && (

@@ -19,7 +19,7 @@ export const imageGenerationPractice: Lesson = {
 ### プロンプトの工夫
 - **被写体・構図・スタイル・雰囲気**を分けて書く（例: 「夕暮れの港町、俯瞰、水彩画風、ノスタルジックな雰囲気」）。
 - 参考にしたい画風や技法を具体的に挙げる（画家名・写真の種類・アート運動名など）。
-- 「〜ではない」という否定形の指示は伝わりにくいことがあるため、欲しいものを積極的に書く方が安定しやすい。
+- 「〜ではない」という否定形の指示は伝わりにくいことがあるため、欲しいものを積極的に書く方が安定しやすい（例: 「車がない」ではなく「人けのない通り」）。
 
 ### 反復して近づける
 - 一発で完璧を狙わず、生成結果を見てプロンプトを調整する（プロンプト術トラックの「反復改善」と同じ考え方）。
@@ -35,7 +35,7 @@ Getting good results from image generation builds on the "be concrete" idea from
 ### Prompt techniques
 - Separate **subject, composition, style, and mood** in your description (e.g., "a harbor town at dusk, aerial view, watercolor style, nostalgic mood").
 - Reference specific styles or techniques you want (an artist's name, a photography genre, an art movement).
-- Negative instructions ("not X") can be less reliable — describing what you *do* want tends to work better.
+- Negative instructions ("not X") can be less reliable — describing what you *do* want tends to work better (e.g., "an empty street" instead of "no cars").
 
 ### Iterate toward what you want
 - Don't expect perfection in one shot — look at the result and adjust the prompt (the same "iteration" idea from the Prompting track).
@@ -61,11 +61,15 @@ Resolution and aspect-ratio settings, and generating multiple candidates to choo
   ],
   sources: [
     { label: "OpenAI Docs: Image generation", url: "https://developers.openai.com/api/docs/guides/image-generation" },
-    { label: "Google Cloud: Imagen prompt guide", url: "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/img-gen-prompt-guide" },
+    { label: "Google DeepMind: Nano Banana prompt guide", url: "https://deepmind.google/models/gemini-image/prompt-guide/" },
+    {
+      label: "Google Cloud: The ultimate Nano Banana prompting guide",
+      url: "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+    },
     {
       label: "Scale AI: Diffusion Models: A Practical Guide",
       url: "https://scale.com/guides/diffusion-models-guide",
     },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
 };

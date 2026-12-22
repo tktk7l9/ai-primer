@@ -334,6 +334,55 @@ body > div[lang] > main {
   color: var(--ink);
 }
 
+/* ---------- Lesson search (home) ---------- */
+
+.lesson-search {
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.lesson-search .filter-field {
+  max-width: 34rem;
+  margin-top: 0;
+}
+
+.lesson-results {
+  list-style: none;
+  margin: 0.6rem 0 2rem;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.lesson-results a {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.7rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.lesson-results a:hover {
+  border-color: var(--accent);
+}
+
+.lesson-result-track {
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+
+.lesson-result-title {
+  font-weight: 600;
+}
+
+.lesson-result-summary {
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+
 .track-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -953,6 +1002,42 @@ body > div[lang] > main {
 
 /* ---------- Sources and pager ---------- */
 
+/* Glossary terms used in the lesson, between the body and the quiz. */
+.lesson-terms {
+  margin: 1.8rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+}
+
+.lesson-terms-label {
+  color: var(--ink-soft);
+}
+
+.lesson-terms ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.lesson-terms a {
+  display: inline-block;
+  color: var(--accent);
+  text-decoration: none;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.25rem 0.7rem;
+}
+
+.lesson-terms a:hover {
+  border-color: var(--accent);
+}
+
 .sources {
   margin: 2.5rem 0 0;
   border-top: 1px dashed var(--line);
@@ -1257,20 +1342,21 @@ body > div[lang] > main {
 
 /* ---------- Glossary ---------- */
 
-/* Instant filter above the list (SHIG 22, 51); the field is a 44px target (78). */
-.glossary-filter {
+/* Instant filter above a list (SHIG 22, 51), also used by the lesson search on the home
+   page; the field is a 44px target (78). */
+.filter-field {
   display: grid;
   grid-template-columns: 1fr;
   gap: 0.4rem;
   margin: 1.2rem 0 0.4rem;
 }
 
-.glossary-filter label {
+.filter-field label {
   font-size: 0.85rem;
   color: var(--ink-soft);
 }
 
-.glossary-filter input {
+.filter-field input {
   width: 100%;
   min-height: 44px;
   padding: 0.5rem 0.8rem;
@@ -1281,12 +1367,12 @@ body > div[lang] > main {
   border-radius: var(--radius);
 }
 
-.glossary-filter input:focus-visible {
+.filter-field input:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 
-.glossary-count {
+.filter-count {
   margin: 0;
   min-height: 1.4em;
   font-family: var(--mono);
@@ -1294,7 +1380,7 @@ body > div[lang] > main {
   color: var(--ink-soft);
 }
 
-.glossary-empty {
+.filter-empty {
   margin: 1rem 0;
   color: var(--ink-soft);
 }
@@ -1322,6 +1408,12 @@ body > div[lang] > main {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: 0.9rem 1.1rem;
+  /* Clear the sticky header when a lesson links straight to a term. */
+  scroll-margin-top: 7rem;
+}
+
+.glossary-item:target {
+  border-color: var(--accent);
 }
 
 .glossary-item dt {

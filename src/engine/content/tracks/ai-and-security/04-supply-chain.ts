@@ -16,8 +16,8 @@ export const supplyChain: Lesson = {
 
 ソフトウェアは、自分で書いたコードだけでなく、外から取り込んだ多くの部品（ライブラリやパッケージ）の上に成り立っています。この部品の連なりがサプライチェーンで、どこか1か所が改ざんされると全体が危うくなります。IPAの「情報セキュリティ10大脅威 2026」でも、組織向けの2位は「サプライチェーンや委託先を狙った攻撃」でした。
 
-OWASPの「LLMアプリケーション向けTop 10（2025年版）」のLLM03「サプライチェーン」は、AIではこのリスクがコードと依存関係だけでなく、外部の学習済みモデルやデータにも広がると指摘しています。たとえば:
-- **中身を確かめにくいモデル**: モデルは中身の見えないブラックボックスで、ソースコードのように読んで確かめても、安全の保証はほとんど得られない。隠れたバックドアなどを含んでいても、公開サイトの安全評価で見つからないことがある。
+OWASPの「LLMアプリケーション向けTop 10（2026年版）」のLLM04「サプライチェーン」は、AIではこのリスクがコードと依存関係だけでなく、外部の学習済みモデルやデータにも広がると指摘しています。たとえば:
+- **中身を確かめにくいモデル**: モデルは中身を十分に確かめるのが難しく、ファイルを調べるだけでは振る舞いの安全までは確かめられない。
 - **出どころの保証が弱い**: モデルの説明書（モデルカード）は情報を伝えるが、出どころは保証しない。攻撃者が提供者のアカウントを乗っ取ったり、似たアカウントを作ったりするおそれがある。
 - **後から足す部品**: LoRAアダプターのように元のモデルに足す部品に悪意があると、元のモデルの安全性が損なわれる。
 
@@ -40,7 +40,7 @@ IPAの解説書は、この手口の流れを、攻撃者がAIの挙げそうな
 
 ## 出どころを確かめる習慣
 OWASPの対策と、ここまでの文書から、実践できることをまとめます。
-- **モデルは確かめられる出どころから**: 入手したら、署名やファイルのハッシュ値で改ざんがないかを確かめる（OWASP）。
+- **モデルは確かめられる出どころから**: 入手したら、署名やファイルのハッシュ値で改ざんがないかを確かめる。ただし署名でわかるのは出どころと改ざんの有無で、安全かどうかではない（OWASP）。
 - **部品の一覧を最新に保つ**: 使っている部品の一覧（SBOM）を管理し、脆弱性の情報を追って更新する（OWASP）。
 - **pickle形式は信頼できるものだけ**: 他人が作ったモデルは、できればsafetensors形式のものを選ぶ（Hugging Face、PyTorch）。
 - **AIが挙げたパッケージは実在を確かめる**: 公式のパッケージの置き場に本当にあるか、名前が本物と紛らわしくないかを確かめてからインストールする。`,
@@ -48,8 +48,8 @@ OWASPの対策と、ここまでの文書から、実践できることをまと
 
 Software rests not only on the code you write yourself but on many parts brought in from outside (libraries and packages). This chain of parts is the supply chain, and tampering at any one point puts the whole at risk. In IPA's "10 Major Information Security Threats 2026," number 2 on the list for organizations was "attacks targeting supply chains and contractors."
 
-LLM03, "Supply Chain," in OWASP's "Top 10 for LLM Applications (2025)," points out that with AI the risk extends beyond code and dependencies to third-party pre-trained models and data. For example:
-- **Models are hard to inspect**: models are binary black boxes, and unlike source code, static inspection offers little security assurance. A model can contain hidden backdoors or other malicious features that a model repository's safety evaluations did not catch.
+LLM04, "Supply Chain," in OWASP's "Top 10 for LLM Applications (2026)," points out that with AI the risk extends beyond code and dependencies to third-party pre-trained models and data. For example:
+- **Models are hard to inspect**: model files are hard to inspect fully, and examining the file alone cannot establish that the model behaves safely.
 - **Weak provenance**: model documentation (model cards) informs users but does not guarantee where a model came from. Attackers may compromise a supplier's account on a model repository or create a look-alike account.
 - **Add-on parts**: if an add-on such as a LoRA adapter is malicious, it compromises the integrity and security of the base model.
 
@@ -72,7 +72,7 @@ The study "Asleep at the Keyboard?" (published in August 2021 and accepted at IE
 
 ## The habit of checking where things come from
 Drawing on OWASP's mitigations and the documents above:
-- **Get models from verifiable sources**: once downloaded, check them for tampering with signatures and file hashes (OWASP).
+- **Get models from verifiable sources**: once downloaded, check them for tampering with signatures and file hashes. A signature proves origin and integrity, not safety (OWASP).
 - **Keep an up-to-date list of components**: maintain a software bill of materials (SBOM), follow vulnerability information, and update (OWASP).
 - **Load pickle files only from sources you trust**: for models made by others, prefer the safetensors format where you can (Hugging Face, PyTorch).
 - **Check that a package suggested by AI is real**: before installing, confirm it actually exists in the official package registry and that its name isn't confusingly similar to the real one.`,
@@ -132,7 +132,7 @@ Drawing on OWASP's mitigations and the documents above:
     },
   ],
   sources: [
-    { label: "OWASP: LLM03:2025 Supply Chain", url: "https://genai.owasp.org/llmrisk/llm032025-supply-chain/" },
+    { label: "OWASP: LLM04:2026 Supply Chain", url: "https://genai.owasp.org/llm2026/llm042026-supply-chain/" },
     { label: "Hugging Face: Pickle Scanning", url: "https://huggingface.co/docs/hub/security-pickle" },
     { label: "PyTorch: torch.load", url: "https://docs.pytorch.org/docs/stable/generated/torch.load.html" },
     { label: "Hugging Face: Safetensors", url: "https://huggingface.co/docs/safetensors/index" },

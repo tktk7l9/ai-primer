@@ -54,6 +54,6 @@ As a conversation grows, older turns can get pushed out of the window, making th
     { label: "Anthropic Docs: Context windows", url: "https://platform.claude.com/docs/en/build-with-claude/context-windows" },
     { label: "IBM: What is a context window?", url: "https://www.ibm.com/think/topics/context-window" },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
   glossaryRefs: ["token", "context-window"],
 };

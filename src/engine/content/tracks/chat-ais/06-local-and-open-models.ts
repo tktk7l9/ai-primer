@@ -109,6 +109,6 @@ Confidential data that can't leave the building, an unreliable connection, heavy
     { label: "Google AI for Developers: Gemma models overview", url: "https://ai.google.dev/gemma/docs/core" },
     { label: "Ollama Docs", url: "https://docs.ollama.com/" },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
   glossaryRefs: ["open-weight", "llm", "fine-tuning"],
 };

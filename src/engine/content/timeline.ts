@@ -2339,6 +2339,36 @@ export const TIMELINE: readonly TimelineEvent[] = [
     sources: [{ label: "OpenAI: GPT-5.6", url: "https://openai.com/index/gpt-5-6/" }],
   },
   {
+    id: "2026-japan-personal-information-act-amendment",
+    date: "2026-07-17",
+    precision: "day",
+    title: { ja: "改正個人情報保護法が公布、AI開発の特例と課徴金を新設", en: "Japan Amends Its Personal Information Law, Adding an AI-Related Exception and Surcharges" },
+    summary: {
+      ja: "7月10日に成立した改正個人情報保護法（令和8年法律第56号）が公布された。AI開発を含む「統計作成等」だけに使う場合に、公表や書面での合意などを条件として、本人の同意なしで個人データを第三者へ提供できる特例を設けた。重大な違反で得た利益に相当する額を納めさせる課徴金の制度も加わった。主な部分は公布から2年以内に施行される。",
+      en: "The amendment passed on July 10 (Act No. 56 of 2026) was promulgated. It allows personal data to be provided to third parties without consent when used only for \"statistics creation,\" which includes qualifying AI development, under conditions such as public disclosure and a written agreement. It also introduces surcharges equal to the profit gained from serious violations. The main parts take effect within two years of promulgation.",
+    },
+    sources: [
+      { label: "個人情報保護委員会: 令和8年 改正個人情報保護法について", url: "https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou" },
+      {
+        label: "衆議院: 個人情報の保護に関する法律等の一部を改正する法律（令和8年法律第56号）",
+        url: "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22120260717056.htm",
+      },
+    ],
+  },
+  {
+    id: "2026-mcp-stateless",
+    date: "2026-07-28",
+    precision: "day",
+    title: { ja: "MCPの新しい版が公開、ステートレスな方式へ", en: "MCP's New Version Moves to a Stateless Design" },
+    summary: {
+      ja: "AIと外部のツールをつなぐ規格MCPの2026-07-28版が公開された。接続の状態を保ち続ける方式をやめ、1回の要求ごとに完結する方式に変えた。サーバーを増やして大勢の利用をさばきやすくなる。古い機能の廃止には少なくとも12か月の猶予を置く方針も定めた。",
+      en: "The 2026-07-28 version of MCP, the standard for connecting AI to outside tools, was published. It drops long-lived sessions so that each request stands on its own, which makes it easier to serve many users across many servers, and sets a policy of at least twelve months' notice before old features are removed.",
+    },
+    sources: [
+      { label: "MCP Blog: The 2026-07-28 specification", url: "https://blog.modelcontextprotocol.io/posts/2026-07-28/" },
+    ],
+  },
+  {
     id: "2026-eu-ai-act-applicable",
     date: "2026-08-02",
     precision: "day",
@@ -2535,6 +2565,23 @@ export const TIMELINE: readonly TimelineEvent[] = [
       { label: "Grok: Cursor is now Grok Build（2026-11-30）", url: "https://grok.com/news/cursor-is-now-grok-build" },
       { label: "OpenAI: Our decision on Cursor following its acquisition by SpaceX", url: "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/" },
       { label: "Wikipedia: Cursor (company)", url: "https://en.wikipedia.org/wiki/Cursor_(company)" },
+    ],
+  },
+  {
+    id: "2026-eu-nudification-ban",
+    date: "2026-12-02",
+    precision: "day",
+    title: { ja: "EU、同意なく性的な画像を作るAIの禁止を適用開始", en: "The EU's Ban on AI \"Nudification\" Starts to Apply" },
+    summary: {
+      ja: "7月に発効したAI Actの改正（AIオムニバス）により、本人の同意なく性的な画像・動画・音声を作るAIと、児童の性的虐待コンテンツを作るAIが、EUで禁止されるAIに加わった。8月2日より前から提供されていた生成AIにも、生成物へ機械が読み取れる印を付ける義務が適用され始めた。",
+      en: "Under the AI Act amendment that entered into force in July (the AI Omnibus), AI that creates sexual images, video, or audio of a person without consent and AI that creates child sexual abuse material became prohibited in the EU. The duty to mark AI output in a machine-readable way also began to apply to generative AI that was on the market before August 2.",
+    },
+    sources: [
+      { label: "European Commission: AI Act", url: "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" },
+      {
+        label: "European Parliament: AI Act: EP approves simplification measures and “nudifier” app ban（2026-06）",
+        url: "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban",
+      },
     ],
   },
   {

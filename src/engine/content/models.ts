@@ -34,7 +34,7 @@ export const MODELS: readonly ModelEntry[] = [
       { label: "OpenAI: ChatGPT", url: "https://openai.com/chatgpt/overview/" },
       { label: "OpenAI Docs: Models", url: "https://developers.openai.com/api/docs/models" },
     ],
-    lastVerified: "2026-11-02",
+    lastVerified: "2026-12-22",
   },
   {
     id: "claude",

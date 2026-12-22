@@ -22,7 +22,7 @@ AIのルールの作り方には大きく2つあります。法律で義務を�
 正式名称は「人工知能関連技術の研究開発及び活用の推進に関する法律」（令和7年法律第53号、略称「AI法」）です。2025年6月4日に公布・一部施行され、9月1日に全面施行されました。
 - **推進のための法律**: 首相を本部長とする**人工知能戦略本部**を内閣に置き、政府が「**人工知能基本計画**」を定めます。
 - **リスクへの目配り**: 基本理念は、不正な目的や不適切な方法で使われると、犯罪への利用・個人情報の漏えい・著作権の侵害などを助長するおそれがあるとして、透明性の確保などの施策を求めています。国は、権利利益の侵害が生じた事案を分析し、事業者などへの**指導・助言・情報の提供**を行います。
-- **罰則の規定はない**: 違反を罰する規定は置かれていません。一方で、個人情報保護法や著作権法など既存の法律は、AIを使う場面でもこれまでどおり適用されます。
+- **罰則の規定はない**: 違反を罰する規定は置かれていません。一方で、個人情報保護法や著作権法など既存の法律は、AIを使う場面でもこれまでどおり適用されます。個人情報保護法は2026年7月に改正され、AI開発に関わる特例と課徴金の制度が加わりました。主な部分の施行はこれからです（[仕事でAIを使うときの情報の扱い](/ja/learn/society/data-privacy-at-work)のレッスン参照）。
 - **それぞれの責務**: AIを事業活動に活用する「活用事業者」は国や自治体の施策に協力しなければならないとされ、国民は、AIへの理解と関心を深め、施策に協力するよう**努める**ものとされています（努力義務）。
 
 ### 日本: AI事業者ガイドライン — 仕事でAIを使う人の指針
@@ -37,6 +37,7 @@ EUのAI Act（AI規則）は、AIをリスクの大きさで分け、禁止・�
 - 2025年2月2日: 禁止されるAI（有害な操作・社会的スコアリングなど）と、AIリテラシーの規定が適用
 - 2025年8月2日: 汎用AIモデルの提供者の義務が適用
 - 2026年8月2日: 本格適用（チャットボットであることの表示などの**透明性の義務**を含む）
+- 2026年12月2日: 本人の同意なく性的な画像・動画・音声を作るAIと、児童の性的虐待コンテンツを作るAIが、禁止されるAIに加わる。2026年8月2日より前から提供されていた生成AIにも、生成物に機械が読み取れる印を付ける義務が適用
 - 雇用・教育などの分野の**高リスクAI**の義務は、2026年7月27日に発効した改正（AIオムニバス）で延期され、2027年12月2日から適用（規制対象の製品に組み込まれるものは2028年8月2日から）
 
 利用者として目にする変化は、主に透明性の義務です。チャットボットと話すときはAIだと知らされ、ディープフェイクや、公共の関心事を知らせる目的で公開されるAI生成の文章には、AIによるものだという表示が求められます（ディープフェイクのレッスン参照）。
@@ -57,7 +58,7 @@ There are two broad ways to make rules for AI: write obligations into law, or en
 Its full name is the Act on Promotion of Research and Development, and Utilization of AI-related Technology (Act No. 53 of 2025), known as the "AI Act." It was promulgated and partly took effect on June 4, 2025, and took full effect on September 1, 2025.
 - **A law to promote AI**: it sets up an **Artificial Intelligence Strategy Headquarters** in the Cabinet, headed by the Prime Minister, and has the government adopt an **Artificial Intelligence Basic Plan**.
 - **Attention to risk**: its basic principles note that AI used for improper purposes or in inappropriate ways may facilitate crime, leaks of personal information, copyright infringement, and other harms, and call for measures such as ensuring transparency. The national government analyzes cases where people's rights and interests were harmed and provides **guidance, advice, and information** to businesses and others.
-- **No penalty provisions**: the Act contains no provisions punishing violations. Existing laws, such as the personal information protection law and copyright law, continue to apply when AI is used.
+- **No penalty provisions**: the Act contains no provisions punishing violations. Existing laws, such as the personal information protection law and copyright law, continue to apply when AI is used. The personal information law was amended in July 2026 to add an exception relevant to AI development and a surcharge system; its main parts have yet to take effect (see [handling information when using AI at work](/en/learn/society/data-privacy-at-work)).
 - **Responsibilities**: businesses that use AI in their business activities must cooperate with national and local government measures, while citizens are to **endeavor** to deepen their understanding of and interest in AI and to cooperate with those measures (a duty of effort).
 
 ### Japan: the AI Guidelines for Business — for people using AI at work
@@ -72,6 +73,7 @@ The EU's AI Act sorts AI by level of risk and treats each level differently: pro
 - February 2, 2025: prohibited practices (such as harmful manipulation and social scoring) and AI literacy obligations apply
 - August 2, 2025: obligations for providers of general-purpose AI models apply
 - August 2, 2026: becomes broadly applicable, including **transparency duties** such as telling people they are talking to a chatbot
+- December 2, 2026: AI that creates sexual images, video, or audio of a person without their consent, and AI that creates child sexual abuse material, join the list of prohibited practices. The duty to mark AI output in a machine-readable way also starts to apply to generative AI that was already on the market before August 2, 2026
 - Obligations for **high-risk AI** in areas such as employment and education were postponed by an amendment (the "AI Omnibus") that entered into force on July 27, 2026; they apply from December 2, 2027 (and from August 2, 2028 for AI built into regulated products)
 
 What you will notice as a user is mainly the transparency duties: you are told when you are talking to a chatbot, and deepfakes and AI-generated text published to inform the public on matters of public interest must be disclosed as AI-made (see the deepfakes lesson).
@@ -139,8 +141,13 @@ Scope matters too. Businesses outside the EU can be covered when they place AI o
       url: "https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02ryutsu20_04000019.html",
     },
     { label: "European Commission: AI Act", url: "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" },
+    {
+      label: "European Parliament: AI Act: EP approves simplification measures and “nudifier” app ban（2026-06）",
+      url: "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban",
+    },
+    { label: "個人情報保護委員会: 令和8年 改正個人情報保護法について", url: "https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou" },
     { label: "AI Act Service Desk: Article 2 (Scope)", url: "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-2" },
   ],
-  lastVerified: "2026-10-07",
+  lastVerified: "2026-12-22",
   glossaryRefs: ["ai-promotion-act", "ai-guidelines-for-business", "eu-ai-act"],
 };

@@ -62,5 +62,5 @@ LLMs existed before ChatGPT — GPT-3 (2020, 175 billion parameters) among them 
       url: "https://www.history.com/this-day-in-history/november-30/chatgpt-released-openai",
     },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
 };

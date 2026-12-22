@@ -99,6 +99,6 @@ Even with large context windows, as the number of tokens in the window grows, th
     },
     { label: "IBM: What is a context window?", url: "https://www.ibm.com/think/topics/context-window" },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
   glossaryRefs: ["context-engineering", "context-window", "agent"],
 };

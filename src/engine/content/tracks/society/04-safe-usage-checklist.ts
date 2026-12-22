@@ -148,6 +148,6 @@ Here's a checklist for everyday use, drawing on every track in this course.
   sources: [
     { label: "IBM: What Are AI Hallucinations?", url: "https://www.ibm.com/think/topics/ai-hallucinations" },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
   glossaryRefs: ["hallucination"],
 };

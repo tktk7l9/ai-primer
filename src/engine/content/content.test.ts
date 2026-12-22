@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { ALL_LESSONS, TRACKS, lessonById, lessonBySlug, nextLesson, prevLesson, trackById } from "./index";
 import { TRACK_IDS } from "./types";
-import { GLOSSARY } from "./glossary";
+import { GLOSSARY, glossaryTerms } from "./glossary";
 import { MODELS } from "./models";
 import { TIMELINE } from "./timeline";
 import { renderMarkdown } from "@/engine/markdown/render";
@@ -269,6 +269,10 @@ describe("lookup functions", () => {
     expect(nextLesson(first.lesson.id)?.lesson.id).toBe(second.lesson.id);
     expect(nextLesson(last.lesson.id)).toBeNull();
     expect(nextLesson("no-such-lesson")).toBeNull();
+  });
+
+  it("glossaryTerms keeps the order asked for and skips unknown ids", () => {
+    expect(glossaryTerms(["rag", "no-such-term", "llm"]).map((g) => g.id)).toEqual(["rag", "llm"]);
   });
 
   it("prevLesson returns the previous in study order, and null at the start or for unknown ids", () => {
