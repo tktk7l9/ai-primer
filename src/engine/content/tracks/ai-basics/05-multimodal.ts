@@ -59,6 +59,6 @@ Since the mid-2020s, the major chat AIs (ChatGPT, Claude, Gemini, Grok) have all
     { label: "Google AI for Developers: Video understanding", url: "https://ai.google.dev/gemini-api/docs/video-understanding" },
     { label: "IBM: What is Multimodal AI?", url: "https://www.ibm.com/think/topics/multimodal-ai" },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
   glossaryRefs: ["multimodal"],
 };

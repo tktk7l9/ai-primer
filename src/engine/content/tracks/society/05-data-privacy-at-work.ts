@@ -31,6 +31,13 @@ AIに文章を入力するという行為は、その内容を**他社のサー�
 - 本人の同意なく**個人データ**を入力し、それが回答の生成以外の目的（機械学習など）で扱われると、個人情報保護法に違反するおそれがある。そのため、**提供事業者がそのデータを機械学習に利用しないこと等を十分に確認する**こと。
 - 一般の利用者も、入力した個人情報が学習に使われ、他の情報と結びついて出力されるリスクを踏まえ、提供事業者の利用規約やプライバシーポリシーを確認して判断すること。
 
+### 2026年に成立した法改正
+個人情報保護法の改正が2026年7月10日に成立し、17日に公布されました。罰則の見直しなど一部は公布の6か月後から、主な部分は公布から2年以内に政令で定める日から施行されます。AIに関わるおもな点は次の2つです。
+- **統計作成等の特例**: AI開発のうち「統計作成等」に当たるものだけに使う場合に、本人の同意なしで個人データを他社へ提供できるようになります。提供する側と受け取る側の双方による公表や書面での合意が条件で、ほかの目的に使うことや再提供は禁じられます。
+- **課徴金**: 本人の数が1,000人を超えるような大きな違反で利益を得た事業者に、その利益に当たる額の納付を命じる制度ができます。
+
+この特例は、顧客の情報をチャットAIに入れて回答を得る使い方を広く認めるものではありません。細かな条件は委員会規則で決まるため、施行までは上の注意喚起に沿って扱い、個人情報保護委員会の発表を確かめてください。
+
 ### 実践のコツ
 - 個人情報や機密情報は、**入れなくても済む形に加工してから**使う（名前を記号に置き換える、必要な部分だけ抜き出す）。
 - 手元の端末で完結させたい情報には、ローカルで動くモデルという選択肢もあります（主要チャットAI比較トラックのレッスン参照）。
@@ -53,6 +60,13 @@ In June 2023, Japan's Personal Information Protection Commission (PPC) issued a 
 - When a business enters **prompts containing personal information**, confirm the use stays within the specified purpose of use.
 - Entering **personal data** without the individual's consent, where that data is then handled for purposes beyond generating the response (such as machine learning), may violate the Act on the Protection of Personal Information. Businesses should therefore **confirm that the provider does not use that data for machine learning**.
 - Individual users should also weigh the risk that personal information they enter may be used for training and surface in outputs combined with other information, and check the provider's terms and privacy policy before deciding.
+
+### The 2026 amendment
+An amendment to the Act on the Protection of Personal Information passed on July 10, 2026 and was promulgated on July 17. Some parts, such as revised penalties, take effect six months after promulgation; the main parts take effect on a date set by cabinet order within two years of it. Two points matter most for AI:
+- **An exception for "statistics creation"**: personal data can be provided to another company without the individual's consent when it is used only for AI development that counts as creating statistics. Both sides must publish what they are doing and agree in writing, and using the data for anything else or passing it on is prohibited.
+- **Surcharges**: a business that profits from a serious violation, such as one affecting more than 1,000 people, can be ordered to pay an amount equal to that profit.
+
+The exception does not broadly permit entering customer data into a chat AI to get answers. The details will be set by the PPC's rules, so until the law takes effect, follow the guidance above and check the PPC's announcements.
 
 ### Practical habits
 - Where you can, **strip or mask** personal and confidential details before use — replace names with placeholders, extract only the needed part.
@@ -98,6 +112,19 @@ In June 2023, Japan's Personal Information Protection Commission (PPC) issued a 
       label: "個人情報保護委員会: 生成AIサービスの利用に関する注意喚起等（2023年6月2日）",
       url: "https://www.ppc.go.jp/news/careful_information/230602_AI_utilize_alert/",
     },
+    {
+      label: "個人情報保護委員会: FAQ 個人データを生成AIのプロンプトに入力する際の留意点",
+      url: "https://www.ppc.go.jp/all_fad_index/fad2-3-3-q1/",
+    },
+    { label: "個人情報保護委員会: 令和8年 改正個人情報保護法について", url: "https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou" },
+    {
+      label: "個人情報保護委員会: 個人情報の保護に関する法律等の一部を改正する法律（概要）（PDF、2026年7月）",
+      url: "https://www.ppc.go.jp/files/pdf/260717_kaiseihounitsuite.pdf",
+    },
+    {
+      label: "衆議院: 個人情報の保護に関する法律等の一部を改正する法律（令和8年法律第56号）",
+      url: "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22120260717056.htm",
+    },
     { label: "OpenAI Docs: Your data", url: "https://developers.openai.com/api/docs/guides/your-data" },
     {
       label: "Anthropic Privacy Center: Is my data used for model training?",
@@ -105,6 +132,6 @@ In June 2023, Japan's Personal Information Protection Commission (PPC) issued a 
     },
     { label: "IBM: What is shadow AI?", url: "https://www.ibm.com/think/topics/shadow-ai" },
   ],
-  lastVerified: "2026-10-06",
-  glossaryRefs: ["shadow-ai", "open-weight"],
+  lastVerified: "2026-12-22",
+  glossaryRefs: ["shadow-ai", "statistics-creation-exception", "open-weight"],
 };

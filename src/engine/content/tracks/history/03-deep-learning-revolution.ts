@@ -63,5 +63,5 @@ This win marked a shift from hand-engineered features to features learned automa
       url: "https://www.pinecone.io/learn/series/image-search/imagenet/",
     },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
 };

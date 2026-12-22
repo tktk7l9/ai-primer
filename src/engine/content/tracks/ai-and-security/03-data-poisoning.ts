@@ -16,15 +16,16 @@ export const dataPoisoning: Lesson = {
 
 AIへの攻撃には、できあがったモデルに入力で仕掛けるもののほかに、モデルが学ぶ段階で仕掛けるものがあります。米国立標準技術研究所（NIST）の報告書（2025年3月）は、学習データの一部を差し込んだり書き換えたりする**データポイズニング**と、モデルそのもの（パラメータ）を操る**モデルポイズニング**を区別しています。
 
-OWASPの「LLMアプリケーション向けTop 10（2025年版）」は、これをLLM04「データとモデルのポイズニング」として挙げ、脆弱性やバックドア、偏りを持ち込む攻撃は次のどの段階でも起こりうるとしています。
+OWASPの「LLMアプリケーション向けTop 10（2026年版）」は、これをLLM05「データとモデルのポイズニング」として挙げ、有害な振る舞いや偏り、弱点を持ち込む攻撃は、次のような段階で起こりうるとしています。
 - **事前学習**: 大量の一般的なデータから学ぶ段階
 - **ファインチューニング**: 特定の作業に合わせて追加で学ばせる段階
 - **埋め込み**: 文章を数値のベクトルに変える段階（RAGなどで使う）
+- **モデルの再利用と継続学習**: 公開されたモデルを土台にしたり、運用しながら学ばせ続けたりする段階
 
-検証されていない外部のデータを使うほど危険が高まる、とも指摘しています。
+外部のデータセットやRAG、共有のモデル置き場に頼るほど危険が高まる、とも指摘しています。
 
 ## 合図でだけ動くバックドア
-ポイズニングで仕込めるものの1つが**バックドア**です。ふだんは正常に振る舞い、特定の合図（トリガー）が入力に含まれたときだけ、隠れた振る舞いをします。OWASPは、引き金が引かれるまで振る舞いが変わらないため、テストで見つけにくいと指摘しています。
+ポイズニングで仕込めるものの1つが**バックドア**です。ふだんは正常に振る舞い、特定の合図（トリガー）が入力に含まれたときだけ、隠れた振る舞いをします。OWASPは、引き金が引かれるまで振る舞いが変わらないことがあると指摘しています。そのため、ふつうのテストでは見つけにくいのです。
 
 ## 250件の文書で足りた
 Anthropicは2025年10月9日、英国のAIセキュリティ研究所（UK AISI）、アラン・チューリング研究所と共同で、これまでで最大規模とするポイズニングの研究を発表しました。
@@ -42,26 +43,27 @@ Anthropicは2025年10月9日、英国のAIセキュリティ研究所（UK AISI�
 ## 作る側の対策
 OWASPは、次のような対策を挙げています。
 - データの出どころと加工の履歴を記録する（ML-BOMなどの部品表を使う）。
-- 開発のすべての段階でデータの正当性を確かめ、データの提供元を慎重に選ぶ。
+- 取り込むデータを検証し、データの提供元を慎重に選ぶ。
 - 検証されていないデータにモデルが触れないよう、隔離した環境で扱う。
-- データの版を管理して、書き換えに気づけるようにする。
-- レッドチーミングで頑健さを試し、学習中の損失の値やモデルの振る舞いを監視する。
+- データの版を管理して、問題があれば前の版に戻せるようにする。
+- レッドチーミングで合図つきのバックドアを探し、異常な動きや振る舞いの変化を監視する。
 
 NISTの報告書が指摘するように、こうした対策の多くは経験にもとづくもので、完全な保証はありません。研究チームも、毒の件数が少なくても大規模に見つけられる防御が必要だとしています。
 
 ## 使う側にできること
-- **AIの答えを信頼できる情報源で確かめる**: OWASPも、ポイズニングの兆候に気づく手段として、モデルの出力を信頼できる情報源と照らし合わせることを挙げています。
+- **AIの答えを信頼できる情報源で確かめる**: OWASPの2025年版は、ポイズニングの兆候に気づく手段として、モデルの出力を信頼できる情報源と照らし合わせることを挙げています。
 - **自分で学ばせるデータの出どころを確かめる**: ファインチューニングをしたり、RAGで文書を読ませたりするときは、入れるデータがどこから来たかを確かめます。`,
     en: `## Attacks on the learning stage
 
 Besides attacks that feed inputs to a finished model, some attacks target the stage where the model learns. A March 2025 report by the US National Institute of Standards and Technology (NIST) distinguishes **data poisoning**, where an attacker inserts or modifies part of the training data, from **model poisoning**, where the attacker controls the model itself (its parameters).
 
-OWASP's "Top 10 for LLM Applications (2025)" lists this as LLM04, "Data and Model Poisoning," and says manipulation that introduces vulnerabilities, backdoors, or biases can happen at any of these stages:
+OWASP's "Top 10 for LLM Applications (2026)" lists this as LLM05, "Data and Model Poisoning," and says attacks that plant harmful behavior, bias, or exploitable weaknesses can happen at stages such as:
 - **Pre-training**: learning from large amounts of general data
 - **Fine-tuning**: additional training to adapt the model to specific tasks
 - **Embedding**: converting text into numerical vectors (used in RAG and similar systems)
+- **Model reuse and continuous learning**: building on a published model, or continuing to train a model while it is in use
 
-It also notes that the risk is higher with external data sources that have not been verified.
+It also notes that the risk grows as organizations rely on external datasets, RAG, and shared model repositories.
 
 ## Backdoors that wait for a trigger
 One thing poisoning can plant is a **backdoor**. The model behaves normally until a specific trigger appears in its input, and only then shows a hidden behavior. Because the behavior stays unchanged until the trigger fires, OWASP notes, backdoors are hard to test for and detect.
@@ -82,15 +84,15 @@ The team is also clear about the limits:
 ## What builders can do
 OWASP lists mitigations such as:
 - Track where data comes from and how it was transformed (for example, with an ML-BOM, a bill of materials).
-- Verify that data is legitimate at every stage of development, and vet data vendors carefully.
+- Validate incoming data, and vet data vendors carefully.
 - Use sandboxing so the model is not exposed to unverified data.
-- Version-control your data so that changes and manipulation can be detected.
-- Test robustness with red teaming, and monitor training loss and model behavior.
+- Version your data so you can roll back if something is wrong.
+- Use red teaming to look for trigger-based backdoors, and watch for anomalies and drift in behavior.
 
 As the NIST report notes, many such mitigations are empirical and come without complete guarantees. The research team, too, says defenses are needed that work at scale even when the number of poisoned samples is small.
 
 ## What users can do
-- **Check AI answers against trusted sources**: OWASP lists comparing model outputs with trusted sources as one way to notice signs of poisoning.
+- **Check AI answers against trusted sources**: OWASP's 2025 edition lists comparing model outputs with trusted sources as one way to notice signs of poisoning.
 - **Check where your own training data comes from**: when you fine-tune a model or have it read documents through RAG, confirm where the data you feed it comes from.`,
   },
   quiz: [
@@ -131,14 +133,14 @@ As the NIST report notes, many such mitigations are empirical and come without c
       },
       choices: [
         { ja: "データの出どころと加工の履歴を記録する", en: "Track where data comes from and how it was transformed" },
-        { ja: "データの版を管理して、書き換えに気づけるようにする", en: "Version-control data so manipulation can be detected" },
+        { ja: "データの版を管理して、前の版に戻せるようにする", en: "Version data so you can roll back" },
         { ja: "出どころを問わず、できるだけ多くのデータを集めて学ばせる", en: "Collect as much data as possible, wherever it comes from" },
-        { ja: "モデルの出力を信頼できる情報源と照らし合わせる", en: "Compare model outputs with trusted sources" },
+        { ja: "検証されていないデータにモデルが触れないよう、隔離した環境で扱う", en: "Use sandboxing to keep the model away from unverified data" },
       ],
       correctIndexes: [0, 1, 3],
       explanation: {
-        ja: "OWASPは、出どころの記録、データの版の管理、出力と信頼できる情報源との照合などを挙げています。検証されていない外部のデータは、むしろ危険を高めます。",
-        en: "OWASP lists tracking data origins, version control for data, and checking outputs against trusted sources, among others. Unverified external data raises the risk rather than lowering it.",
+        ja: "OWASPは、出どころの記録、データの版の管理、隔離した環境の利用などを挙げています。出どころのわからないデータを増やすと、むしろ危険が高まります。",
+        en: "OWASP lists tracking data origins, versioning data, and sandboxing, among others. Adding data of unknown origin raises the risk rather than lowering it.",
       },
     },
   ],
@@ -146,6 +148,10 @@ As the NIST report notes, many such mitigations are empirical and come without c
     {
       label: "Anthropic: A small number of samples can poison LLMs of any size（2025-10-09）",
       url: "https://www.anthropic.com/research/small-samples-poison",
+    },
+    {
+      label: "OWASP: LLM05:2026 Data and Model Poisoning",
+      url: "https://genai.owasp.org/llm2026/llm052026-data-and-model-poisoning/",
     },
     {
       label: "OWASP: LLM04:2025 Data and Model Poisoning",

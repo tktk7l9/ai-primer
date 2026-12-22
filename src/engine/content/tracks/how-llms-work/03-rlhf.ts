@@ -64,5 +64,5 @@ RLHF is what pushes a model beyond "generating plausible text" toward answers th
       url: "https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback",
     },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
 };

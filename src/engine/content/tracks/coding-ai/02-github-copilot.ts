@@ -60,5 +60,5 @@ Its deep integration into editors and GitHub's own workflow (issues, pull reques
     { label: "GitHub Docs: Plans for GitHub Copilot", url: "https://docs.github.com/en/copilot/get-started/plans" },
     { label: "GitHub Docs: GitHub Copilot features", url: "https://docs.github.com/en/copilot/get-started/features" },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
 };

@@ -56,5 +56,5 @@ Reasoning models — models that think internally before answering — are a sep
     { label: "IBM: What is LLM Temperature?", url: "https://www.ibm.com/think/topics/llm-temperature" },
     { label: "Prompt Engineering Guide: LLM Settings", url: "https://www.promptingguide.ai/introduction/settings" },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
 };

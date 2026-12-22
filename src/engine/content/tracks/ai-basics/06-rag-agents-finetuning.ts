@@ -88,6 +88,6 @@ Further training a pre-trained model on specialized data, adjusting the model's 
     },
     { label: "IBM: What Are AI Agents?", url: "https://www.ibm.com/think/topics/ai-agents" },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
   glossaryRefs: ["rag", "agent", "fine-tuning"],
 };

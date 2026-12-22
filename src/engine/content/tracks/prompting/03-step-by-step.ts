@@ -28,7 +28,7 @@ export const stepByStep: Lesson = {
 
 大きなタスクを1回で解かせようとせず、途中経過を出させることで、間違いにも気づきやすくなります（人間側の検証もしやすくなる）。
 
-なお、答える前に自分で考える過程を作るように作られた「推論モデル」は、頼まなくても問題を分解してから答えます。使いどころと料金・待ち時間は[推論モデル](/ja/learn/understanding-ai/reasoning-models)のレッスンで扱います。`,
+なお、答える前に自分で考える過程を作るように作られた「推論モデル」は、頼まなくても問題を分解してから答えます。簡単な質問に「段階を踏んで」と足すと、考えすぎてかえって精度が落ちることもあります。使いどころと料金・待ち時間は[推論モデル](/ja/learn/understanding-ai/reasoning-models)のレッスンで扱います。`,
     en: `## Don't ask for the answer in one leap
 
 **Chain-of-thought (CoT) prompting** asks an AI to lay out the intermediate reasoning steps that lead to its answer, not just the final answer.
@@ -45,7 +45,7 @@ For complex tasks — arithmetic, logic puzzles with several conditions — writ
 
 Rather than asking for a big task solved in one shot, surfacing the intermediate steps also makes mistakes easier to catch — for you as much as for the model.
 
-Reasoning models are built to produce their own thinking process before answering, so they break a problem down without being asked. When they are worth the extra cost and waiting time is covered in the [reasoning models](/en/learn/understanding-ai/reasoning-models) lesson.`,
+Reasoning models are built to produce their own thinking process before answering, so they break a problem down without being asked. With these models, adding "think step by step" to a simple question can even hurt the answer by making the model overthink it. When they are worth the extra cost and waiting time is covered in the [reasoning models](/en/learn/understanding-ai/reasoning-models) lesson.`,
   },
   quiz: [
     {
@@ -72,5 +72,5 @@ Reasoning models are built to produce their own thinking process before answerin
       url: "https://www.prompthub.us/blog/chain-of-thought-prompting-guide",
     },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
 };

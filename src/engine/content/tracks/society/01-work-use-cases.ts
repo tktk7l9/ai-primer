@@ -74,5 +74,5 @@ For step-by-step guidance on meeting notes, writing, translation, spreadsheets, 
   sources: [
     { label: "IBM: What Are AI Agents?", url: "https://www.ibm.com/think/topics/ai-agents" },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
 };

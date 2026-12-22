@@ -31,20 +31,22 @@ IPAは、このリスクに含まれるものとして次を挙げています�
 同じ解説書（2026年3月）は、職場の許可なく個人のAIサービスを仕事に使う「シャドーAI」による情報漏えいや、もっともらしい誤り（ハルシネーション）もリスクとして挙げています。
 
 ## AIを狙う攻撃の整理 — OWASPとNIST
-AIアプリを作る人に向けては、セキュリティの国際コミュニティOWASPが「LLMアプリケーション向けTop 10（2025年版）」をまとめています。
+AIアプリを作る人に向けては、セキュリティの国際コミュニティOWASPが「LLMアプリケーション向けTop 10」をまとめています。2026年版は次のとおりです。
 
 | 番号 | リスク |
 |---|---|
 | LLM01 | プロンプトインジェクション |
 | LLM02 | 機密情報の漏えい |
-| LLM03 | サプライチェーン |
-| LLM04 | データとモデルのポイズニング |
-| LLM05 | 出力の不適切な扱い |
-| LLM06 | 過剰なエージェンシー |
-| LLM07 | システムプロンプトの漏えい |
-| LLM08 | ベクトルと埋め込みの弱点 |
-| LLM09 | 誤情報 |
-| LLM10 | 際限のない消費 |
+| LLM03 | 過剰なエージェンシー |
+| LLM04 | サプライチェーン |
+| LLM05 | データとモデルのポイズニング |
+| LLM06 | 際限のない消費 |
+| LLM07 | 誤情報 |
+| LLM08 | 隠れたコンテキストの露出 |
+| LLM09 | ベクトルと埋め込みの弱点 |
+| LLM10 | 出力の不適切な扱い |
+
+2025年版からは順位が大きく入れ替わりました。AIに操作を任せる使い方で問題になる「過剰なエージェンシー」は6位から3位に上がり、「システムプロンプトの漏えい」は範囲を広げて「隠れたコンテキストの露出」に改称されています。同じ番号でも年によって指すリスクが違うので、資料で「LLM06」などの番号を見たら、どの年の版かを確かめてください。
 
 米国立標準技術研究所（NIST）は2025年3月、機械学習への攻撃と対策の用語を整理した報告書（NIST AI 100-2 E2025）を出しました。攻撃を、モデルを学習させる段階で仕掛けるもの（学習データやモデルに細工するポイズニング）と、できあがったモデルを使う段階で仕掛けるもの（入力に細工して判断を誤らせる回避攻撃や、学習データなどの情報を引き出すプライバシーへの攻撃）に分けています。攻撃者の狙いは「使えなくする（可用性）」「誤らせる（完全性）」「情報を盗む（プライバシー）」の3つで整理し、生成AIについては「禁じられた使い方をできるようにする（悪用の手助け）」を加えています。
 
@@ -80,20 +82,22 @@ IPA lists the following as part of this risk:
 The same explanatory report (March 2026) also lists leaks through "shadow AI" — using personal AI services for work without the workplace's permission — and plausible but false output (hallucinations) as risks.
 
 ## Classifying attacks on AI: OWASP and NIST
-For people building AI applications, the international security community OWASP publishes the "Top 10 for LLM Applications (2025)":
+For people building AI applications, the international security community OWASP publishes the "Top 10 for LLM Applications." The 2026 edition lists:
 
 | No. | Risk |
 |---|---|
 | LLM01 | Prompt Injection |
 | LLM02 | Sensitive Information Disclosure |
-| LLM03 | Supply Chain |
-| LLM04 | Data and Model Poisoning |
-| LLM05 | Improper Output Handling |
-| LLM06 | Excessive Agency |
-| LLM07 | System Prompt Leakage |
-| LLM08 | Vector and Embedding Weaknesses |
-| LLM09 | Misinformation |
-| LLM10 | Unbounded Consumption |
+| LLM03 | Excessive Agency |
+| LLM04 | Supply Chain |
+| LLM05 | Data and Model Poisoning |
+| LLM06 | Unbounded Consumption |
+| LLM07 | Misinformation |
+| LLM08 | Hidden Context Exposure |
+| LLM09 | Vector and Embedding Weaknesses |
+| LLM10 | Improper Output Handling |
+
+The order changed a lot from the 2025 edition. Excessive Agency, which matters when AI is trusted to take actions, rose from sixth to third, and System Prompt Leakage was broadened and renamed Hidden Context Exposure. The same number can point to a different risk depending on the year, so when a document cites "LLM06" or similar, check which edition it means.
 
 In March 2025, the US National Institute of Standards and Technology (NIST) published a report (NIST AI 100-2 E2025) that sets out common terms for attacks on machine learning and their mitigations. It separates attacks mounted while a model is being trained (poisoning, which tampers with the training data or the model) from attacks on a model that is already in use (evasion attacks, which alter inputs to make it misjudge, and privacy attacks, which extract information such as training data). It sorts attacker goals into three — availability (making it unusable), integrity (making it misbehave), and privacy (stealing information) — and, for generative AI, adds misuse enablement: getting around the restrictions on what the system may be used for.
 
@@ -170,6 +174,7 @@ How prompt injection works, and how to limit the damage through an agent's permi
       label: "IPA: 「情報セキュリティ10大脅威 2026」解説書［組織編］（2026年3月）",
       url: "https://www.ipa.go.jp/security/10threats/omgdg50000008fi8-att/kaisetsu_2026_soshiki.pdf",
     },
+    { label: "OWASP: Top 10 for LLM Applications 2026", url: "https://genai.owasp.org/top-10-for-llm-applications-2026/" },
     { label: "OWASP: Top 10 for LLM Applications 2025", url: "https://genai.owasp.org/llm-top-10/" },
     {
       label: "NIST: AI 100-2 E2025 Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations（2025年3月）",

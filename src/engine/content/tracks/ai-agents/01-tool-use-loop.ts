@@ -88,6 +88,6 @@ Deciding its own steps also means **higher cost, more time, and errors that comp
     },
     { label: "Anthropic: Building effective agents", url: "https://www.anthropic.com/engineering/building-effective-agents" },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
   glossaryRefs: ["agent", "tool-use"],
 };

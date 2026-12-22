@@ -58,6 +58,6 @@ The biggest practical difference from other providers: if you already use Google
     { label: "Google DeepMind: Gemini", url: "https://deepmind.google/models/gemini/" },
     { label: "Google DeepMind", url: "https://deepmind.google/" },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
   glossaryRefs: ["multimodal", "context-window"],
 };

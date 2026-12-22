@@ -64,6 +64,6 @@ Each provider updates frequently, and which one leads on performance shifts ever
   sources: [
     { label: "Anthropic: Models overview", url: "https://platform.claude.com/docs/en/about-claude/models/overview" },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
   glossaryRefs: ["rag", "context-window"],
 };

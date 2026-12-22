@@ -53,5 +53,5 @@ In the early 1980s, **expert systems** — which encoded specialist knowledge as
     { label: "Wikipedia: Fifth Generation Computer Systems", url: "https://en.wikipedia.org/wiki/Fifth_Generation_Computer_Systems" },
     { label: "Wikipedia: AI winter", url: "https://en.wikipedia.org/wiki/AI_winter" },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
 };

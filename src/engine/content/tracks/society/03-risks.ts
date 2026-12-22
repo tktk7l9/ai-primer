@@ -65,6 +65,6 @@ For AI's wider effects on society — jobs, electricity and water, accessibility
   sources: [
     { label: "Witness AI: AI Risks Explained", url: "https://witness.ai/blog/ai-risks/" },
   ],
-  lastVerified: "2026-10-06",
+  lastVerified: "2026-12-22",
   glossaryRefs: ["hallucination"],
 };
