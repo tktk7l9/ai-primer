@@ -49,6 +49,14 @@ describe("GlossaryPage", () => {
     expect(terms).toHaveLength(GLOSSARY.length);
   });
 
+  it("gives every entry the anchor that lesson pages link to", async () => {
+    const { container } = await renderPage("ja");
+    for (const g of GLOSSARY) {
+      const entry = container.querySelector(`[id="${g.id}"]`);
+      expect(entry?.querySelector("dt")?.textContent).toBe(g.term.ja);
+    }
+  });
+
   it("pre-renders both languages", () => {
     expect(generateStaticParams().map((p) => p.locale).sort()).toEqual(["en", "ja"]);
   });

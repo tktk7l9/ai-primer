@@ -36,6 +36,7 @@ const en: Dictionary = {
     correct: "Correct!",
     incorrect: "Not quite — try again",
     explanationHeading: "Explanation",
+    termsHeading: "Terms in this lesson",
     sourcesHeading: "Sources",
     lastVerified: "Last verified",
     staleNotice: "This content was last verified more than 90 days ago",
@@ -51,6 +52,12 @@ const en: Dictionary = {
     completedNotice: "Lesson complete",
     positionLabel: "Lesson",
     backToCourse: "Back to the course list",
+  },
+  lessonSearch: {
+    label: "Find a lesson",
+    matchCount: "{n} found",
+    noMatch: "No lesson matches.",
+    clear: "Clear search",
   },
   track: {
     lessonsIn: "Lessons in this track",

@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { TrackCard } from "@/components/track-card";
 import { ProgressMeter } from "@/components/progress";
 import { JsonLd } from "@/components/json-ld";
+import { LessonSearch } from "@/components/lesson-search";
 import { ResumeLink } from "@/components/resume-link";
 import { NEWS_APP_URL, SITE_URL } from "@/engine/site";
 
@@ -30,6 +31,14 @@ export default async function HomePage({
   const locale = rawLocale;
   const dict = await getDictionary(locale);
   const allLessonIds = ALL_LESSONS.map((ref) => ref.lesson.id);
+  // One array for both client components, so the page's payload carries it once.
+  const lessons = ALL_LESSONS.map((ref) => ({
+    id: ref.lesson.id,
+    href: `/${locale}/learn/${ref.track.id}/${ref.lesson.slug}`,
+    title: ref.lesson.title[locale],
+    summary: ref.lesson.summary[locale],
+    track: ref.track.title[locale],
+  }));
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -53,11 +62,7 @@ export default async function HomePage({
         <h1>{dict.home.heroTitle}</h1>
         <p>{dict.home.heroLead}</p>
         <ResumeLink
-          lessons={ALL_LESSONS.map((ref) => ({
-            id: ref.lesson.id,
-            href: `/${locale}/learn/${ref.track.id}/${ref.lesson.slug}`,
-            title: ref.lesson.title[locale],
-          }))}
+          lessons={lessons}
           startHref={`/${locale}/learn/${TRACKS[0].id}`}
           dict={dict}
         />
@@ -75,6 +80,8 @@ export default async function HomePage({
       >
         {dict.home.newsBanner} ↗
       </a>
+
+      <LessonSearch lessons={lessons} labels={dict.lessonSearch} />
 
       <div className="track-grid">
         {TRACKS.map((track, i) => (

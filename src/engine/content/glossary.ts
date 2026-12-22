@@ -3226,3 +3226,8 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     lastVerified: "2026-10-13",
   },
 ];
+
+/** The entries for `ids`, in the order given; unknown ids are skipped (content.test.ts rejects them). */
+export function glossaryTerms(ids: readonly string[]): GlossaryTerm[] {
+  return ids.flatMap((id) => GLOSSARY.find((g) => g.id === id) ?? []);
+}
