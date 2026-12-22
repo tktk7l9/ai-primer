@@ -28,9 +28,9 @@ GPT-4oは、テキスト・画像・音声を**1つのモデルでエンドツ�
 
 ### 声・カメラ・画面を渡す前に確かめること
 音声モードでは、文字のチャットより多くの情報が送られます。サービスごとに次の点を確認しましょう。
-- **何が、どれくらい保存されるか**: 例として、OpenAIはChatGPTの音声会話の録音クリップ（一部の方式では動画も）を書き起こしと一緒に保存し、**30日間保持**すると説明しています。Googleは、[アクティビティの保存]がオフでもGemini Liveの会話を**最長72時間**アカウントに保存するとしています。
-- **学習に使われるか**: OpenAIは、「すべての人のためにモデルを改善する」がオンなら音声会話の書き起こしを学習に使うことがある一方、録音・録画は利用者が共有を選ばない限り学習に使わないとしています。Googleは、[アクティビティの保存]がオンならLiveの会話の書き起こしをAIモデルを含むサービスの改善に使い、音声・動画・画面共有はデフォルトでは使わないとしています。
-- **人が見るか**: Googleは一部のチャットを人間のレビュアーが確認すること、レビューされたチャットは**アクティビティを削除しても消えず最長3年間保存される**ことを明記し、レビュアーに見られたくない機密情報を入力しないよう求めています。
+- **何が、どれくらい保存されるか**: 例として、OpenAIはChatGPTの音声会話の録音クリップ（一部の方式では動画も）を書き起こしと一緒に保存し、**30日間保持**すると説明しています。Googleは、Geminiの履歴をオフにしていても、会話を**約2カ月間**アカウントに保存するとしています（2026年12月14日版のプライバシー ハブ）。
+- **学習に使われるか**: OpenAIは、「すべての人のためにモデルを改善する」がオンなら音声会話の書き起こしを学習に使うことがある一方、録音・録画は利用者が共有を選ばない限り学習に使わないとしています。Geminiでは、2026年11月から、履歴を残す設定と、チャットの内容を学習に使う設定が分かれました。学習に使う設定は18歳以上では初めからオンで、Gemini Liveの音声・動画・画面共有は、自分で選ばない限り使わないとしています。
+- **人が見るか**: Googleは一部のチャットを人間のレビュアーが確認すること、レビューされたチャットは**履歴から削除しても消えず最長3年間保存される**ことを明記し、レビュアーに見られたくない機密情報を入力しないよう求めています。
 - **映り込みと周りの人**: カメラや画面を共有すると、通知・他人の名前やメッセージ・家族や同僚の顔や声まで入りえます。Googleは、他人を録音したりLiveの会話に含めたりする前に、本人の許可を得るよう求めています。
 
 ### 実践のコツ
@@ -55,9 +55,9 @@ GPT-4o was trained as **a single model, end to end, across text, vision, and aud
 
 ### Before you hand over your voice, camera, or screen
 Voice mode sends more than a text chat does. For each service, check:
-- **What is stored, and for how long**: OpenAI, for example, says audio clips from ChatGPT voice conversations (and video clips in one of its modes) are stored with the transcript and **retained for 30 days**. Google says that even with Keep Activity turned off, Gemini Live chats are stored in your Google Account for **up to 72 hours**.
-- **Whether it is used for training**: OpenAI says that if "Improve the model for everyone" is on, transcripts of voice conversations may be used for training, but audio and video clips are not used unless you choose to share them. Google says that with Keep Activity on, Live transcripts are used to improve its services, including AI models, while audio, video, and screen shares are not used by default.
-- **Whether people review it**: Google states that human reviewers look at a subset of chats, and that **reviewed chats are not deleted when you delete your activity — they are kept for up to three years**. It asks you not to enter confidential information you wouldn't want a reviewer to see.
+- **What is stored, and for how long**: OpenAI, for example, says audio clips from ChatGPT voice conversations (and video clips in one of its modes) are stored with the transcript and **retained for 30 days**. Google says that even with Gemini's history turned off, chats are stored with your account for **around two months** (Privacy Hub, version of December 14, 2026).
+- **Whether it is used for training**: OpenAI says that if "Improve the model for everyone" is on, transcripts of voice conversations may be used for training, but audio and video clips are not used unless you choose to share them. In Gemini, the setting that keeps your history and the one that uses chat content for training were separated in November 2026. For people over 18 the training setting starts out on, while Gemini Live audio, video, and screen shares are not used unless you opt in.
+- **Whether people review it**: Google states that human reviewers look at a subset of chats, and that **reviewed chats are not deleted when you delete them from your history — they are kept for up to three years**. It asks you not to enter confidential information you wouldn't want a reviewer to see.
 - **What else ends up in frame**: sharing your camera or screen can capture notifications, other people's names and messages, and the faces and voices of family or coworkers. Google asks users to get permission before recording people or including them in a Live chat.
 
 ### Practical habits
@@ -91,13 +91,13 @@ Voice mode sends more than a text chat does. For each service, check:
     {
       kind: "boolean",
       prompt: {
-        ja: "Googleの説明では、人間のレビュアーが確認したGeminiの会話も、アクティビティを削除すればすぐに消える。",
-        en: "According to Google, Gemini chats that human reviewers have looked at are removed as soon as you delete your activity.",
+        ja: "Googleの説明では、人間のレビュアーが確認したGeminiの会話も、履歴から削除すればすぐに消える。",
+        en: "According to Google, Gemini chats that human reviewers have looked at are removed as soon as you delete them from your history.",
       },
       answer: false,
       explanation: {
-        ja: "レビューされたチャットはアクティビティを削除しても消えず、最長3年間保存されます。見られたくない機密情報は最初から入力しないことが大切です。",
-        en: "Reviewed chats are not deleted with your activity; they are kept for up to three years. Keep confidential information out of the conversation from the start.",
+        ja: "レビューされたチャットは履歴から削除しても消えず、最長3年間保存されます。見られたくない機密情報は最初から入力しないことが大切です。",
+        en: "Reviewed chats are not deleted along with your history; they are kept for up to three years. Keep confidential information out of the conversation from the start.",
       },
     },
   ],
@@ -106,6 +106,11 @@ Voice mode sends more than a text chat does. For each service, check:
     { label: "OpenAI: GPT-4o System Card", url: "https://cdn.openai.com/gpt-4o-system-card.pdf" },
     { label: "OpenAI Help Center: ChatGPT Voice", url: "https://help.openai.com/en/articles/20001274-chatgpt-voice" },
     { label: "Gemini Apps Help: Gemini Apps Privacy Hub", url: "https://support.google.com/gemini/answer/13594961?hl=en" },
+    { label: "Gemini Apps Help: Manage & delete your history", url: "https://support.google.com/gemini/answer/13278892?hl=en" },
+    {
+      label: "9to5Google: New Gemini setting lets you keep chat history, but turn off AI training (2026-11-24)",
+      url: "https://9to5google.com/2026/11/24/gemini-history-ai-training/",
+    },
   ],
   lastVerified: "2026-10-07",
   glossaryRefs: ["speech-to-speech", "multimodal"],

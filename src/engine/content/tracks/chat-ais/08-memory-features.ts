@@ -18,9 +18,9 @@ export const memoryFeatures: Lesson = {
 
 同じ説明を繰り返さなくて済むのが利点です。仕事の役割、好みの書き方、進行中の案件などを踏まえて答えてくれます。
 
-### 各社の機能の例（2026年11月時点のヘルプによる）
+### 各社の機能の例（2026年11〜12月時点のヘルプによる）
 - **Claude**: 無料を含む個人向けプランで既定でオン。会話から話題ごとに記憶を保存し、設定で読む・直す・消すことができる。プロジェクトごとに記憶は分かれる。健康・宗教・政治などは、自分で許可しない限り保存されないと説明されている。
-- **Gemini**: 過去のチャットを使って回答を個人に合わせる機能がある。設定の「Personal Intelligence」にあり、18歳以上の個人アカウントが対象で、アクティビティの保存が前提になる。
+- **Gemini**: 過去のチャットを使って回答を個人に合わせる機能がある。設定の「Personal Intelligence」にあり、18歳以上の個人アカウントが対象で、「Gemini History」に残っているチャットを参照する。
 - **ChatGPT**: 以前の会話の文脈を引き継ぐメモリがあり、「Settings > Personalization」で管理する。デスクトップ版のCodexは、別に端末内の記憶を持つ。
 
 名前や画面は変わりやすいので、使っているサービスのヘルプで確かめてください。
@@ -32,7 +32,7 @@ export const memoryFeatures: Lesson = {
 一度きりの相談なら、記憶に使われない会話の形を選べます。
 
 - **Claudeのシークレットチャット**: 履歴に残らず、既存の記憶を使わず、新しい記憶も作らない。ただし既定で30日間は保持される。
-- **Geminiの一時チャット**: 履歴に残らず、個人向けの調整に使われない。Googleによれば、最大72時間は保持される。
+- **Geminiの一時チャット**: 履歴に残らず、個人向けの調整に使われない。AIの学習にも使われないが、Googleによれば約2カ月は保持される（以前は最大72時間だった）。
 
 「残らない」は「どこにも保存されない」という意味ではありません。保持期間や学習への利用は、[仕事でAIを使うときの情報の扱い](/ja/learn/society/data-privacy-at-work)のレッスンと同じように、サービスとプランごとに確かめます。
 
@@ -49,9 +49,9 @@ As the [context window](/en/learn/ai-basics/context-window) lesson explained, an
 
 The benefit is not having to repeat yourself. Answers can reflect your role, preferred style, and ongoing projects.
 
-### Examples (from help pages as of November 2026)
+### Examples (from help pages as of November and December 2026)
 - **Claude**: on by default on individual plans, including Free. It saves memories by topic from your chats, and you can read, edit, or delete them in settings. Each project has separate memory. Topics such as health, religion, and politics are described as not saved unless you opt in.
-- **Gemini**: can use past chats to personalize answers. It sits under "Personal Intelligence" in settings, is for personal accounts of people 18 or over, and needs activity saving on.
+- **Gemini**: can use past chats to personalize answers. It sits under "Personal Intelligence" in settings, is for personal accounts of people 18 or over, and draws on the chats kept in Gemini History.
 - **ChatGPT**: memories carry context from earlier chats and are managed under Settings > Personalization. Desktop Codex keeps a separate store on your machine.
 
 Names and screens change easily, so check the help pages of the service you use.
@@ -63,7 +63,7 @@ This is the main thing to watch. Claude's help page says plainly that **deleting
 For a one-off question you can choose a form of chat that memory doesn't use.
 
 - **Claude incognito chats**: not kept in your history, don't use existing memory, and don't create new memory. They are still retained for 30 days by default.
-- **Gemini temporary chats**: not kept in your history and not used for personalization. Google says they are retained for up to 72 hours.
+- **Gemini temporary chats**: not kept in your history, not used for personalization, and not used for AI training. Google says they are still retained for around two months (it used to be up to 72 hours).
 
 "Not kept" does not mean "stored nowhere." As in [handling information at work](/en/learn/society/data-privacy-at-work), check retention and training use for each service and plan.
 
@@ -113,8 +113,8 @@ Take care on shared devices and when showing your screen, too: the AI may bring 
       },
       answer: true,
       explanation: {
-        ja: "Claudeのシークレットチャットは既定で30日、Geminiの一時チャットは最大72時間保持されると説明されています。",
-        en: "Claude's incognito chats are retained for 30 days by default, and Gemini's temporary chats for up to 72 hours.",
+        ja: "Claudeのシークレットチャットは既定で30日、Geminiの一時チャットは約2カ月間保持されると説明されています。",
+        en: "Claude's incognito chats are retained for 30 days by default, and Gemini's temporary chats for around two months.",
       },
     },
   ],
