@@ -8,8 +8,8 @@ export const supplyChain: Lesson = {
     en: "The AI Supply Chain: Pitfalls in Model Files and Packages",
   },
   summary: {
-    ja: "AIを使うソフトウェアは、外から持ってきたモデルやライブラリの上に建っている。読み込むだけでコードが動きうるモデルファイル、AIが勧める実在しないパッケージ、AIが書いたコードの脆弱性と、出どころを確かめる習慣。",
-    en: "Software that uses AI is built on models and libraries brought in from outside. Model files that can run code just by being loaded, nonexistent packages recommended by AI, vulnerabilities in AI-written code, and the habit of checking where things come from.",
+    ja: "AIを使うソフトウェアは、外から持ってきたモデルやライブラリの上に建っている。読み込むだけでコードが動きうるモデルファイル、AIが勧める実在しないパッケージ、AIが書いたコードの脆弱性、取り込む前のビルドを狙う攻撃と、出どころを確かめる習慣。",
+    en: "Software that uses AI is built on models and libraries brought in from outside. Model files that can run code just by being loaded, nonexistent packages recommended by AI, vulnerabilities in AI-written code, attacks on builds that run before anything is accepted, and the habit of checking where things come from.",
   },
   body: {
     ja: `## 外から持ってきた部品の連なり
@@ -37,6 +37,12 @@ IPAの解説書は、この手口の流れを、攻撃者がAIの挙げそうな
 
 ## AIが書いたコードにも脆弱性は入る
 2021年8月に公開された研究「Asleep at the Keyboard?」（2022年のIEEE S&Pに採録）は、当時のGitHub Copilotに、危険度の高い弱点の種類が関わる89の場面でコードを書かせ、できた1,689本のプログラムのうち約40%に脆弱性があったと報告しました。調べたのは2021年当時のツールなので、数字がいまのツールにそのまま当てはまるとは限りません。それでも、AIが書いたコードも人が書いたコードと同じように確かめる、という原則は変わりません（[コーディングAIの安全な使い方](/ja/learn/coding-ai/safe-usage)参照）。
+
+## 取り込む前に動いてしまうビルド
+部品を取り込まなくても、確認のために自動でビルドするだけで危ないことがあります。セキュリティ企業SafeDepによると、2026年12月18日から、使い捨てのアカウントがGitHubの公開プロジェクトに、ビルドの命令を1行書き換えた変更の提案（プルリクエスト）を次々に送りました。どれも取り込まれていませんが、提案のたびに自動でビルドやテストをする仕組みが攻撃者のコードを動かし、GoogleのGemini CLIのプロジェクトでは、GeminiのAPIキーが、外から入手できるファイルに暗号化されて書き出されました。盗まれた秘密は、いまのところ確認されていません（The Hacker News、12月21日）。
+- 外の人の提案をビルドする前に、人が承認する設定にする。
+- そのビルドには、APIキーなどの秘密を渡さない。
+- 提案に含まれる\`CLAUDE.md\`のような**AIエージェントへの指示や設定のファイルも、動くコードと同じように確かめる**。手元のエージェントが読めば、書かれた指示に従ってしまうことがある（[プロンプトインジェクション](/ja/learn/ai-agents/prompt-injection)参照）。
 
 ## 出どころを確かめる習慣
 OWASPの対策と、ここまでの文書から、実践できることをまとめます。
@@ -69,6 +75,12 @@ IPA's explanatory report describes how the attack works — the attacker registe
 
 ## Vulnerabilities get into AI-written code too
 The study "Asleep at the Keyboard?" (published in August 2021 and accepted at IEEE S&P 2022) had GitHub Copilot, as it was then, write code in 89 scenarios involving high-risk weakness types, and found about 40% of the resulting 1,689 programs to be vulnerable. Because it examined a 2021 tool, the numbers don't necessarily apply to today's tools. The principle still holds, though: check AI-written code just as you would check code written by a person (see [using coding AI safely](/en/learn/coding-ai/safe-usage)).
+
+## Builds that run before anything is accepted
+Danger doesn't always wait until you adopt a part: automatically building it for review can be enough. According to the security company SafeDep, starting on December 18, 2026, throwaway accounts sent public GitHub projects a stream of proposed changes (pull requests) that rewrote one line of a build command. None was accepted, but systems that build and test every proposal automatically ran the attacker's code, and in Google's Gemini CLI project a Gemini API key ended up in an encrypted file that outsiders could download. No stolen secret has been confirmed so far (The Hacker News, December 21).
+- Require a person's approval before building proposals from outside.
+- Don't give those builds secrets such as API keys.
+- Check **instruction and settings files for AI agents**, such as \`CLAUDE.md\`, as carefully as code that runs. If an agent on your machine reads one, it may follow what is written there (see [prompt injection](/en/learn/ai-agents/prompt-injection)).
 
 ## The habit of checking where things come from
 Drawing on OWASP's mitigations and the documents above:
@@ -143,6 +155,14 @@ Drawing on OWASP's mitigations and the documents above:
     {
       label: "Pearce et al.: Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions（arXiv:2108.09293）",
       url: "https://arxiv.org/abs/2108.09293",
+    },
+    {
+      label: "SafeDep: Fork Pull Requests Stole Gemini CLI's API Key and Ran Code in Supabase, MUI and Six More（2026-12-19）",
+      url: "https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase",
+    },
+    {
+      label: "The Hacker News: Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests（2026-12-21）",
+      url: "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
     },
     {
       label: "IPA: 「情報セキュリティ10大脅威 2026」解説書［組織編］（2026年3月）",

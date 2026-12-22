@@ -20,7 +20,9 @@ AIは、わからないところを何度でも、自分のペースで説明し
 - **答えをくれるAIは、演習の成績を上げても学力を下げることがある**: 2025年に米国科学アカデミー紀要（PNAS）に掲載されたBastaniらの研究は、トルコの大規模な高校で約1,000人の生徒を対象に、数学の演習でGPT-4を使えるようにする実験を行いました。一般的なChatGPTの画面をまねた「GPT Base」を使えた生徒は、演習の成績が48%上がりましたが、AIなしで受けた試験では、最初からAIを使わなかった生徒より成績が**17%低く**なりました。答えを直接教えずにヒントを出すよう指示し、学習を守るよう設計した「GPT Tutor」では、演習の成績が127%上がり、試験での悪影響もほぼ解消されました。著者らは、GPT Baseの生徒が解答を求めて写す「松葉杖」として使うことが多かったのに対し、GPT Tutorの生徒は助けを求めたり自分で答えを試したりと、より実質的に使っていたと報告しています。
 - **AIを信頼するほど、批判的に考えなくなる傾向**: カーネギーメロン大学とMicrosoft Researchの研究者が2025年に発表した、知識労働者319人への調査（実際の利用例936件）では、生成AIへの信頼が高いほど批判的思考が少なく、自分の能力への自信が高いほど批判的思考が多い、という関連が見られました。
 
-どちらも「AIを使うと悪くなる」という話ではありません。**どう使うか**で結果が変わる、ということです。
+- **2026年の実験でも、結果は分かれている**: 米ミドルベリー大学の研究者が211人で行った対面の実験では、初めて学ぶテーマにAIを使えた人は、約1週間後にAIなしで受けたテストでも点が下がらず、わずかに高めでした（差は統計的にはっきりしない大きさ）。考えを補うために使った人は良い傾向で、丸ごと任せた人の作文の優位は1週間後には消えていました（使い方の差は、無作為に分けたものではありません）。一方、メリーランド大学が2,379人の授業で行った実験では、AIの学習アシスタントを用意したクラスの最終成績が、比べやすい学生に絞った分析で約4点低くなりました。ただし実際に使った学生は約15%で、道具そのものの影響とは言い切れないとされています。
+
+どれも「AIを使うと必ず悪くなる」という話ではありません。**どう使うか**で結果が変わる、ということです。
 
 ### 家庭教師として使うコツ
 1. **先に自分で考える**: 自分の答えや考えを書いてから、AIに見せて検討してもらう。
@@ -32,7 +34,9 @@ AIは、わからないところを何度でも、自分のペースで説明し
 語学の会話練習や英作文の添削にAIを使うときの研究と頼み方は、[語学学習にAIを使う](/ja/learn/ai-in-daily-life/language-learning)のレッスンで扱います。
 
 ### 学校・職場での注意
-文部科学省の「初等中等教育段階における生成AIの利活用に関するガイドライン（Ver.2.0）」（2024年12月）は、生成AIの出力はあくまで「参考の一つ」で最適解とは限らず、最後は人間が判断して成果物に自ら責任を持つ、という基本姿勢を重視しています。適切でない例として、感性や独創性を発揮させたい場面や、教科書など質の担保された教材を使う前に安易に使わせることを挙げ、AIの出力をそのまま自分の成果物として提出しても学びが得られないことを指導するよう求めています。学校や職場にAI利用のルールがあれば、まずそれに従いましょう。`,
+文部科学省の「初等中等教育段階における生成AIの利活用に関するガイドライン（Ver.2.0）」（2024年12月）は、生成AIの出力はあくまで「参考の一つ」で最適解とは限らず、最後は人間が判断して成果物に自ら責任を持つ、という基本姿勢を重視しています。適切でない例として、感性や独創性を発揮させたい場面や、教科書など質の担保された教材を使う前に安易に使わせることを挙げ、AIの出力をそのまま自分の成果物として提出しても学びが得られないことを指導するよう求めています。学校や職場にAI利用のルールがあれば、まずそれに従いましょう。
+
+このガイドラインは改定が予定されています。文部科学省の2026年8月の資料は、次の版（Ver.2.1）で、考えることをAIに任せきりにする「**認知的オフロード**」を踏まえた授業での使い方、教師の役割、著作権やセキュリティなどを見直すとしています。10月に中央教育審議会の部会が公表した次の学習指導要領に向けたまとめも、認知的オフロードを防ぐために、自分の考えを言葉にすることや批判的に考える力を重視しています。`,
     en: `## "I solved it" is not "I learned it"
 
 AI makes a patient study partner: it will explain the part you're stuck on as many times as you need, at your pace. But **getting an answer** and **becoming able to solve it yourself** are different things.
@@ -41,7 +45,9 @@ AI makes a patient study partner: it will explain the part you're stuck on as ma
 - **An AI that hands out answers can raise practice scores while lowering learning**: in a study published in PNAS (Proceedings of the National Academy of Sciences) in 2025, Bastani and colleagues gave nearly 1,000 students at a large high school in Turkey access to GPT-4 during math practice. Students with "GPT Base," which mimicked a standard ChatGPT interface, improved their practice grades by 48% — but on exams taken without AI, they scored **17% lower** than students who never had access. "GPT Tutor," prompted to give hints without directly giving the answer and designed to safeguard learning, raised practice grades by 127% and largely removed the harm on exams. The authors report that students often used GPT Base as a "crutch," asking for and copying solutions, while GPT Tutor users asked for help or attempted answers on their own.
 - **The more people trust AI, the less critically they tend to think**: in a 2025 survey of 319 knowledge workers (936 real examples of use) by researchers at Carnegie Mellon University and Microsoft Research, higher confidence in generative AI was associated with less critical thinking, while higher self-confidence was associated with more.
 
-Neither finding says "AI makes you worse." They say that **how you use it** changes the outcome.
+- **Experiments in 2026 point in different directions**: in an in-person experiment with 211 students by researchers at Middlebury College, people allowed to use AI to learn an unfamiliar topic did no worse on a test taken without AI about a week later, and slightly better, though the difference was not clear statistically. Those who used it to support their own thinking tended to do well, while the essay advantage of those who handed over the whole task had vanished a week later (how people used it was not randomly assigned). In a trial in University of Maryland courses with 2,379 students, by contrast, final grades in classes given an AI study assistant were about 4 points lower in an analysis limited to closely matched students. Only about 15% of those students actually used it, so the authors caution that the effect may not come from the tool itself.
+
+None of these findings says "AI always makes you worse." They say that **how you use it** changes the outcome.
 
 ### Using AI as a tutor
 1. **Think first**: write down your own answer or idea, then ask the AI to review it.
@@ -53,7 +59,9 @@ Neither finding says "AI makes you worse." They say that **how you use it** chan
 For the research on using AI for conversation practice and writing correction, and how to ask, see the [learning a language with AI](/en/learn/ai-in-daily-life/language-learning) lesson.
 
 ### At school and at work
-Japan's Ministry of Education (MEXT) guidelines on generative AI in primary and secondary education (Ver. 2.0, December 2024) stress a basic stance: AI output is only "one reference" and not necessarily the best answer, and in the end a person judges and takes responsibility for the work. As inappropriate uses, they list reaching for AI casually where students should exercise their own sensibility and originality, or before using quality-assured materials such as textbooks, and they ask teachers to explain that submitting AI output as your own work means you learn nothing from the activity. If your school or workplace has rules on AI use, follow them first.`,
+Japan's Ministry of Education (MEXT) guidelines on generative AI in primary and secondary education (Ver. 2.0, December 2024) stress a basic stance: AI output is only "one reference" and not necessarily the best answer, and in the end a person judges and takes responsibility for the work. As inappropriate uses, they list reaching for AI casually where students should exercise their own sensibility and originality, or before using quality-assured materials such as textbooks, and they ask teachers to explain that submitting AI output as your own work means you learn nothing from the activity. If your school or workplace has rules on AI use, follow them first.
+
+The guidelines are due for revision. According to ministry material from August 2026, the next version (Ver. 2.1) will revisit classroom use in light of "**cognitive offloading**," meaning leaving the thinking to AI, as well as the teacher's role, copyright, and security. A summary for the next national curriculum, published in October by a subcommittee of the Central Council for Education, likewise stresses putting your own ideas into words and thinking critically, so that students do not offload their thinking.`,
   },
   quiz: [
     {
@@ -103,6 +111,22 @@ Japan's Ministry of Education (MEXT) guidelines on generative AI in primary and 
     {
       label: "Microsoft Research: The Impact of Generative AI on Critical Thinking (Lee et al., CHI 2025)",
       url: "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/",
+    },
+    {
+      label: "Contractor & Reyes: Experimental Evidence on the Learning Impact of Generative AI（arXiv 2607.08849v2, 2026-10）",
+      url: "https://arxiv.org/pdf/2607.08849v2",
+    },
+    {
+      label: "Liu et al.: The Effects of Course-Integrated AI Tutoring on Student Performance and Engagement（EdWorkingPaper 26-1598, 2026-10）",
+      url: "https://edworkingpapers.com/sites/default/files/ai26-1598.pdf",
+    },
+    {
+      label: "文部科学省: 初等中等教育段階における生成AIの利活用について（2026-08-06、PDF）",
+      url: "https://www.mext.go.jp/content/20261006-mxt_jogai02-000050817_03.pdf",
+    },
+    {
+      label: "リシード: 生成AIの利点とリスク対応、深い学びへ 次期指導要領まとめ（2026-10-06）",
+      url: "https://reseed.resemom.jp/article/2026/10/06/14281.html",
     },
     {
       label: "文部科学省: 初等中等教育段階における生成AIの利活用に関するガイドライン（Ver.2.0）",
