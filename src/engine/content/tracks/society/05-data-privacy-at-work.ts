@@ -19,7 +19,7 @@ AIに文章を入力するという行為は、その内容を**他社のサー�
 ### 1. 入力内容はモデルの学習に使われるか
 これは**サービスと契約の種類によって大きく違います**。例として、OpenAIはAPI経由で送られたデータを2023年3月以降、明示的に同意しない限りモデルの学習に使わないと説明しています。Anthropicは個人向けプラン（Free・Pro・Max）について、チャットをモデル改善に使うかどうかを利用者がプライバシー設定で選ぶ形にし、法人向け製品やAPIは別の条件で扱うとしています。一般に、**個人向けの無料・有料プランと、法人向けプランやAPIとでは扱いが異なる**ことが多く、「同じ会社のサービスだから同じ」とは限りません。設定画面と利用規約を自分の目で確認してください。
 
-扱いは**途中で変わる**こともあります。2026年には、仕事でよく使われる道具で、顧客の内容を学習に使う設定が初めからオンになる変更が続きました。Vercelは3月に無料プランで、JiraやConfluenceのAtlassianは8月17日施行の規約で無料と標準のプランで、アプリ作成AIのLovableは9月9日から個人向けのプランで始めています。どれも、書いた内容については上位の法人プランでは初めから使わない形で、ほかのプランでも設定でオフにできます。ただし、すでに使われた分は戻せないと説明しているものもあります。規約変更の知らせが届いたら、学習についての項目だけでも確かめましょう。
+扱いは**途中で変わる**こともあります。2026年には、仕事でよく使われる道具で、顧客の内容を学習に使う設定が初めからオンになる変更が続きました。Vercelは3月に無料プランで、JiraやConfluenceのAtlassianは8月17日施行の規約で無料と標準のプランで、アプリ作成AIのLovableは9月9日から個人向けのプランで始めています。どれも、書いた内容については上位の法人プランでは初めから使わない形で、ほかのプランでも設定でオフにできます。ただし、すでに使われた分は戻せないと説明しているものもあります。規約変更の知らせが届いたら、学習についての項目だけでも確かめましょう。よく使われるサービスの初期設定とオフにする場所を並べた一覧（出典の「Service Anatomy」）は、自分の使っている道具を調べる入口になります。最後は必ず公式の説明で確かめてください。
 
 ### 2. 誰が、いつまで見られるか
 学習に使われなくても、不正利用の監視などのために一定期間保存されることがあります（例: OpenAIのAPIでは、監視用のログを原則最大30日間保持すると説明されています）。保存期間、提供元の担当者が内容を見る可能性、削除の方法は、サービスごとに確認が必要です。
@@ -51,7 +51,7 @@ Entering text into an AI means **sending that text to another company's servers*
 ### 1. Is my input used to train the model?
 This **varies a lot by service and by contract type**. For example, OpenAI states that data sent through its API has not been used to train its models since March 2023 unless you explicitly opt in. Anthropic lets consumer-plan users (Free, Pro, Max) choose in their privacy settings whether chats may be used to improve Claude, and handles commercial products and the API under separate terms. In general, **consumer plans and business plans or APIs are often treated differently** — "same company, same rules" is not a safe assumption. Check the settings screen and the terms yourself.
 
-The rules can also **change along the way**. In 2026, several widely used work tools switched on, by default, the use of customer content for training: Vercel in March on its free plan, Atlassian (Jira and Confluence) on its Free and Standard plans under terms effective August 17, and the app-building AI Lovable on its individual plans from September 9. In each case, the content you write is not used by default on the higher business plans, and it can be switched off on the others. But some vendors say that what has already been used cannot be taken back. When a notice about new terms arrives, check at least the part about training.
+The rules can also **change along the way**. In 2026, several widely used work tools switched on, by default, the use of customer content for training: Vercel in March on its free plan, Atlassian (Jira and Confluence) on its Free and Standard plans under terms effective August 17, and the app-building AI Lovable on its individual plans from September 9. In each case, the content you write is not used by default on the higher business plans, and it can be switched off on the others. But some vendors say that what has already been used cannot be taken back. When a notice about new terms arrives, check at least the part about training. An index that lists the default and the opt-out for widely used services ("Service Anatomy" in the sources) is a starting point for the tools you use; always confirm with the official documentation.
 
 ### 2. Who can see it, and for how long?
 Even when input isn't used for training, it may be retained for a period for purposes such as abuse monitoring (OpenAI, for instance, says API abuse-monitoring logs are kept for up to 30 days by default). Retention period, whether provider staff may review content, and how to delete it all need checking per service.
@@ -140,6 +140,10 @@ The exception does not broadly permit entering customer data into a chat AI to g
     {
       label: "Lovable Docs: Data opt-out",
       url: "https://docs.lovable.dev/features/business/data-opt-out",
+    },
+    {
+      label: "Service Anatomy: 入力した内容は、AIの学習に使われるか（サービス別の一覧）",
+      url: "https://serviceanatomy.com/ja/ai-training",
     },
     { label: "OpenAI Docs: Your data", url: "https://developers.openai.com/api/docs/guides/your-data" },
     {
