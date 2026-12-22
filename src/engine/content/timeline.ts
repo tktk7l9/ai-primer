@@ -2267,6 +2267,17 @@ export const TIMELINE: readonly TimelineEvent[] = [
     ],
   },
   {
+    id: "2026-meta-muse-spark",
+    date: "2026-04-08",
+    precision: "day",
+    title: { ja: "MetaがMuse Sparkを発表", en: "Meta Announces Muse Spark" },
+    summary: {
+      ja: "MetaがMeta Superintelligence Labsの最初のモデルMuse Sparkを発表し、meta.aiとMeta AIアプリで使えるようにした。画像などを直接扱い、ツールを使いながら考える推論モデルで、AIの取り組みを土台から作り直した最初の成果と位置づけた。APIは一部の利用者への非公開プレビューから始めた。",
+      en: "Meta announced Muse Spark, the first model from Meta Superintelligence Labs, and made it available on meta.ai and in the Meta AI app. It is a natively multimodal reasoning model that can use tools, which Meta called the first product of a ground-up overhaul of its AI efforts. The API started as a private preview for select users.",
+    },
+    sources: [{ label: "AI at Meta: Introducing Muse Spark", url: "https://ai.meta.com/blog/introducing-muse-spark-msl/" }],
+  },
+  {
     id: "2026-claude-fable-5",
     date: "2026-06-09",
     precision: "day",
@@ -2443,6 +2454,20 @@ export const TIMELINE: readonly TimelineEvent[] = [
     sources: [
       { label: "Google: Introducing Gemini 4 Argon", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/" },
       { label: "Google: Gemini 4 Argon is now available for everyone（2026-10-13）", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/" },
+    ],
+  },
+  {
+    id: "2026-meta-muse-spark-open",
+    date: "2026-10-15",
+    precision: "day",
+    title: { ja: "MetaがMuse Spark Openの重みを公開", en: "Meta Releases the Weights of Muse Spark Open" },
+    summary: {
+      ja: "MetaがMuse Sparkの重みをMuse Spark OpenとしてHugging Faceで公開した。総8,160億パラメータ、1トークンあたり420億を使うMoEで、テキスト・画像・動画・音声を入力でき、100万トークンの文脈を扱う。ライセンスは独自のMuse Model License。3日前の10月12日には、上位モデルのMuse WonderをAPIなどで提供し始めている。",
+      en: "Meta published the weights of Muse Spark as Muse Spark Open on Hugging Face: a mixture-of-experts model with 816 billion parameters in total and 42 billion active per token, taking text, image, video and audio input with a 1-million-token context. It is released under Meta's own Muse Model License. Three days earlier, on October 12, Meta had begun offering its higher-end Muse Wonder through its API and other products.",
+    },
+    sources: [
+      { label: "Hugging Face: meta-models/Muse-Spark-Open-816B-A42B", url: "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B" },
+      { label: "Meta AI Research: Introducing Muse Wonder", url: "https://research.meta.ai/blog/muse-wonder" },
     ],
   },
   {
