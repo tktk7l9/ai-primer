@@ -18,7 +18,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
       ja: "AIが画面のスクリーンショットを見て、クリックや入力などの操作を行う機能。連携が用意されていないアプリも扱える一方、画面に映る内容からプロンプトインジェクションを受けるおそれがあり、ログイン中のサイトでは利用者として動く。",
       en: "A capability in which an AI looks at screenshots and performs actions such as clicking and typing. It can reach apps with no integration, but what appears on screen can carry prompt injection, and on signed-in sites it acts as the user.",
     },
-    relatedLessonIds: ["ai-agents-06", "ai-agents-04", "history-06"],
+    relatedLessonIds: ["ai-agents-06", "ai-agents-04", "history-06", "ai-in-daily-life-07"],
     sources: [
       { label: "Anthropic Docs: Computer use tool", url: "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool" },
       { label: "ChatGPT Learn: Computer Use", url: "https://learn.chatgpt.com/docs/computer-use" },
@@ -1280,7 +1280,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
       ja: "全国共通の3桁の電話番号（「いやや！」）。かけると、最寄りの市区町村や都道府県の消費生活センターなどの相談窓口につながる。契約や買い物のトラブル、もうけ話の勧誘などで迷ったときの相談先として、国民生活センターが案内している。",
       en: "Japan's nationwide three-digit consumer hotline. Calling it connects you to the nearest consumer affairs center run by your municipality or prefecture. The National Consumer Affairs Center points people to it for trouble with contracts and purchases and for suspicious money-making offers.",
     },
-    relatedLessonIds: ["ai-in-daily-life-01", "ai-in-daily-life-04", "ai-and-society-05"],
+    relatedLessonIds: ["ai-in-daily-life-01", "ai-in-daily-life-04", "ai-in-daily-life-07", "ai-and-society-05"],
     sources: [
       { label: "国民生活センター: 儲け話に関するトラブルにご注意！（2026-05-20 更新）", url: "https://www.kokusen.go.jp/soudan_now/data/moukebanashi.html" },
       {
