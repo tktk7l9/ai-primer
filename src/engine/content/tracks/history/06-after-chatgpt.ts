@@ -112,7 +112,7 @@ Society responded as the technology spread. The EU's AI Act entered into force o
   sources: [
     { label: "arXiv: GPT-4 Technical Report", url: "https://arxiv.org/abs/2303.08774" },
     { label: "Wikipedia: OpenAI o1", url: "https://en.wikipedia.org/wiki/OpenAI_o1" },
-    { label: "Meta AI: Llama 2", url: "https://ai.meta.com/blog/llama-2/" },
+    { label: "arXiv: Llama 2（2023-07-18）", url: "https://arxiv.org/abs/2307.09288" },
     { label: "DeepSeek-R1（GitHub）", url: "https://github.com/deepseek-ai/DeepSeek-R1" },
     { label: "arXiv: DeepSeek-R1", url: "https://arxiv.org/abs/2501.12948" },
     { label: "Anthropic: Developing a computer use model（2024-10-22）", url: "https://www.anthropic.com/news/developing-computer-use" },

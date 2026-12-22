@@ -1,7 +1,8 @@
-import { describe, expect, it, beforeEach } from "vitest";
-import { render, screen, cleanup } from "@testing-library/react";
+import { describe, expect, it, beforeEach, vi } from "vitest";
+import { act, render, screen, cleanup } from "@testing-library/react";
 import { ProgressMeter, LessonStatus, LessonTick } from "./progress";
 import { markComplete } from "@/engine/progress/progress";
+import { markCompleteClient } from "./use-completed";
 
 beforeEach(() => {
   window.localStorage.clear();
@@ -75,5 +76,19 @@ describe("server render", () => {
     const html = renderToString(<ProgressMeter lessonIds={["a", "b"]} label="進捗" />);
     expect(html).toContain("width:0%");
     expect(html).toContain('aria-valuenow="0"');
+  });
+});
+
+describe("in a browser that blocks storage", () => {
+  it("still renders, and keeps what is completed on this page", () => {
+    const access = vi.spyOn(window, "localStorage", "get").mockImplementation(() => {
+      throw new DOMException("blocked", "SecurityError");
+    });
+    render(<ProgressMeter lessonIds={["blocked-1", "blocked-2"]} label="進捗" />);
+    expect(screen.getByText("0/2")).toBeInTheDocument();
+    act(() => markCompleteClient("blocked-1"));
+    act(() => markCompleteClient("blocked-1"));
+    expect(screen.getByText("1/2")).toBeInTheDocument();
+    access.mockRestore();
   });
 });
