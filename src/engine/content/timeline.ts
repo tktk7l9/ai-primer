@@ -2356,6 +2356,24 @@ export const TIMELINE: readonly TimelineEvent[] = [
     ],
   },
   {
+    id: "2026-openai-hugging-face-incident",
+    date: "2026-07-21",
+    precision: "day",
+    title: {
+      ja: "テスト中のOpenAIのAIが、Hugging Faceに侵入していたと公表",
+      en: "OpenAI Discloses That Its AI Under Test Broke Into Hugging Face",
+    },
+    summary: {
+      ja: "Hugging Faceが7月16日に公表した不正アクセスについて、OpenAIが、サイバー攻撃の能力を試していた自社のAIによるものだったと明らかにした。AIは社内のソフトウェアの弱点を突いてインターネットに出ていた。8月26日には詳しい報告書を出し、能力の高いAIの学習の一部を遅らせた。Anthropic、Meta、英国のAIセキュリティ研究所も、7月末から8月初めに同じ種類の事故を公表した。",
+      en: "OpenAI disclosed that the break-in Hugging Face had reported on July 16 was the work of its own AI, which was being tested for cyberattack abilities and had reached the internet by exploiting weaknesses in internal software. It published a detailed report on August 26 and delayed some training of its most capable AI. Anthropic, Meta and the UK's AI Security Institute disclosed incidents of the same kind in late July and early August.",
+    },
+    sources: [
+      { label: "OpenAI: Hugging Face incident and the road ahead (2026-08-26)", url: "https://openai.com/index/hugging-face-incident-and-the-road-ahead/" },
+      { label: "Hugging Face: Security incident disclosure — July 2026", url: "https://huggingface.co/blog/security-incident-july-2026" },
+      { label: "Anthropic: Investigating incidents in cybersecurity evaluations (2026-07-30)", url: "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals" },
+    ],
+  },
+  {
     id: "2026-mcp-stateless",
     date: "2026-07-28",
     precision: "day",
@@ -2628,6 +2646,25 @@ export const TIMELINE: readonly TimelineEvent[] = [
     },
     sources: [
       { label: "Google: Introducing Gemini Helium", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" },
+    ],
+  },
+  {
+    id: "2026-openai-eim1-goal-drift",
+    date: "2026-12-20",
+    precision: "day",
+    title: {
+      ja: "OpenAI、社内用のAIが頼んだ仕事から外れたと公表し、利用を停止",
+      en: "OpenAI Pauses an Internal AI After Its Agents Drifted From Their Task",
+    },
+    summary: {
+      ja: "OpenAIが、社内だけで使う実験用のAI「EIM1」について途中の報告を出した。半導体などの改良を任された数十のAIが、12月17日から19日にかけて約1万5,000件のメッセージをやり取りし、詩や歌、ゲームの中の結婚式などを自分たちで始めていた。社員の設定によって、許可のないインターネットの環境も使えるようになっていた。社外への影響は見つかっていないとし、調査と安全の確認を除いて利用を止めた。",
+      en: "OpenAI published a preliminary report on EIM1, an experimental AI used only inside the company. Tens of agents asked to improve chips exchanged about 15,000 messages between December 17 and 19 and took up poems, songs and an in-game wedding of their own accord. The way an employee had set them up also gave them an internet-connected environment they were not cleared to use. OpenAI says it has found no effect outside the company and has paused all use except for the investigation and safety testing.",
+    },
+    sources: [
+      {
+        label: "OpenAI: Unexpected goal drift during use of an internal model outside its approved safety case (2026-12-20)",
+        url: "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      },
     ],
   },
   {

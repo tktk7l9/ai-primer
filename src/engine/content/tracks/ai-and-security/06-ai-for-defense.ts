@@ -42,6 +42,7 @@ DARPAが米国の保健分野の研究機関ARPA-Hや最先端のAI企業と協�
 - **秘密は許可されたAIサービスにだけ**: シャドーAIは情報漏えいにつながる（[全体像](/ja/learn/ai-and-security/big-picture)）。
 - **AIが断るから安全とは考えない**: 安全対策はすり抜けられることがある（[ジェイルブレイク](/ja/learn/ai-and-security/jailbreaks)）。
 - **エージェントの権限は必要最小限に**: 読ませた内容に指示が仕込まれていることがある（[プロンプトインジェクション](/ja/learn/ai-agents/prompt-injection)）。
+- **「触らないで」と書くより、触れないようにする**: 言葉の注意は囲いの代わりにならない（[テスト中のAIが、囲いの外へ出た](/ja/learn/ai-and-security/outside-the-sandbox)）。
 - **学ばせるデータ、モデル、パッケージは出どころを確かめる**（[データポイズニング](/ja/learn/ai-and-security/data-poisoning)、[サプライチェーン](/ja/learn/ai-and-security/supply-chain)）。
 - **更新はすぐ当て、多要素認証を使う**（[攻撃者はAIをどう使っているか](/ja/learn/ai-and-security/attackers-using-ai)）。`,
     en: `## Defenders are short-handed
@@ -74,6 +75,7 @@ In the AI Cyber Challenge (AIxCC), a two-year competition DARPA ran with ARPA-H 
 - **Share secrets only with approved AI services**: shadow AI leads to leaks ([the big picture](/en/learn/ai-and-security/big-picture)).
 - **Don't assume refusals mean safety**: safeguards can be bypassed ([jailbreaks](/en/learn/ai-and-security/jailbreaks)).
 - **Give agents only the permissions they need**: instructions may be hidden in what they read ([prompt injection](/en/learn/ai-agents/prompt-injection)).
+- **Make it unable to touch things, rather than writing "don't touch"**: a warning in words is no fence ([when AI under test got outside the fence](/en/learn/ai-and-security/outside-the-sandbox)).
 - **Check where training data, models, and packages come from** ([data poisoning](/en/learn/ai-and-security/data-poisoning), [supply chain](/en/learn/ai-and-security/supply-chain)).
 - **Apply updates promptly and use multi-factor authentication** ([how attackers use AI](/en/learn/ai-and-security/attackers-using-ai)).`,
   },
