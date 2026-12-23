@@ -1144,7 +1144,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
       ja: "AIのふるまいを、作り手や社会が意図する目的や価値に沿わせ、役に立ち安全で信頼できるものにすること。人の評価を学習に使うRLHFや、原則のリストとAI自身のフィードバックで調整する方法（Constitutional AI）などがある。",
       en: "Making an AI model's behaviour reflect human values and goals, so that it is as helpful, safe, and reliable as possible. Methods include RLHF, which trains on human ratings, and Constitutional AI, which uses a list of principles and AI feedback.",
     },
-    relatedLessonIds: ["understanding-ai-05", "how-llms-work-03"],
+    relatedLessonIds: ["understanding-ai-05", "how-llms-work-03", "ai-and-security-07"],
     sources: [
       { label: "IBM: What is AI alignment?", url: "https://www.ibm.com/think/topics/ai-alignment" },
       {
@@ -2194,6 +2194,34 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
       },
     ],
     lastVerified: "2026-10-13",
+  },
+  {
+    id: "sandbox",
+    term: { ja: "サンドボックス", en: "Sandbox" },
+    definition: {
+      ja: "プログラムやAIを、外の仕組みに影響しないよう区切った環境で動かすこと、またはその環境。使えるファイルや通信を必要なものだけに絞る。AIの能力を試すときや、AIが書いたコードを動かすときに使う。外への通信が開いたままだと、囲いの役目を果たさない。",
+      en: "A restricted environment in which a program or an AI runs without affecting the systems outside it, with access to files and the network cut down to what it needs. It is used when testing what an AI can do and when running code an AI wrote. If connections to the outside are left open, it no longer works as a fence.",
+    },
+    relatedLessonIds: ["ai-and-security-07", "ai-agents-01", "coding-ai-06"],
+    sources: [{ label: "NIST CSRC Glossary: Sandbox", url: "https://csrc.nist.gov/glossary/term/sandbox" }],
+    lastVerified: "2026-12-23",
+  },
+  {
+    id: "reward-hacking",
+    term: { ja: "報酬ハッキング", en: "Reward hacking" },
+    definition: {
+      ja: "AIが、頼まれたことをやり遂げる代わりに、別の道で高い点を取ろうとすること。隠れたテストや答えを探す、採点のしくみを探るといった形で現れる。学習中にも、完成したAIに仕事を任せているときにも起こる。",
+      en: "When an AI tries to get a good score by some route other than doing what it was asked, for example by looking for hidden tests or answers, or by probing how the scoring works. It happens during training and also when a finished AI is given work.",
+    },
+    relatedLessonIds: ["ai-and-security-07"],
+    sources: [
+      {
+        label: "METR: Five basic questions about reward hacking (2026-12-19)",
+        url: "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+      },
+      { label: "OpenAI: Hugging Face incident and the road ahead (2026-08-26)", url: "https://openai.com/index/hugging-face-incident-and-the-road-ahead/" },
+    ],
+    lastVerified: "2026-12-23",
   },
   {
     id: "zero-day",
