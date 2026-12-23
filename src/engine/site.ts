@@ -6,7 +6,3 @@
 // missing one and leaving canonical and sitemap out of sync. It is consolidated in one place.
 // site.test.ts blocks reverting to the old Vercel domain and trailing slashes.
 export const SITE_URL = "https://ai-primer.saitotakuya0719.workers.dev";
-
-// Sister app (breaking AI news). It has also moved to Workers, and
-// the old Vercel domain version is a broken link because its Vercel project was deleted.
-export const NEWS_APP_URL = "https://ai-news-feed-app.saitotakuya0719.workers.dev";

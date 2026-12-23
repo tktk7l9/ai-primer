@@ -28,7 +28,6 @@ const en: Dictionary = {
     upNext: "Up next:",
     overallProgress: "Overall progress",
     lessonsLabel: "lessons",
-    newsBanner: "For breaking AI news, visit our sister app “AI News Digest”",
   },
   lesson: {
     quizHeading: "Check your understanding",
@@ -65,7 +64,6 @@ const en: Dictionary = {
     nextUp: "Next up",
   },
   footer: {
-    newsLink: "AI News Digest (updated daily)",
     disclaimer:
       "This site covers slow-changing fundamentals. Content reflects information as of each lesson's “last verified” date.",
     github: "GitHub",
