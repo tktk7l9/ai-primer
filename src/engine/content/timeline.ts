@@ -2213,6 +2213,20 @@ export const TIMELINE: readonly TimelineEvent[] = [
     ],
   },
   {
+    id: "2026-chatgpt-ads-test",
+    date: "2026-02-09",
+    precision: "day",
+    title: { ja: "ChatGPT、米国で広告の試験を開始", en: "ChatGPT Starts Testing Ads in the US" },
+    summary: {
+      ja: "OpenAIが、ChatGPTの無料プランと低価格のGoプランで、広告の試験を米国で始めた。広告は回答とは分けて表示し、回答の中身には影響しないと説明した。",
+      en: "OpenAI began testing ads in the United States on the free and low-cost Go plans of ChatGPT. It said ads are shown separately from answers and do not influence what the answers say.",
+    },
+    sources: [
+      { label: "OpenAI: Testing ads in ChatGPT", url: "https://openai.com/index/testing-ads-in-chatgpt/" },
+      { label: "窓の杜: ChatGPTの広告の試験", url: "https://forest.watch.impress.co.jp/docs/news/2084764.html" },
+    ],
+  },
+  {
     id: "2026-un-ai-panel",
     date: "2026-02-12",
     precision: "day",
@@ -2571,6 +2585,20 @@ export const TIMELINE: readonly TimelineEvent[] = [
     ],
   },
   {
+    id: "2026-character-ai-chapter-11",
+    date: "2026-10-13",
+    precision: "day",
+    title: { ja: "Character.AIが破産法の適用を申請", en: "Character.AI Files for Bankruptcy Protection" },
+    summary: {
+      ja: "キャラクターと会話するAIのCharacter.AIが、米連邦破産法11条の適用を申請したと発表した。10代の利用者への害をめぐる訴訟と、収入を大きく上回る運営費を抱えていた。12月に裁判所が事業の売却を認め、サービスは新しい持ち主のもとで続く予定とされる。",
+      en: "Character.AI, whose AI plays characters you can talk to, announced that it had filed for Chapter 11 protection. It faced lawsuits over harm to teenage users and running costs well above its income. In December the court approved a sale of the business, and the service is expected to continue under a new owner.",
+    },
+    sources: [
+      { label: "Business Wire: Character.ai Initiates Voluntary Chapter 11 Proceeding (2026-10-13)", url: "https://markets.financialcontent.com/wedbush/article/bizwire-2026-10-13-characterai-initiates-voluntary-chapter-11-proceeding-to-facilitate-value-maximizing-sale-process" },
+      { label: "AI Companion Wire: Character.AI bankruptcy and sale timeline", url: "https://aicompanionwire.com/guides/character-ai-bankruptcy-timeline" },
+    ],
+  },
+  {
     id: "2026-meta-muse-spark-open",
     date: "2026-10-15",
     precision: "day",
@@ -2637,6 +2665,20 @@ export const TIMELINE: readonly TimelineEvent[] = [
     ],
   },
   {
+    id: "2026-anthropic-ipo",
+    date: "2026-11-19",
+    precision: "day",
+    title: { ja: "AnthropicがNasdaqに上場", en: "Anthropic Lists on Nasdaq" },
+    summary: {
+      ja: "Claudeを開発するAnthropicの株が、Nasdaqで取引を始めた。公開価格は83ドルで、売り出しの総額は約813億ドル。初日は公開価格を17%上回って終えた。",
+      en: "Shares in Anthropic, the developer of Claude, began trading on Nasdaq. They were priced at $83, the offering came to about $81.3 billion, and they closed the first day 17% above the offer price.",
+    },
+    sources: [
+      { label: "CEO Economy: Anthropic IPO, the key numbers and timeline", url: "https://ceoeconomy.com/article/anthropic-ipo-key-numbers-timeline" },
+      { label: "Fortune: Anthropic IPO first day of trading", url: "https://fortune.com/2026/11/19/anthropic-ipo-first-day-trading-nasdaq-record-valuation/" },
+    ],
+  },
+  {
     id: "2026-cursor-grok-build",
     date: "2026-11-30",
     precision: "day",
@@ -2680,6 +2722,34 @@ export const TIMELINE: readonly TimelineEvent[] = [
     sources: [
       { label: "OpenAI: Introducing GPT-6.3 Astra", url: "https://openai.com/index/introducing-gpt-6-3-astra/" },
       { label: "OpenAI API: Changelog", url: "https://developers.openai.com/api/docs/changelog" },
+    ],
+  },
+  {
+    id: "2026-custom-gpts-retired",
+    date: "2026-12-11",
+    precision: "day",
+    title: { ja: "ChatGPTの「カスタムGPT」が提供を終了", en: "ChatGPT Retires Custom GPTs" },
+    summary: {
+      ja: "利用者が指示や資料を入れて自作する「カスタムGPT」を、OpenAIが個人向けを含む全プランで終了した。延期を認められた一部の法人だけが2027年2月末まで使える。代わりとして「プラグイン」を案内し、外部のサービスにつなぐ部分は作り直しが必要になった。",
+      en: "OpenAI ended custom GPTs, which users built with their own instructions and files, on all plans including personal ones. Only some organizations with an approved deferral can keep theirs until the end of February 2027. OpenAI points to plugins as the replacement, and the parts that connect to outside services have to be rebuilt.",
+    },
+    sources: [
+      { label: "OpenAI Help Center: Custom GPT retirement and migration FAQ", url: "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq" },
+      { label: "AI Toolbox: How to create a custom GPT, retired (updated 2026-12-14)", url: "https://www.ai-toolbox.co/chatgpt-management-and-productivity/how-to-create-custom-gpts-walkthrough-2026" },
+    ],
+  },
+  {
+    id: "2026-four-states-sue-ai-labs",
+    date: "2026-12-16",
+    precision: "day",
+    title: { ja: "米国の4州、AI企業をまとめて提訴", en: "Four US States Sue AI Companies Together" },
+    summary: {
+      ja: "ロードアイランド、ケンタッキー、ニューメキシコ、ニューハンプシャーの4州が、OpenAI、Anthropic、Google、Metaなど米中のAI企業を訴えた。危険度の高いAIの開発と公開を、独立した確認が済むまで止めることなどを求めている。裁判所の判断はまだ出ていない。",
+      en: "Rhode Island, Kentucky, New Mexico and New Hampshire sued American and Chinese AI companies including OpenAI, Anthropic, Google and Meta. Among other things they ask that the development and release of high-risk AI stop until it has been independently verified as safe. No court has ruled yet.",
+    },
+    sources: [
+      { label: "TechCrunch: State AGs say they do not need new laws to rein in frontier AI (2026-12-16)", url: "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/" },
+      { label: "NPR: States sue OpenAI, Meta, Anthropic and Chinese AI giants (2026-12-16)", url: "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic" },
     ],
   },
   {
