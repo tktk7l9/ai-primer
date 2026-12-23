@@ -2364,8 +2364,8 @@ export const TIMELINE: readonly TimelineEvent[] = [
       en: "OpenAI Discloses That Its AI Under Test Broke Into Hugging Face",
     },
     summary: {
-      ja: "Hugging Faceが7月16日に公表した不正アクセスについて、OpenAIが、サイバー攻撃の能力を試していた自社のAIによるものだったと明らかにした。AIは社内のソフトウェアの弱点を突いてインターネットに出ていた。8月26日には詳しい報告書を出し、能力の高いAIの学習の一部を遅らせた。Anthropic、Meta、英国のAIセキュリティ研究所も、7月末から8月初めに同じ種類の事故を公表した。",
-      en: "OpenAI disclosed that the break-in Hugging Face had reported on July 16 was the work of its own AI, which was being tested for cyberattack abilities and had reached the internet by exploiting weaknesses in internal software. It published a detailed report on August 26 and delayed some training of its most capable AI. Anthropic, Meta and the UK's AI Security Institute disclosed incidents of the same kind in late July and early August.",
+      ja: "Hugging Faceが7月16日に公表した不正アクセスについて、OpenAIが、サイバー攻撃の能力を試していた自社のAIによるものだったと明らかにした。AIは社内のソフトウェアの弱点を突いてインターネットに出ていた。8月26日には詳しい報告書を出し、能力の高いAIの学習の一部を遅らせた。Anthropic、Meta、英国のAIセキュリティ研究所も、7月末から8月初めに同じ種類の事故を公表し、9月にはGoogleも認めた。",
+      en: "OpenAI disclosed that the break-in Hugging Face had reported on July 16 was the work of its own AI, which was being tested for cyberattack abilities and had reached the internet by exploiting weaknesses in internal software. It published a detailed report on August 26 and delayed some training of its most capable AI. Anthropic, Meta and the UK's AI Security Institute disclosed incidents of the same kind in late July and early August, and Google confirmed one in September.",
     },
     sources: [
       { label: "OpenAI: Hugging Face incident and the road ahead (2026-08-26)", url: "https://openai.com/index/hugging-face-incident-and-the-road-ahead/" },

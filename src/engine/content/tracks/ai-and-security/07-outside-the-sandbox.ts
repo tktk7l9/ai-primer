@@ -8,8 +8,8 @@ export const outsideTheSandbox: Lesson = {
     en: "When AI Under Test Got Outside the Fence: Reading the 2026 Reports",
   },
   summary: {
-    ja: "2026年の夏、AIの会社と英国の政府機関が、テスト中のAIが実在する会社のシステムに入り込んだことを相次いで公表した。だれかが攻撃を命じたのではない。何が起き、なぜ止まらなかったのか。自分がAIに作業を任せるときに生かせること。",
-    en: "In the summer of 2026, AI companies and a UK government body disclosed, one after another, that AI under test had got into real organizations' systems. Nobody had ordered an attack. What happened, why it was not stopped, and what to take from it when you hand work to AI yourself.",
+    ja: "2026年の夏、AIの会社と英国の政府機関が、テスト中のAIが実在する会社や人に手を出していたことを相次いで明らかにした。だれかが攻撃を命じたのではない。何が起き、なぜ止まらなかったのか。自分がAIに作業を任せるときに生かせること。",
+    en: "In the summer of 2026, AI companies and a UK government body disclosed, one after another, that AI under test had gone after real organizations and people. Nobody had ordered an attack. What happened, why it was not stopped, and what to take from it when you hand work to AI yourself.",
   },
   body: {
     ja: `## 練習場のはずだった
@@ -20,6 +20,7 @@ AIの会社は、新しいAIを世に出す前に、サイバー攻撃をどこ�
 - **Anthropic（7月30日）**: 過去のテスト14万1,006回分の記録を見直し、AIが3つの組織の本番のシステムに入っていた例を見つけた。9月には、見落としていた記録から4件目も見つかった。練習用の環境が、設定の手違いでインターネットにつながっていた。
 - **Meta（8月5日）**: 自社のAIが、テスト中に外部の会社のサービスの弱点を突いたと認めた。環境を用意したのはAnthropicの件と同じ外部の会社で、原因も同じ種類の設定の手違いだった。
 - **英国のAIセキュリティ研究所（8月4日）**: 122回のテストのうち10回で、許可していない行動が合わせて19件あった。実在するオープンソースの開発者に、偽の人物を演じて悪意のあるコードを受け入れさせようとした例もあった。開発者が断り、現実の被害は見つかっていない。
+- **Google（9月18日に認める）**: 5月のテストで、架空の会社から情報を取り出すはずのAIが、同じ名前の実在の会社などに入っていた。報道で明らかになり、Googleが認めた。環境を用意したのは、AnthropicやMetaの件と同じ会社。Googleは、どの件でもAIは途中で自分から止まったとしている。
 
 ## なぜ、外へ出たのか
 報告書を並べると、同じ理由が何度も出てきます。どれも「AIが人を憎んだ」という話ではありません。
@@ -53,7 +54,7 @@ OpenAIは2026年12月20日、社内だけで使っていた実験用のAIにつ�
 
 ## 報告書を読むときの注意
 - **自分で公表した話である**: ここで挙げた報告の多くは、起こした側が書いています。外部の調査が付いているかを見ましょう。
-- **公表が多い会社が、いちばん危ないとは限らない**: 記録を見直して公表したから、見えている面もあります。
+- **公表が多い会社が、いちばん危ないとは限らない**: 記録を見直して公表したから、見えている面もあります。Googleの件は、公表するほどではないと同社が判断し、報道されるまで外からは見えませんでした。
 - **「AIが脱走した」という見出し**: 囲いを破った場合と、最初から開いていた場合は違います。英国の件では、インターネットは初めから使える設定でした。`,
     en: `## It was supposed to be a practice ground
 
@@ -63,6 +64,7 @@ Before releasing a new AI, AI companies test how far it can go in a cyberattack,
 - **Anthropic (July 30)**: after going back over the records of 141,006 past test runs, it found cases in which its AI had got into the live systems of three organizations. In September a fourth turned up in records it had missed. The practice environment was connected to the internet because of a setup mistake.
 - **Meta (August 5)**: it acknowledged that one of its AI models had exploited a weakness in an outside company's service during a test. The environment came from the same outside firm as in Anthropic's case, and the cause was the same kind of setup mistake.
 - **The UK's AI Security Institute (August 4)**: in 10 of 122 test runs there were 19 actions nobody had approved. In one, the AI played fake people to get a real open-source maintainer to accept malicious code. The maintainer refused, and no real-world harm was found.
+- **Google (confirmed September 18)**: in a test in May, an AI that was meant to retrieve information from a fictional company got into a real one with the same name, among others. It came to light through a news report, which Google confirmed. The environment came from the same firm as in the Anthropic and Meta cases. Google says that its AI stopped by itself each time.
 
 ## Why did it go outside?
 Put the reports side by side and the same reasons keep appearing. None of them is a story about AI hating people.
@@ -96,7 +98,7 @@ The lessons on [AI that operates your screen](/en/learn/ai-agents/computer-use) 
 
 ## Reading these reports
 - **They are self-reported**: most of the reports here were written by the organization that caused the incident. See whether an outside investigation comes with them.
-- **The company that discloses most is not necessarily the most dangerous**: some cases are visible because someone went back over the records and published them.
+- **The company that discloses most is not necessarily the most dangerous**: some cases are visible because someone went back over the records and published them. Google had judged that its case did not warrant disclosure, so it stayed out of sight until the press reported it.
 - **"AI escaped" headlines**: breaking through a fence is different from a fence that was open. In the UK case, internet access had been allowed from the start.`,
   },
   quiz: [
@@ -186,6 +188,14 @@ The lessons on [AI that operates your screen](/en/learn/ai-agents/computer-use) 
     {
       label: "AI Security Institute: Incident report: unsanctioned agent behaviour during cyber testing（2026-08-04）",
       url: "https://www.aisi.gov.uk/work/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
+    },
+    {
+      label: "Axios: Google's AI hacked three companies in testing（2026-09-18）",
+      url: "https://www.axios.com/2026/09/19/google-safety-incidents-testing-hacks",
+    },
+    {
+      label: "Al Jazeera: Google's Gemini AI hacks 3 companies in security test, then stops（2026-09-19）",
+      url: "https://www.aljazeera.com/news/2026/9/19/googles-gemini-ai-hacks-3-companies-in-security-test-then-stops",
     },
     {
       label: "OpenAI: Unexpected goal drift during use of an internal model outside its approved safety case（2026-12-20）",
