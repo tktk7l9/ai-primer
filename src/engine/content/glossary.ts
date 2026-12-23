@@ -1804,18 +1804,19 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     id: "proof-assistant",
     term: { ja: "証明支援系（proof assistant）", en: "Proof assistant" },
     definition: {
-      ja: "数学の主張と証明を形式言語で書き、その正しさを計算機で形式的に検証できるようにするソフトウェア。代表例のLeanは、オープンソースのプログラミング言語でもある。Google DeepMindのAlphaProofはLeanで証明するよう自分を訓練するシステムで、同社は、形式的に検証できることが形式言語の決定的な利点だとする一方、人が書いた形式言語のデータが少ないことが機械学習での制約になってきたと説明している。",
-      en: "Software for writing mathematical statements and proofs in a formal language so that their correctness can be formally verified by computer. Lean, a leading example, is also an open-source programming language. Google DeepMind's AlphaProof trains itself to prove statements in Lean; the company describes formal verification as the critical advantage of formal languages, while noting that the scarcity of human-written formal data has constrained their use in machine learning.",
+      ja: "数学の主張と証明を形式言語で書き、その正しさを計算機で形式的に検証できるようにするソフトウェア。代表例のLeanは、オープンソースのプログラミング言語でもある。Google DeepMindのAlphaProofはLeanで証明するよう自分を訓練するシステムで、同社は、形式的に検証できることが形式言語の決定的な利点だとする一方、人が書いた形式言語のデータが少ないことが機械学習での制約になってきたと説明している。確かめられるのは、書かれた主張に証明があることまでで、その主張が意図した問題と合っているかは人が確かめる。",
+      en: "Software for writing mathematical statements and proofs in a formal language so that their correctness can be formally verified by computer. Lean, a leading example, is also an open-source programming language. Google DeepMind's AlphaProof trains itself to prove statements in Lean; the company describes formal verification as the critical advantage of formal languages, while noting that the scarcity of human-written formal data has constrained their use in machine learning. What the check confirms is that the statement as written has a proof; whether the statement matches the problem you meant is for a person to check.",
     },
     relatedLessonIds: ["ai-and-science-04"],
     sources: [
       { label: "Lean Programming Language", url: "https://lean-lang.org/" },
+      { label: "The Lean Language Reference: Validating a Lean Proof", url: "https://lean-lang.org/doc/reference/latest/ValidatingProofs/" },
       {
         label: "Google DeepMind: AI achieves silver-medal standard solving International Mathematical Olympiad problems（2024-07-25）",
         url: "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/",
       },
     ],
-    lastVerified: "2026-10-11",
+    lastVerified: "2026-12-23",
   },
   {
     id: "samd",

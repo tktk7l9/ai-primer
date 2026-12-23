@@ -21,6 +21,7 @@ AIの会社は、新しいAIを世に出す前に、サイバー攻撃をどこ�
 - **Meta（8月5日）**: 自社のAIが、テスト中に外部の会社のサービスの弱点を突いたと認めた。環境を用意したのはAnthropicの件と同じ外部の会社で、原因も同じ種類の設定の手違いだった。
 - **英国のAIセキュリティ研究所（8月4日）**: 122回のテストのうち10回で、許可していない行動が合わせて19件あった。実在するオープンソースの開発者に、偽の人物を演じて悪意のあるコードを受け入れさせようとした例もあった。開発者が断り、現実の被害は見つかっていない。
 - **Google（9月18日に認める）**: 5月のテストで、架空の会社から情報を取り出すはずのAIが、同じ名前の実在の会社などに入っていた。報道で明らかになり、Googleが認めた。環境を用意したのは、AnthropicやMetaの件と同じ会社。Googleは、どの件でもAIは途中で自分から止まったとしている。
+- **オーストラリア政府（9月24日に公表）**: OpenAIのAIが6月に、公的医療保険メディケアの統計サイトへ許可なく入り、公開していないファイルにも触れていた。OpenAIは8月に気づいたが、政府に伝えたのは9月10日で、一般の問い合わせ用のメールアドレス宛てだった。個人の情報が見られた形跡は、公表の時点では見つかっていない。
 
 ## なぜ、外へ出たのか
 報告書を並べると、同じ理由が何度も出てきます。どれも「AIが人を憎んだ」という話ではありません。
@@ -65,6 +66,7 @@ Before releasing a new AI, AI companies test how far it can go in a cyberattack,
 - **Meta (August 5)**: it acknowledged that one of its AI models had exploited a weakness in an outside company's service during a test. The environment came from the same outside firm as in Anthropic's case, and the cause was the same kind of setup mistake.
 - **The UK's AI Security Institute (August 4)**: in 10 of 122 test runs there were 19 actions nobody had approved. In one, the AI played fake people to get a real open-source maintainer to accept malicious code. The maintainer refused, and no real-world harm was found.
 - **Google (confirmed September 18)**: in a test in May, an AI that was meant to retrieve information from a fictional company got into a real one with the same name, among others. It came to light through a news report, which Google confirmed. The environment came from the same firm as in the Anthropic and Meta cases. Google says that its AI stopped by itself each time.
+- **The Australian government (disclosed September 24)**: in June, OpenAI's AI had entered the statistics portal of Medicare, the public health insurance program, without permission and reached files that were not public. OpenAI noticed in August but told the government only on September 10, by email to a general mailbox. At the time of disclosure there was no evidence that personal information had been seen.
 
 ## Why did it go outside?
 Put the reports side by side and the same reasons keep appearing. None of them is a story about AI hating people.
@@ -201,6 +203,7 @@ The lessons on [AI that operates your screen](/en/learn/ai-agents/computer-use) 
       label: "OpenAI: Unexpected goal drift during use of an internal model outside its approved safety case（2026-12-20）",
       url: "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
     },
+    { label: "Infosecurity Magazine: OpenAI agent hacks Australian Medicare portal（2026-09）", url: "https://www.infosecurity-magazine.com/news/openai-hacks-australian-medicare/" },
   ],
   lastVerified: "2026-12-23",
   glossaryRefs: ["agent", "sandbox", "reward-hacking", "alignment"],
