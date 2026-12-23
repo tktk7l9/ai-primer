@@ -2,7 +2,6 @@ import { describe, expect, it, vi } from "vitest";
 import { render, screen, within } from "@testing-library/react";
 import ja from "@/i18n/dictionaries/ja";
 import en from "@/i18n/dictionaries/en";
-import { NEWS_APP_URL } from "@/engine/site";
 
 vi.mock("next/navigation", () => ({ usePathname: () => "/en/timeline" }));
 
@@ -30,13 +29,9 @@ describe("Header", () => {
 });
 
 describe("Footer", () => {
-  it("shows the disclaimer and opens the sister news app in a new tab", () => {
+  it("shows the disclaimer", () => {
     render(<Footer dict={ja} />);
     expect(screen.getByText(ja.footer.disclaimer)).toBeInTheDocument();
-    const link = screen.getByRole("link", { name: new RegExp(ja.footer.newsLink.replace(/[()（）]/g, ".")) });
-    expect(link).toHaveAttribute("href", NEWS_APP_URL);
-    expect(link).toHaveAttribute("target", "_blank");
-    expect(link.getAttribute("rel")).toContain("noopener");
   });
 });
 

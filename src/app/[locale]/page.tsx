@@ -7,7 +7,7 @@ import { ProgressMeter } from "@/components/progress";
 import { JsonLd } from "@/components/json-ld";
 import { LessonSearch } from "@/components/lesson-search";
 import { ResumeLink } from "@/components/resume-link";
-import { NEWS_APP_URL, SITE_URL } from "@/engine/site";
+import { SITE_URL } from "@/engine/site";
 
 // Only the listed locales exist. Without dynamicParams = false, any one-segment path (bot probes
 // such as /xmlrpc.php or /.env.aws) matched this page, rendered it in the Worker only to reach
@@ -71,15 +71,6 @@ export default async function HomePage({
           <ProgressMeter lessonIds={allLessonIds} label={dict.home.overallProgress} />
         </div>
       </section>
-
-      <a
-        className="news-banner"
-        href={NEWS_APP_URL}
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        {dict.home.newsBanner} ↗
-      </a>
 
       <LessonSearch lessons={lessons} labels={dict.lessonSearch} />
 

@@ -28,7 +28,6 @@ const ja = {
     upNext: "次は",
     overallProgress: "全体の進捗",
     lessonsLabel: "レッスン",
-    newsBanner: "最新のAIニュースは姉妹アプリ「AIニュース・ダイジェスト」へ",
   },
   lesson: {
     quizHeading: "確認クイズ",
@@ -65,7 +64,6 @@ const ja = {
     nextUp: "次はここ",
   },
   footer: {
-    newsLink: "AIニュース・ダイジェスト（日次更新）",
     disclaimer:
       "本サイトは変わりにくい基礎を扱います。内容は各レッスンの「最終確認」日時点の情報です。",
     github: "GitHub",
