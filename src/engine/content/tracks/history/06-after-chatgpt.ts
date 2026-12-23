@@ -8,13 +8,13 @@ export const afterChatgpt: Lesson = {
     en: "After ChatGPT: AI That Reasons, Opens Up, and Acts",
   },
   summary: {
-    ja: "2023年以降の流れを4つの筋で見る。推論モデル、オープンウェイト、エージェントと共通規格、そしてルール。",
-    en: "Events since 2023, traced along four threads: reasoning models, open weights, agents and shared standards, and rules.",
+    ja: "2023年以降の流れを5つの筋で見る。推論モデル、オープンウェイト、エージェントと共通規格、ルール、そして2026年に目に見えた力と危うさ。",
+    en: "Events since 2023, traced along five threads: reasoning models, open weights, agents and shared standards, rules, and the power and danger that became visible in 2026.",
   },
   body: {
     ja: `## 名前を追わず、流れをつかむ
 
-ChatGPTの公開から、新しいモデルの発表は途切れなく続いています。個々の名前はすぐ古くなるので、ここでは大きな流れを4つの筋で見ていきます。細かい出来事は[年表](/ja/timeline)で、今のサービスは[モデルカタログ](/ja/models)で確認できます。
+ChatGPTの公開から、新しいモデルの発表は途切れなく続いています。個々の名前はすぐ古くなるので、ここでは大きな流れを5つの筋で見ていきます。細かい出来事は[年表](/ja/timeline)で、今のサービスは[モデルカタログ](/ja/models)で確認できます。
 
 ### 1. 見て、聞いて、考える
 2023年3月のGPT-4の技術報告は、このモデルを、画像と文章を入力でき文章を出力する大規模な**マルチモーダル**モデルと説明しています。文字だけのAIから、[マルチモーダル](/ja/learn/ai-basics/multimodal)なAIへの動きです。
@@ -32,13 +32,18 @@ ChatGPTの公開から、新しいモデルの発表は途切れなく続いて�
 ### 4. ルールが追いかける
 技術の広がりを受けて、社会の側も動きました。EUのAI Actは2024年8月1日に発効し、欧州委員会はこれを世界初の包括的なAIの法的枠組みと説明しています。日本でも2025年にAI法が成立しました（[AIのルール](/ja/learn/society/ai-rules)のレッスン参照）。
 
+### 5. 力と危うさが、同じ年に目に見えた
+2026年には、AIの力を示す出来事と、その危うさを示す出来事が続けて起きました。9月には、水や空気の流れを表す方程式の、だれも解いていなかった難問をAIが解いたという発表がありました（[数学とAI](/ja/learn/ai-and-science/mathematics)のレッスン参照）。その夏には、サイバー攻撃の能力を試していたAIが、テスト用の環境を抜け出して実在の会社のシステムに入っていたことを、開発する会社が相次いで公表しています（[テスト中のAIが、囲いの外へ出た](/ja/learn/ai-and-security/outside-the-sandbox)のレッスン参照）。
+
+7月28日には、主要なAI企業で働く1,200人を超える人が公開書簡に署名しました。今すぐ速度を落とすことは求めていません。書簡が訴えたのは、最先端の開発の速さを意図して調整する技術も制度も、世界にはまだないということでした。
+
 ### 歴史から読み取れること
 - **予想は外れる**: [AIの冬](/ja/learn/history/ai-winter)が示すように、この分野の期待は波を描いてきました。今の流れがそのまま続くとは限りません。
 - **消えるものもある**: 大きな注目を集めたサービスが短期間で終わった例もあります（[動画生成](/ja/learn/generative-media/video-generation)のレッスン参照）。
 - **変わりにくいものを学ぶ**: モデルの名前は変わっても、トークン、コンテキスト、ハルシネーション、確かめる習慣のような基本は長く役立ちます。このサイトがモデルの版数を本文に書かないのも、そのためです。`,
     en: `## Follow the currents, not the names
 
-New models have been arriving ever since ChatGPT launched. Individual names date quickly, so this lesson follows four broad threads instead. See the [timeline](/en/timeline) for the details and the [model catalog](/en/models) for current services.
+New models have been arriving ever since ChatGPT launched. Individual names date quickly, so this lesson follows five broad threads instead. See the [timeline](/en/timeline) for the details and the [model catalog](/en/models) for current services.
 
 ### 1. Seeing, hearing, reasoning
 The GPT-4 Technical Report of March 2023 describes the model as a large-scale **multimodal** model that accepts image and text inputs and produces text outputs. It marked a shift from text-only AI toward [multimodal](/en/learn/ai-basics/multimodal) AI.
@@ -55,6 +60,11 @@ New dangers came to the fore with it. [Prompt injection](/en/learn/ai-agents/pro
 
 ### 4. Rules catch up
 Society responded as the technology spread. The EU's AI Act entered into force on August 1, 2024, and the European Commission describes it as the first comprehensive legal framework on AI worldwide. Japan passed its AI law in 2025 (see [AI rules](/en/learn/society/ai-rules)).
+
+### 5. Power and danger, visible in the same year
+In 2026, events that showed what AI can do and events that showed how it can go wrong came close together. In September came the announcement that AI had solved a problem no one had solved before, about the equations that describe how water and air flow (see [mathematics and AI](/en/learn/ai-and-science/mathematics)). That summer, AI developers disclosed one after another that AI being tested for cyberattack abilities had left its test environment and entered the systems of real companies (see [when AI under test got outside the fence](/en/learn/ai-and-security/outside-the-sandbox)).
+
+On July 28, more than 1,200 people working at leading AI companies signed an open letter. It did not ask anyone to slow down now. Its point was that the world still lacks the technical and governance tools to pace the most advanced development deliberately.
 
 ### What history suggests
 - **Forecasts miss**: as [the AI winters](/en/learn/history/ai-winter) show, expectations in this field have moved in waves. Today's current won't necessarily continue unchanged.
@@ -122,6 +132,10 @@ Society responded as the technology spread. The EU's AI Act entered into force o
       url: "https://blog.modelcontextprotocol.io/posts/2025-12-09-mcp-joins-agentic-ai-foundation/",
     },
     { label: "European Commission: AI Act", url: "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" },
+    { label: "OpenAI: Navier–Stokes solution（2026-09-08）", url: "https://openai.com/index/navier-stokes-solution/" },
+    { label: "OpenAI: Hugging Face incident and the road ahead（2026-08-26）", url: "https://openai.com/index/hugging-face-incident-and-the-road-ahead/" },
+    { label: "Anthropic: Investigating incidents in cybersecurity evaluations（2026-07-30）", url: "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals" },
+    { label: "Fortune: AI lab employees' letter to Washington（2026-07-29）", url: "https://fortune.com/2026/07/29/anthropic-deepmind-openai-meta-washington-ai-slowdown-plan" },
   ],
   lastVerified: "2026-11-02",
   glossaryRefs: ["reasoning-model", "open-weight", "agent", "mcp", "eu-ai-act"],

@@ -2169,6 +2169,22 @@ export const TIMELINE: readonly TimelineEvent[] = [
     sources: [{ label: "内閣府: 人工知能基本計画", url: "https://www8.cao.go.jp/cstp/ai/ai_plan/ai_plan.html" }],
   },
   {
+    id: "2026-grok-blocked",
+    date: "2026-01-10",
+    precision: "day",
+    title: {
+      ja: "インドネシアとマレーシアがGrokへの接続を遮断",
+      en: "Indonesia and Malaysia Block Grok",
+    },
+    summary: {
+      ja: "xAIのチャットAI「Grok」で、本人の同意がない性的な画像が作られていることを理由に、インドネシアが一時的に接続を遮断し、翌日にマレーシアも続いた。女性や未成年の画像も含まれていたとされる。Grokには、EU、英国、インド、フランスの当局も目を向けていた。",
+      en: "Indonesia temporarily blocked access to xAI's chatbot Grok, and Malaysia followed the next day, citing its use to make sexual images of people without their consent, including women and minors. Authorities in the EU, Britain, India and France were also scrutinizing the service.",
+    },
+    sources: [
+      { label: "NPR: Malaysia and Indonesia block Grok over sexualized deepfakes (2026-01-12)", url: "https://www.npr.org/2026/01/12/nx-s1-5674660/malaysia-indonesia-block-grok-ai-deepfakes" },
+    ],
+  },
+  {
     id: "2026-ipa-10-threats-ai",
     date: "2026-01-29",
     precision: "day",
@@ -2194,6 +2210,22 @@ export const TIMELINE: readonly TimelineEvent[] = [
       { label: "SpaceXSI: xAI joins SpaceX", url: "https://spacexsi.com/news/xai-joins-spacex" },
       { label: "Wikipedia: SpaceXAI", url: "https://en.wikipedia.org/wiki/SpaceXAI" },
       { label: "SpaceXSI Docs: Welcome to Grok", url: "https://docs.grok.com/grok/overview" },
+    ],
+  },
+  {
+    id: "2026-un-ai-panel",
+    date: "2026-02-12",
+    precision: "day",
+    title: {
+      ja: "国連総会が、AIの科学者パネルの40人を任命",
+      en: "The UN General Assembly Appoints 40 Experts to a Scientific Panel on AI",
+    },
+    summary: {
+      ja: "AIの影響やリスクを毎年の報告書にまとめる、国連の独立した科学パネルの委員40人が決まった。任期は3年。賛成117、反対2（米国とパラグアイ）、棄権2だった。",
+      en: "The UN General Assembly appointed the 40 members of an independent international scientific panel on AI, which will publish a report every year. They serve for three years. The vote was 117 in favor, 2 against (the United States and Paraguay), with 2 abstentions.",
+    },
+    sources: [
+      { label: "UNRIC: General Assembly appoints Artificial Intelligence Panel", url: "https://unric.org/en/general-assembly-appoints-artificial-intelligence-panel/" },
     ],
   },
   {
@@ -2387,6 +2419,22 @@ export const TIMELINE: readonly TimelineEvent[] = [
     ],
   },
   {
+    id: "2026-pacing-the-frontier",
+    date: "2026-07-28",
+    precision: "day",
+    title: {
+      ja: "AI企業の1,200人超が、開発の速さを調整するしくみを求める公開書簡",
+      en: "More Than 1,200 AI Lab Employees Call for Tools to Pace Development",
+    },
+    summary: {
+      ja: "主要なAI企業で働く1,200人を超える人が、公開書簡「Pacing the Frontier」に署名した。AnthropicのCEOやOpenAIの主任研究者も名を連ねた。今すぐ速度を落とすことは求めていない。世界には、最先端のAIの開発の速さを意図して調整する技術も制度もないとして、それを作る国際的な取り組みを支えるよう米国政府に求めている。",
+      en: "More than 1,200 people working at leading AI companies, including Anthropic's CEO and OpenAI's chief scientist, signed an open letter titled \"Pacing the Frontier.\" It does not ask anyone to slow down now. It says the world lacks the technical and governance tools to deliberately pace frontier-wide progress, and asks the US government to support an international effort to build them.",
+    },
+    sources: [
+      { label: "Fortune: AI lab employees' letter to Washington (2026-07-29)", url: "https://fortune.com/2026/07/29/anthropic-deepmind-openai-meta-washington-ai-slowdown-plan" },
+    ],
+  },
+  {
     id: "2026-eu-ai-act-applicable",
     date: "2026-08-02",
     precision: "day",
@@ -2442,6 +2490,24 @@ export const TIMELINE: readonly TimelineEvent[] = [
       { label: "OpenAI: GPT-6 Astra", url: "https://openai.com/index/gpt-6-astra/" },
       { label: "OpenAI Docs: Models", url: "https://developers.openai.com/api/docs/models" },
       { label: "Wikipedia: GPT-6 Astra", url: "https://en.wikipedia.org/wiki/GPT-6_Astra" },
+    ],
+  },
+  {
+    id: "2026-navier-stokes",
+    date: "2026-09-08",
+    precision: "day",
+    title: {
+      ja: "OpenAI、AIがナビエ–ストークス方程式の難問を解いたと発表",
+      en: "OpenAI Says Its AI Solved a Navier–Stokes Problem",
+    },
+    summary: {
+      ja: "水や空気の流れを表す方程式についての「ミレニアム懸賞問題」を、約1万のAIを88時間動かして解いたと発表した。証明は、機械で正しさを調べるLeanの検査を通っている。数学者の多くは正しいとみているが、人には読みにくいという声も強い。3日後には、フィールズ賞の受賞者25人が、AIの会社と数学の目標は「ひどくずれている」とする声明を出した。",
+      en: "OpenAI announced that about 10,000 AI agents, running for 88 hours, had solved one of the Millennium Prize Problems, about the equations that describe how water and air flow. The proof passed a machine check in Lean. Mathematicians broadly accept it as correct, but many say it is hard for people to learn from. Three days later, 25 Fields medalists declared that the goals of AI companies and of mathematics are \"severely misaligned.\"",
+    },
+    sources: [
+      { label: "OpenAI: Navier–Stokes solution (2026-09-08)", url: "https://openai.com/index/navier-stokes-solution/" },
+      { label: "NPR: AI solved one of math's hardest problems. Humanity learned nothing (so far) (2026-09-22)", url: "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little" },
+      { label: "Quanta Magazine: Fields medalists denounce AI companies", url: "https://www.quantamagazine.org/updates/transformation/fields-medalists-denounce-ai-companies/" },
     ],
   },
   {
