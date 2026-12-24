@@ -1,13 +1,18 @@
 // Classification of one source-link check for scripts/check-freshness.ts.
 //
-// A link is "alive" (2xx/3xx), "blocked" (the page most likely exists but cannot be verified from a script: the site
-// turned the automated client away with 401/403/429 or a bot-protection 503, or its TLS certificate chain lacks the
-// intermediate that browsers fetch themselves) or "dead" (404/410, other HTTP errors, DNS failures, connection errors,
-// timeouts, bad certificates). Blocked links go into the report for information only: openai.com, britannica.com,
-// midjourney.com and others challenge anything that does not look like a browser, and counting those as dead made
-// every monthly report cry wolf (issue #18).
+// - "alive": 2xx/3xx.
+// - "blocked": the page most likely exists but cannot be verified from a script. The site turned the automated client
+//   away with 400/401/403/429 or a bot-protection 503, or its TLS certificate chain lacks the intermediate that
+//   browsers fetch themselves.
+// - "unanswered": the server did not say whether the page exists: a 5xx, a timeout, a refused or dropped connection.
+// - "dead": 404/410 and other HTTP errors, a host name that no longer exists, a bad certificate.
+//
+// Only dead links ask for work. The others go into the report for information: openai.com, britannica.com,
+// midjourney.com and others challenge anything that does not look like a browser (issue #18), and on 2026-12-24 six of
+// seven "dead" links were nature.com's 503, a timeout and a server that refuses GitHub's addresses, all fine in a
+// browser (issue #106).
 
-export type LinkVerdict = "alive" | "blocked" | "dead";
+export type LinkVerdict = "alive" | "blocked" | "unanswered" | "dead";
 
 export interface LinkStatus {
   verdict: LinkVerdict;
@@ -15,8 +20,11 @@ export interface LinkStatus {
   reason: string;
 }
 
-/** Statuses a site uses to turn away a client it does not trust, whether or not the page exists. */
-const BLOCKED_STATUSES: ReadonlySet<number> = new Set([401, 403, 429]);
+/**
+ * Statuses a site uses to turn away a client it does not trust, whether or not the page exists.
+ * 400 is what ai.meta.com answers to a script for pages that open in a browser.
+ */
+const BLOCKED_STATUSES: ReadonlySet<number> = new Set([400, 401, 403, 429]);
 
 /** Text that bot-protection interstitials put in the page body. */
 const CHALLENGE_MARKERS: readonly RegExp[] = [
@@ -47,8 +55,8 @@ export function classifyResponse(status: number, headers: Headers, bodySample: s
   const challenge = isChallengePage(headers, bodySample);
   // A challenge page can come with 503 as well (Cloudflare's older JS challenge and "under attack" mode).
   const blocked = BLOCKED_STATUSES.has(status) || (status === 503 && challenge);
-  const reason = blocked && challenge ? `HTTP ${status} (bot challenge page)` : `HTTP ${status}`;
-  return { verdict: blocked ? "blocked" : "dead", reason };
+  if (blocked) return { verdict: "blocked", reason: challenge ? `HTTP ${status} (bot challenge page)` : `HTTP ${status}` };
+  return { verdict: status >= 500 ? "unanswered" : "dead", reason: `HTTP ${status}` };
 }
 
 /** Reads at most `maxChars` of the body as text and releases the rest of the connection. */
@@ -123,8 +131,8 @@ const INCOMPLETE_CHAIN_CODES: ReadonlySet<string> = new Set([
 
 /**
  * Classifies a fetch that threw: an incomplete certificate chain is "blocked" (the page most likely opens in a
- * browser, it just cannot be verified from here); anything else (DNS failure, refused connection, timeout, bad
- * certificate) is "dead".
+ * browser, it just cannot be verified from here); a timeout or a refused or dropped connection is "unanswered";
+ * anything else (unknown host name, bad certificate, endless redirects) is "dead".
  */
 export function classifyFetchError(error: unknown): LinkStatus {
   const reason = describeFetchError(error);
@@ -132,5 +140,7 @@ export function classifyFetchError(error: unknown): LinkStatus {
   if (code !== undefined && INCOMPLETE_CHAIN_CODES.has(code)) {
     return { verdict: "blocked", reason: `${reason} (incomplete certificate chain; browsers complete it)` };
   }
-  return { verdict: "dead", reason };
+  // A refused connection is not worth a retry within the same run, but says as little about the page as a timeout.
+  const unanswered = code === "ECONNREFUSED" || isTransientFetchError(error);
+  return { verdict: unanswered ? "unanswered" : "dead", reason };
 }

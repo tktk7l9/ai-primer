@@ -1,8 +1,9 @@
 // Freshness check run by the monthly freshness-report.yml.
-// (1) Sends a browser-like GET to the deduplicated list of all sources[].url and sorts each answer into alive, blocked or
-//     dead (src/engine/freshness/link-status.ts). Blocked means the page could not be verified from a script (403 and
-//     the like, or a certificate chain missing its intermediate); those links are listed for information and do not
-//     count as dead. A timeout or a reset connection is tried once more before it counts.
+// (1) Sends a browser-like GET to the deduplicated list of all sources[].url and sorts each answer into alive, blocked,
+//     unanswered or dead (src/engine/freshness/link-status.ts). Blocked means the page could not be verified from a
+//     script (403 and the like, or a certificate chain missing its intermediate); unanswered means the server did not
+//     say (a 5xx, a timeout, a refused connection). Both are listed for information and do not count as dead.
+//     A timeout or a reset connection is tried once more first.
 //     It is polite to the sites it checks: requests to the same host go one at a time, each at least MIN_GAP_MS after
 //     the previous one ends, redirects are followed hop by hop through the same per-host queue, and only different
 //     hosts run in parallel (src/engine/freshness/pacing.ts).
@@ -159,6 +160,7 @@ async function main() {
   const results = await checkUrls(urls);
   const dead = results.filter((r) => r.verdict === "dead");
   const blocked = results.filter((r) => r.verdict === "blocked");
+  const unanswered = results.filter((r) => r.verdict === "unanswered");
   const stale = collectStale(now);
 
   const lines: string[] = [];
@@ -166,11 +168,23 @@ async function main() {
   lines.push("");
   lines.push(`- Source URLs checked: ${urls.length}`);
   lines.push(`- Possibly dead links: ${dead.length}`);
+  lines.push(`- No answer this time (server errors, timeouts, refused connections): ${unanswered.length}`);
   lines.push(`- Could not be checked automatically (bot protection, incomplete certificate chain): ${blocked.length}`);
   lines.push(`- Items not verified for over ${STALE_AFTER_DAYS} days: ${stale.length}`);
   lines.push("");
 
   if (dead.length > 0) pushLinkSection(lines, "Possibly dead links", dead, byUrl);
+
+  if (unanswered.length > 0) {
+    pushLinkSection(
+      lines,
+      "No answer this time",
+      unanswered,
+      byUrl,
+      "These servers failed, timed out or refused the connection, which says nothing about the page itself. " +
+        "This list is for information only; open a link in a browser when it shows up here month after month.",
+    );
+  }
 
   if (blocked.length > 0) {
     pushLinkSection(
@@ -194,12 +208,13 @@ async function main() {
   }
 
   if (dead.length === 0 && stale.length === 0) {
-    lines.push(blocked.length > 0 ? "No problems found (the blocked links above are informational)." : "No problems found.");
+    const listed = blocked.length + unanswered.length > 0;
+    lines.push(listed ? "No problems found (the links above are listed for information)." : "No problems found.");
   }
 
   console.log(lines.join("\n"));
 
-  // Blocked links do not count: only real problems make the workflow open or update the Issue.
+  // Blocked and unanswered links do not count: only real problems make the workflow open or update the Issue.
   if (dead.length > 0 || stale.length > 0) {
     process.exitCode = 1;
   }
