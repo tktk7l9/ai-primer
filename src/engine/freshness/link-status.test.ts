@@ -50,7 +50,7 @@ describe("classifyResponse", () => {
     expect(classifyResponse(status, NO_HEADERS, "")).toEqual({ verdict: "alive", reason: `HTTP ${status}` });
   });
 
-  it.each([401, 403, 429])("treats a plain HTTP %i as blocked, not dead", (status) => {
+  it.each([400, 401, 403, 429])("treats a plain HTTP %i as blocked, not dead", (status) => {
     expect(classifyResponse(status, NO_HEADERS, "")).toEqual({ verdict: "blocked", reason: `HTTP ${status}` });
   });
 
@@ -67,13 +67,17 @@ describe("classifyResponse", () => {
       reason: "HTTP 503 (bot challenge page)",
     });
     expect(classifyResponse(503, NO_HEADERS, "<title>Service Unavailable</title>")).toEqual({
-      verdict: "dead",
+      verdict: "unanswered",
       reason: "HTTP 503",
     });
   });
 
-  it.each([404, 410, 500, 502])("treats HTTP %i as possibly dead", (status) => {
+  it.each([404, 410, 451])("treats HTTP %i as possibly dead", (status) => {
     expect(classifyResponse(status, NO_HEADERS, "")).toEqual({ verdict: "dead", reason: `HTTP ${status}` });
+  });
+
+  it.each([500, 502, 503, 504])("treats HTTP %i as no answer about the page", (status) => {
+    expect(classifyResponse(status, NO_HEADERS, "")).toEqual({ verdict: "unanswered", reason: `HTTP ${status}` });
   });
 
   it("does not let a challenge marker rescue a 404", () => {
@@ -209,15 +213,22 @@ describe("classifyFetchError", () => {
     },
   );
 
-  it.each(["ENOTFOUND", "ECONNREFUSED", "CERT_HAS_EXPIRED", "ERR_TLS_CERT_ALTNAME_INVALID"])(
+  it.each(["ENOTFOUND", "CERT_HAS_EXPIRED", "ERR_TLS_CERT_ALTNAME_INVALID"])(
     "treats %s as possibly dead",
     (code) => {
       expect(classifyFetchError(fetchFailed(code))).toEqual({ verdict: "dead", reason: `fetch failed: ${code}` });
     },
   );
 
-  it("treats a timeout, an error without a code and a non-Error value as possibly dead", () => {
-    expect(classifyFetchError(TIMEOUT)).toEqual({ verdict: "dead", reason: "timed out" });
+  it.each(["ECONNREFUSED", "ECONNRESET", "ETIMEDOUT", "EAI_AGAIN"])("treats %s as no answer about the page", (code) => {
+    expect(classifyFetchError(fetchFailed(code))).toEqual({ verdict: "unanswered", reason: `fetch failed: ${code}` });
+  });
+
+  it("treats a timeout as no answer about the page", () => {
+    expect(classifyFetchError(TIMEOUT)).toEqual({ verdict: "unanswered", reason: "timed out" });
+  });
+
+  it("treats an error without a code and a non-Error value as possibly dead", () => {
     expect(classifyFetchError(new Error("more than 10 redirects from https://a.example/"))).toEqual({
       verdict: "dead",
       reason: "more than 10 redirects from https://a.example/",
