@@ -36,7 +36,9 @@ AIは、わからないところを何度でも、自分のペースで説明し
 ### 学校・職場での注意
 文部科学省の「初等中等教育段階における生成AIの利活用に関するガイドライン（Ver.2.0）」（2024年12月）は、生成AIの出力はあくまで「参考の一つ」で最適解とは限らず、最後は人間が判断して成果物に自ら責任を持つ、という基本姿勢を重視しています。適切でない例として、感性や独創性を発揮させたい場面や、教科書など質の担保された教材を使う前に安易に使わせることを挙げ、AIの出力をそのまま自分の成果物として提出しても学びが得られないことを指導するよう求めています。学校や職場にAI利用のルールがあれば、まずそれに従いましょう。
 
-このガイドラインは改定が予定されています。文部科学省の2026年8月の資料は、次の版（Ver.2.1）で、考えることをAIに任せきりにする「**認知的オフロード**」を踏まえた授業での使い方、教師の役割、著作権やセキュリティなどを見直すとしています。10月に中央教育審議会の部会が公表した次の学習指導要領に向けたまとめも、認知的オフロードを防ぐために、自分の考えを言葉にすることや批判的に考える力を重視しています。`,
+このガイドラインは、いま改定の途中です。文部科学省は2026年12月23日、次の版（Ver.2.1）の素案を示しました。考えることをAIに任せきりにする「**認知的オフロード**」のような学びへの悪影響に加えて、AIに**心理的に頼りすぎる**ことも、リスクとしてはっきり挙げています。教科ごとの注意点と、AIのサービスを作る会社に向けた項目も新しく入りました。会社には、AIが子どもの考えや表現を肩代わりしすぎない作りにすること、入力した内容が学習に使われるかを学校が確かめられるようにすることを求めています。小学生が直接使う場合は、より慎重に見極めるとしています。
+
+10月に中央教育審議会の部会が公表した次の学習指導要領に向けたまとめも、認知的オフロードを防ぐために、自分の考えを言葉にすることや批判的に考える力を重視しています。`,
     en: `## "I solved it" is not "I learned it"
 
 AI makes a patient study partner: it will explain the part you're stuck on as many times as you need, at your pace. But **getting an answer** and **becoming able to solve it yourself** are different things.
@@ -61,7 +63,9 @@ For the research on using AI for conversation practice and writing correction, a
 ### At school and at work
 Japan's Ministry of Education (MEXT) guidelines on generative AI in primary and secondary education (Ver. 2.0, December 2024) stress a basic stance: AI output is only "one reference" and not necessarily the best answer, and in the end a person judges and takes responsibility for the work. As inappropriate uses, they list reaching for AI casually where students should exercise their own sensibility and originality, or before using quality-assured materials such as textbooks, and they ask teachers to explain that submitting AI output as your own work means you learn nothing from the activity. If your school or workplace has rules on AI use, follow them first.
 
-The guidelines are due for revision. According to ministry material from August 2026, the next version (Ver. 2.1) will revisit classroom use in light of "**cognitive offloading**," meaning leaving the thinking to AI, as well as the teacher's role, copyright, and security. A summary for the next national curriculum, published in October by a subcommittee of the Central Council for Education, likewise stresses putting your own ideas into words and thinking critically, so that students do not offload their thinking.`,
+The guidelines are now being revised. On December 23, 2026, the ministry presented a draft of the next version (Ver. 2.1). Besides harm to learning such as "**cognitive offloading**," meaning leaving the thinking to AI, it names **relying on AI emotionally** as a risk. It adds points to watch in each subject and a new section for the companies that make AI services: they are asked to design them so that AI does not do too much of children's thinking and expressing for them, and to let schools check whether what is entered is used for training. Where elementary school pupils would use AI directly, it calls for a more careful judgment.
+
+A summary for the next national curriculum, published in October by a subcommittee of the Central Council for Education, likewise stresses putting your own ideas into words and thinking critically, so that students do not offload their thinking.`,
   },
   quiz: [
     {
@@ -125,6 +129,10 @@ The guidelines are due for revision. According to ministry material from August 
       url: "https://www.mext.go.jp/content/20261006-mxt_jogai02-000050817_03.pdf",
     },
     {
+      label: "こどもとIT: 文部科学省、生成AIガイドライン（改定素案）を公表（2026-12-28）",
+      url: "https://edu.watch.impress.co.jp/docs/news/2168364.html",
+    },
+    {
       label: "リシード: 生成AIの利点とリスク対応、深い学びへ 次期指導要領まとめ（2026-10-06）",
       url: "https://reseed.resemom.jp/article/2026/10/06/14281.html",
     },
@@ -137,6 +145,6 @@ The guidelines are due for revision. According to ministry material from August 
       url: "https://blog.google/products-and-platforms/products/education/guided-learning/",
     },
   ],
-  lastVerified: "2026-10-07",
+  lastVerified: "2026-12-28",
   glossaryRefs: ["retrieval-practice", "hallucination"],
 };
