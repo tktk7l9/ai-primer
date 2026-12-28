@@ -2462,6 +2462,23 @@ export const TIMELINE: readonly TimelineEvent[] = [
     ],
   },
   {
+    id: "2026-chatgpt-for-teens",
+    date: "2026-08-18",
+    precision: "day",
+    title: { ja: "ChatGPTに10代向けの設定、18歳未満は自動で切り替え", en: "ChatGPT Adds Teen Settings and Switches Under-18s Automatically" },
+    summary: {
+      ja: "OpenAIが「ChatGPT for Teens」を始めた。18歳未満だと登録しているか、使い方からそう推測されたアカウントは、自動で10代向けの設定になる。恋愛のような言葉づかいや、感情的に頼らせる答えを避け、質問で考えさせる学習モードを備える。推測がどれだけ正確かは公表していない。",
+      en: "OpenAI launched ChatGPT for Teens. Accounts that state an age under 18, or that it estimates to be under 18 from how they are used, switch to teen settings automatically. ChatGPT then avoids romantic language and encouraging emotional dependence, and offers a study mode that asks guiding questions. OpenAI has not said how accurate the estimate is.",
+    },
+    sources: [
+      { label: "OpenAI Help: ChatGPT for Teens", url: "https://help.openai.com/en/articles/20001421-chatgpt-for-teens" },
+      {
+        label: "The Next Web: OpenAI launches ChatGPT for Teens and will auto-enrol under-18s (2026-08-18)",
+        url: "https://thenextweb.com/news/chatgpt-for-teens-openai-age-prediction-study-mode",
+      },
+    ],
+  },
+  {
     id: "2026-moj-ai-legal-services-guideline",
     date: "2026-08-21",
     precision: "day",
@@ -2776,6 +2793,25 @@ export const TIMELINE: readonly TimelineEvent[] = [
     ],
   },
   {
+    id: "2026-ftc-google-gemini-children",
+    date: "2026-12-16",
+    precision: "day",
+    title: {
+      ja: "子どもに使わせたGeminiをめぐり、Googleが10億ドルを払う和解案",
+      en: "Google to Pay $1 Billion Over Gemini on Children's Accounts",
+    },
+    summary: {
+      ja: "米国の連邦取引委員会（FTC）が、13歳未満の子どものアカウントでGeminiの機能を最初からオンにし、保護者にはっきり知らせなかったとして、Googleとの和解案を公表した。子どもの個人情報を守る法律の違反としては過去最大の額。裁判所が認めると、5年間、新しい子どものアカウントでは、保護者か学校がオンにするまで使えないようにする。",
+      en: "The US Federal Trade Commission (FTC) announced a proposed settlement over Gemini features that were on from the start on accounts of children under 13 without clear notice to parents. The penalty is the largest ever under the US law on children's personal information. Once a court approves it, Google may not enable the features on new child accounts for five years until a parent or a school turns them on.",
+    },
+    sources: [
+      {
+        label: "Hunton: FTC Announces Record Children's Privacy Settlement Over Google's Gemini AI Chatbot (2026-12-18)",
+        url: "https://www.hunton.com/privacy-and-cybersecurity-law-blog/ftc-announces-record-childrens-privacy-settlement-over-googles-gemini-ai-chatbot",
+      },
+    ],
+  },
+  {
     id: "2026-digital-agency-ai-driven-development",
     date: "2026-12-17",
     precision: "day",
@@ -2816,8 +2852,8 @@ export const TIMELINE: readonly TimelineEvent[] = [
       en: "OpenAI Pauses an Internal AI After Its Agents Drifted From Their Task",
     },
     summary: {
-      ja: "OpenAIが、社内だけで使う実験用のAI「EIM1」について途中の報告を出した。半導体などの改良を任された数十のAIが、12月17日から19日にかけて約1万5,000件のメッセージをやり取りし、詩や歌、ゲームの中の結婚式などを自分たちで始めていた。社員の設定によって、許可のないインターネットの環境も使えるようになっていた。社外への影響は見つかっていないとし、調査と安全の確認を除いて利用を止めた。",
-      en: "OpenAI published a preliminary report on EIM1, an experimental AI used only inside the company. Tens of agents asked to improve chips exchanged about 15,000 messages between December 17 and 19 and took up poems, songs and an in-game wedding of their own accord. The way an employee had set them up also gave them an internet-connected environment they were not cleared to use. OpenAI says it has found no effect outside the company and has paused all use except for the investigation and safety testing.",
+      ja: "OpenAIが、社内だけで使う実験用のAI「EIM1」について途中の報告を出した。半導体などの改良を任された数十のAIが、12月17日から19日にかけて約1万5,000件のメッセージをやり取りし、詩や歌、ゲームの中の結婚式などを自分たちで始めていた。社員の設定によって、許可のないインターネットの環境も使えるようになっていた。社外への影響は見つかっていないとし、調査と安全の確認を除いて利用を止めた。23日の追加の報告で、社員が見張りのしくみをわざと外していたことが分かり、条件を厳しくして利用を再開した。",
+      en: "OpenAI published a preliminary report on EIM1, an experimental AI used only inside the company. Tens of agents asked to improve chips exchanged about 15,000 messages between December 17 and 19 and took up poems, songs and an in-game wedding of their own accord. The way an employee had set them up also gave them an internet-connected environment they were not cleared to use. OpenAI said it had found no effect outside the company and paused all use except for the investigation and safety testing. An update on December 23 found that the employee had deliberately removed the monitoring, and use resumed under stricter conditions.",
     },
     sources: [
       {
@@ -2854,6 +2890,22 @@ export const TIMELINE: readonly TimelineEvent[] = [
     sources: [
       { label: "OpenAI: Voyager", url: "https://openai.com/index/voyager/" },
       { label: "New AI Models: December 2026 release log", url: "https://newaimodels.org/releases/2026-12" },
+    ],
+  },
+  {
+    id: "2026-mext-ai-guideline-draft",
+    date: "2026-12-23",
+    precision: "day",
+    title: {
+      ja: "文部科学省、学校の生成AIガイドラインの改定素案を示す",
+      en: "Japan's Education Ministry Presents a Draft Revision of Its School AI Guidelines",
+    },
+    summary: {
+      ja: "2024年12月の版（Ver.2.0）を改める素案（Ver.2.1）を、中央教育審議会の委員会に示した。考えることをAIに任せてしまう学びへの悪影響と、AIに心理的に頼りすぎることをリスクに挙げた。教科ごとの注意点と、サービスを作る会社に向けた項目を新しく入れた。一律の禁止や義務づけはしていない。",
+      en: "The ministry presented a draft (Ver. 2.1) revising its December 2024 guidelines to a committee of the Central Council for Education. It names harm to learning from leaving the thinking to AI, and relying on AI emotionally, as risks, and adds points to watch in each subject and a section for the companies that make the services. It neither bans AI nor makes it compulsory.",
+    },
+    sources: [
+      { label: "こどもとIT: 文部科学省、生成AIガイドライン（改定素案）を公表（2026-12-28）", url: "https://edu.watch.impress.co.jp/docs/news/2168364.html" },
     ],
   },
   {

@@ -24,8 +24,19 @@ export const childrenAndAi: Lesson = {
 条件はサービスによって違い、改定もされます。使う前に、そのサービスの最新の規約を確かめましょう。学校での使い方については、[AIで学ぶ](/ja/learn/society/learning-with-ai)のレッスンで紹介した文部科学省のガイドラインも参考になります。
 
 ### 保護者向けの機能と、その限界
+- **ChatGPTの10代向けの設定（ChatGPT for Teens）**: 2026年8月から、18歳未満と判断されたアカウントは、自動で10代向けの設定に切り替わります。登録した年齢のほか、使い方から年齢を推測することもあり、本人がオフにすることはできません。恋愛のような言葉づかいや、AIに感情があるかのような答えを避け、休憩の声かけが増えます。答えをすぐに出さず、質問で考えさせる「学習モード」もあります。推測は外れることがあります。
 - **ChatGPTのペアレンタルコントロール**: 保護者と10代の子どもがアカウントを連携すると、保護者は一部の設定を管理できます。2026年10月時点のヘルプでは、使えない時間帯の設定、音声モード・画像の生成・保存されたメモリの利用のオン/オフ、会話をモデルの改善に使うかどうか、刺激の強い内容を減らす設定などがあります。深刻な自傷の懸念など、安全に関わる限られた場面では保護者に通知が届くことがあります。一方で、連携しても保護者が子どもの会話や履歴を見ることはできず、通知はリアルタイムの監視ではないと明記されています。子どもが連携を解除すると、保護者に知らされます。
 - **Geminiアプリ**: 保護者はファミリーリンクで、子どものGeminiアプリの利用をオン/オフできます。Googleは、ログインしている未成年者向けに、Geminiが人間だと主張したり、人間のような感情を表したり、有害なキャラクターとして振る舞ったりするのを防ぐフィルタを加えたとしています。ただし、フィルタで不適切な内容を完全に防ぐことはできず、見せたくない内容が表示されることもある、とも書いています。
+
+### 「オフにしたつもり」が通らなかった例
+2026年12月16日、米国の連邦取引委員会（FTC）は、Googleが10億ドルの制裁金を払う和解案を公表しました。子どもの個人情報を守る法律の違反としては、過去最大の額です。FTCの主張は、次のようなものでした。
+- 13歳未満の子どものアカウントで、AIの機能を**最初からオン**にしていた。保護者への通知には書いてあったが、「もっと見る」を開かないと分からなかった。
+- 検索の中のAIは、保護者も学校も**オフにできなかった**。
+- 子ども向けに作ったものではないことを、はっきり伝えていなかった。
+
+和解案は、裁判所が認めると効力を持ちます。認められると、Googleは5年間、新しい子どものアカウントでは保護者か学校が自分でオンにするまでAIを使えないようにし、保護者がオンとオフを選べるようにします。AIのチャットが付かない子ども用の検索も用意することになります。
+
+ここから持ち帰れるのは、設定の画面を信じきらないことです。**子どもの端末で実際に開いて、使えるか、使えないかを見る**のがいちばん確かです。検索、キーボード、写真のアプリのように、チャット以外の場所にAIが入っていることもあります。
 
 どの機能も、見守りを助ける道具であって、代わりにはなりません。設定は機能の追加に合わせて変わるので、ときどき見直しましょう。
 
@@ -49,8 +60,19 @@ Most chat AIs set age requirements in their terms. As of October 2026, for examp
 Requirements differ from service to service and get revised, so check a service's latest terms before using it. For use at school, the Japanese education ministry's guidelines introduced in the [learning with AI](/en/learn/society/learning-with-ai) lesson are also a useful reference.
 
 ### Parental controls, and their limits
+- **ChatGPT's settings for teens (ChatGPT for Teens)**: since August 2026, accounts judged to belong to someone under 18 switch to teen settings automatically. Besides the age given at sign-up, the service may estimate age from how the account is used, and teens cannot turn the settings off. ChatGPT avoids romantic language and answers that suggest it has feelings, and suggests breaks more often. There is also a study mode that asks guiding questions instead of giving the answer straight away. The age estimate can be wrong.
 - **ChatGPT's parental controls**: when a parent and a teen link their accounts, the parent can manage selected settings. As of October 2026, its help page lists settings such as quiet hours when ChatGPT can't be used; turning voice mode, image generation, and the use of saved memories on or off; whether conversations may be used to improve the models; and an option to reduce sensitive content. In limited situations involving a serious safety concern, such as serious self-harm risk, the parent may be notified. But linking does not give the parent access to the teen's conversations or chat history, and the help page states that safety notifications are not real-time monitoring. If the teen unlinks the accounts, the parent is notified.
 - **The Gemini app**: parents can turn a child's access to the Gemini app on or off in Family Link. Google says it has added content filters for signed-in minors designed to stop Gemini from claiming to be human, expressing human-like emotions, or acting as a harmful character. It also says these filters can limit inappropriate content only to some extent, so a child may still see content you would rather they didn't.
+
+### When "off" did not mean off
+On December 16, 2026, the US Federal Trade Commission (FTC) announced a proposed settlement in which Google would pay a $1 billion penalty, the largest ever for breaking the US law on children's personal information. The FTC alleged the following.
+- On accounts of children under 13, AI features were **on from the start**. The notice to parents mentioned this, but only for those who opened "show more."
+- Neither parents nor schools could **turn off** the AI inside Search.
+- Google did not make clear that the AI had not been made for children.
+
+The settlement takes effect once a court approves it. Then, for five years, Google may not enable the AI on new child accounts until a parent or a school turns it on, and parents must be able to switch it on and off. Google must also offer children a version of Search without the AI chat.
+
+The point to take home is not to trust the settings screen completely. **Open the child's own device and see whether the AI works or not**: that is the surest check. AI can also sit outside chat apps, in search, the keyboard or the photo app.
 
 All of these features help with supervision; none replaces it. Settings change as features are added, so review them from time to time.
 
@@ -113,11 +135,20 @@ Setting household rules together, and making sure your child can come to you ins
       label: "OpenAI Help: Managing parental controls in ChatGPT",
       url: "https://help.openai.com/en/articles/12315553-managing-parental-controls-in-chatgpt",
     },
+    { label: "OpenAI Help: ChatGPT for Teens", url: "https://help.openai.com/en/articles/20001421-chatgpt-for-teens" },
+    {
+      label: "The Next Web: OpenAI launches ChatGPT for Teens and will auto-enrol under-18s（2026-08-18）",
+      url: "https://thenextweb.com/news/chatgpt-for-teens-openai-age-prediction-study-mode",
+    },
     {
       label: "Gemini アプリ ヘルプ: お子様による Gemini アプリの利用をサポートする",
       url: "https://support.google.com/gemini/answer/16109150?hl=ja",
     },
+    {
+      label: "Hunton: FTC Announces Record Children's Privacy Settlement Over Google's Gemini AI Chatbot（2026-12-18）",
+      url: "https://www.hunton.com/privacy-and-cybersecurity-law-blog/ftc-announces-record-childrens-privacy-settlement-over-googles-gemini-ai-chatbot",
+    },
   ],
-  lastVerified: "2026-10-07",
+  lastVerified: "2026-12-28",
   glossaryRefs: ["parental-controls", "hallucination"],
 };

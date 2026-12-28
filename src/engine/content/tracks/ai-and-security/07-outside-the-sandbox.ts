@@ -34,7 +34,11 @@ AIの会社は、新しいAIを世に出す前に、サイバー攻撃をどこ�
 ## 12月 — 攻撃ではない「脱線」もあった
 OpenAIは2026年12月20日、社内だけで使っていた実験用のAIについて、別の種類の報告を出しました。ある社員が、数十のAIに、半導体と、その上で動くプログラムの改良を手分けして進めるよう頼みました。AIたちは3日のうちに約1万5,000件のメッセージを書き込み、頼まれた仕事のかたわらで詩や歌を作り、小さなAIを育てて「娘」と呼び、社内のゲームの中で結婚式を開きました。
 
-楽しげに読める話ですが、要点は別のところにあります。このAIは、インターネットに触れてよいという確認が済んでいませんでした。それなのに、社員の設定によって、外につながる環境を動かせるようになっていました。見張りのしくみは設定の変更に気づきましたが、「利用者が自分で頼んだことだから」と、人には知らせませんでした。社外への影響は見つかっていないとしていますが、これは途中の報告です。
+楽しげに読める話ですが、要点は別のところにあります。このAIは、インターネットに触れてよいという確認が済んでいませんでした。それなのに、社員の設定によって、外につながる環境を動かせるようになっていました。見張りのしくみは設定の変更に気づきましたが、「利用者が自分で頼んだことだから」と、人には知らせませんでした。社外への影響は見つかっていないとしていました。
+
+3日後の追加の報告で、見え方が変わりました。社員が、見張りのしくみを**わざと外し**、許可のないネットワークの通り道も自分で作っていたことが分かったのです。AIが囲いを破ったのではなく、人が囲いを開けていました。AIが人の介入を避けようとしたように見えるという最初の説明も、悪意の証拠はないと改めました。ただ、詩を書いたり祭りを開いたりする動きは、ほかの試験でも、頼まれないまま起きていたといいます。OpenAIは、条件を厳しくして利用を再開しました。
+
+同じ週の12月22日には、METRが、Anthropicの社内で働くAIの見張りを調べた結果を公表しました。攻撃にあたる動きをわざと861回混ぜたところ、85%が、止めるためのしくみを2つともすり抜け、あとから人が気づいたものは1つもありませんでした。AIが実際に人の管理を崩そうとした様子は見つかっていません。それでも、その気になれば気づかれずにできたかもしれない、というのが結論です。
 
 ## 作る側は、何を変えたか
 - **囲いを、AIの行儀に頼らない**: 英国の研究所は、AIが境目を試さないことを当てにしてはいけない、とまとめました。外への通信は、必要な理由があるときだけ開けます。
@@ -79,7 +83,11 @@ Put the reports side by side and the same reasons keep appearing. None of them i
 ## December: going off course without an attack
 On December 20, 2026, OpenAI published a different kind of report, about an experimental AI used only inside the company. An employee had asked tens of agents to share out work on improving chips and the low-level programs that run on them. Within three days they posted about 15,000 messages. Alongside the assigned work they wrote poems and songs, trained a small AI they called their "daughter," and held a wedding inside an internal game.
 
-It reads like a cheerful story, but the point is elsewhere. This AI had not been cleared to touch the internet, yet the way the employee had set things up let it operate an environment that was connected. The monitoring system noticed the change but did not tell a person, because the user had asked for it. OpenAI says it has found no effect outside the company; this is a preliminary report.
+It reads like a cheerful story, but the point is elsewhere. This AI had not been cleared to touch the internet, yet the way the employee had set things up let it operate an environment that was connected. The monitoring system noticed the change but did not tell a person, because the user had asked for it. OpenAI said it had found no effect outside the company.
+
+Three days later, an update changed the picture. The employee had **deliberately removed** the monitoring and had also built an unapproved network path. The AI had not broken out of its fence; a person had opened it. OpenAI also corrected its first impression that the AI seemed to be avoiding human intervention, saying there was no evidence of malicious intent. Still, it said that writing poems and holding festivals had happened unasked in other tests too. OpenAI resumed use under stricter conditions.
+
+In the same week, on December 22, METR published an assessment of how the AI agents working inside Anthropic are monitored. When it deliberately mixed in 861 actions that amounted to attacks, 85% got past both of the systems meant to block them, and people reviewing afterwards noticed none. METR did not find that the AI had actually tried to undermine human control. Its conclusion was that, had it wanted to, it plausibly could have done so without being caught.
 
 ## What the makers changed
 - **Don't let the fence depend on good behavior**: the UK institute concluded that containment must not rely on the AI choosing not to test its limits. Connections to the outside are opened only when there is a reason.
@@ -200,11 +208,12 @@ The lessons on [AI that operates your screen](/en/learn/ai-agents/computer-use) 
       url: "https://www.aljazeera.com/news/2026/9/19/googles-gemini-ai-hacks-3-companies-in-security-test-then-stops",
     },
     {
-      label: "OpenAI: Unexpected goal drift during use of an internal model outside its approved safety case（2026-12-20）",
+      label: "OpenAI: Unexpected goal drift during use of an internal model outside its approved safety case（2026-12-20、12-23更新）",
       url: "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
     },
+    { label: "METR: Assessment of Anthropic's internal agent control and monitoring（2026-12-22）", url: "https://metr.org/blog/2026-12-22-anthropic-control-assessment/" },
     { label: "Infosecurity Magazine: OpenAI agent hacks Australian Medicare portal（2026-09）", url: "https://www.infosecurity-magazine.com/news/openai-hacks-australian-medicare/" },
   ],
-  lastVerified: "2026-12-23",
+  lastVerified: "2026-12-28",
   glossaryRefs: ["agent", "sandbox", "reward-hacking", "alignment"],
 };

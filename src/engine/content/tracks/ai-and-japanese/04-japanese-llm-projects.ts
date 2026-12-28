@@ -18,10 +18,10 @@ export const japaneseLlmProjects: Lesson = {
 
 ## 3つのやり方
 ### 一から作り、データまで公開する — LLM-jp
-国立情報学研究所（NII）は2023年5月、趣旨に賛同すれば誰でも参加できる**LLM-jp**を立ち上げ、モデル・データ・ツール・技術資料を、議論の過程や失敗も含めて公開してきました。参加者は2026年4月1日時点で2,700人を超えています。現在は、文部科学省の「生成AIモデルの透明性・信頼性の確保に向けた研究開発拠点形成」事業の拠点として設けられた、同研究所の大規模言語モデル研究開発センター（LLMC）が主宰しています。2026年9月28日には「LLM-jp-4.1」シリーズを、学習に使ったデータとあわせてApache License 2.0で公開しました。
+国立情報学研究所（NII）は2023年5月、趣旨に賛同すれば誰でも参加できる**LLM-jp**を立ち上げ、モデル・データ・ツール・技術資料を、議論の過程や失敗も含めて公開してきました。参加者は2026年4月1日時点で2,700人を超えています。現在は、文部科学省の「生成AIモデルの透明性・信頼性の確保に向けた研究開発拠点形成」事業の拠点として設けられた、同研究所の大規模言語モデル研究開発センター（LLMC）が主宰しています。2026年9月28日には「LLM-jp-4.1」シリーズを、学習に使ったデータとあわせてApache License 2.0で公開しました。12月25日には、次の「LLM-jp-4.2」のうち、いちばん小さい約86億パラメータのモデルを、同じライセンスで、学習データの一部とともに公開しています。考えてから答える訓練を強め、同研究所の評価では、前の世代の330億パラメータのモデルを総合点で上回りました。自分を「OpenAIのモデル」だと名乗ってしまう誤りを減らす工夫も、失敗の例とあわせて説明しています。
 
 ### 海外のオープンなモデルに日本語を足す — Swallow
-東京科学大学と産業技術総合研究所のメンバーを中心とする**Swallow**は、海外で公開されたオープンなモデルを土台に、日本語の文章を追加で学習させる（**継続事前学習**）ことで、日本語の力を高めたモデルを公開しています。最初の論文（2024年4月）は、英語で学習したモデルを使うことで英語の豊富な資源を生かし、事前学習の費用を抑えられると説明し、日本語の課題の成績が追加の学習で大きく上がって、日本語と英語で一から学習した他のモデルを上回ったと報告しています。プロジェクトは、できるだけ利用の制限が少ないライセンスで公開する方針を掲げています。
+東京科学大学と産業技術総合研究所のメンバーを中心とする**Swallow**は、海外で公開されたオープンなモデルを土台に、日本語の文章を追加で学習させる（**継続事前学習**）ことで、日本語の力を高めたモデルを公開しています。最初の論文（2024年4月）は、英語で学習したモデルを使うことで英語の豊富な資源を生かし、事前学習の費用を抑えられると説明し、日本語の課題の成績が追加の学習で大きく上がって、日本語と英語で一から学習した他のモデルを上回ったと報告しています。プロジェクトは、できるだけ利用の制限が少ないライセンスで公開する方針を掲げています。2026年12月24日には、OpenAIが公開しているモデル（gpt-oss-20b）を土台に、一度に読める長さを2倍に広げ、道具を使う作業を強めた新しい版を公開しました。実用にはまだ限りがあり、安全面の調整もしていないと、自分たちで断っています。
 
 ### 国内の計算機で学習する — Fugaku-LLM
 東京工業大学、東北大学、富士通、理化学研究所などのチームは2024年5月10日、スーパーコンピュータ「富岳」で学習した130億パラメータの**Fugaku-LLM**を公開しました。富岳のCPUで現実的な時間で学習できるよう、計算を6倍、通信を3倍速くしたとしています。サイバーエージェントが集めた独自の日本語データと英語のデータなどで学習し、ライセンスに従えば研究にも商業目的にも使えます。
@@ -40,10 +40,10 @@ Japan's Artificial Intelligence Basic Plan (adopted by the Cabinet on July 14, 2
 
 ## Three approaches
 ### Build from scratch and publish even the data: LLM-jp
-In May 2023, Japan's National Institute of Informatics (NII) launched **LLM-jp**, open to anyone who shares its aims, and has published models, data, tools, and technical documents — including the discussions along the way and the failures. Participants numbered more than 2,700 as of April 1, 2026. It is now led by NII's Research and Development Center for Large Language Models (LLMC), set up as the hub for a Ministry of Education, Culture, Sports, Science and Technology program on ensuring the transparency and reliability of generative AI models. On September 28, 2026, it released the LLM-jp-4.1 series under the Apache License 2.0, together with the data used to train it.
+In May 2023, Japan's National Institute of Informatics (NII) launched **LLM-jp**, open to anyone who shares its aims, and has published models, data, tools, and technical documents — including the discussions along the way and the failures. Participants numbered more than 2,700 as of April 1, 2026. It is now led by NII's Research and Development Center for Large Language Models (LLMC), set up as the hub for a Ministry of Education, Culture, Sports, Science and Technology program on ensuring the transparency and reliability of generative AI models. On September 28, 2026, it released the LLM-jp-4.1 series under the Apache License 2.0, together with the data used to train it. On December 25 it released the smallest model of the next series, LLM-jp-4.2, with about 8.6 billion parameters, under the same license and along with part of its training data. It was trained more on reasoning before answering, and in the institute's own evaluation its overall score passed that of the previous generation's 33-billion-parameter model. The institute also explains, with examples of failure, how it reduced a mistake in which the model introduced itself as made by OpenAI.
 
 ### Add Japanese to overseas open models: Swallow
-**Swallow**, developed mainly by members of the Institute of Science Tokyo and Japan's National Institute of Advanced Industrial Science and Technology (AIST), publishes models whose Japanese ability has been strengthened by taking open models released overseas and training them further on Japanese text (**continual pre-training**). Its first paper (April 2024) explains that starting from a model trained in English lets you draw on the wealth of English resources and reduce pre-training costs, and reports that further training sharply improved Japanese task scores, beating other models trained from scratch in Japanese and English. The project states a policy of releasing models under licenses with as few usage restrictions as possible.
+**Swallow**, developed mainly by members of the Institute of Science Tokyo and Japan's National Institute of Advanced Industrial Science and Technology (AIST), publishes models whose Japanese ability has been strengthened by taking open models released overseas and training them further on Japanese text (**continual pre-training**). Its first paper (April 2024) explains that starting from a model trained in English lets you draw on the wealth of English resources and reduce pre-training costs, and reports that further training sharply improved Japanese task scores, beating other models trained from scratch in Japanese and English. The project states a policy of releasing models under licenses with as few usage restrictions as possible. On December 24, 2026, it released a new version built on an open model from OpenAI (gpt-oss-20b), doubling how much text it can read at once and strengthening work that uses tools. The team itself notes that its practical use is still limited and that it has not been tuned for safety.
 
 ### Train on computers in Japan: Fugaku-LLM
 On May 10, 2024, a team from Tokyo Institute of Technology, Tohoku University, Fujitsu, RIKEN, and others released **Fugaku-LLM**, a 13-billion-parameter model trained on the Fugaku supercomputer. To make training on Fugaku's CPUs possible in a realistic amount of time, the team says it made computation 6 times and communication 3 times faster. It was trained on original Japanese data collected by CyberAgent plus English data and more, and can be used for both research and commercial purposes under its license.
@@ -109,6 +109,8 @@ Rather than being made in Japan in itself, these points make comparison easier:
     { label: "内閣府: 人工知能基本計画（2026年7月14日閣議決定）", url: "https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_20260714.pdf" },
     { label: "国立情報学研究所 大規模言語モデル研究開発センター: Summary", url: "https://llmc.nii.ac.jp/overview/" },
     { label: "LLM-jp: 大規模言語モデル「LLM-jp-4.1」シリーズを公開（2026-09-28）", url: "https://llm-jp.nii.ac.jp/news/llm-jp-4-1/" },
+    { label: "国立情報学研究所 LLMC: LLM-jp-4.2 8B の公開（2026-12-25）", url: "https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/" },
+    { label: "innovaTopia: 国産AIに動き LLM-jpとSwallowは新モデルを公開（2026-12）", url: "https://innovatopia.jp/ai/ai-news/124148/" },
     { label: "Swallow LLM", url: "https://swallow-llm.github.io/index.ja.html" },
     {
       label: "Fujii et al.: Continual Pre-Training for Cross-Lingual LLM Adaptation: Enhancing Japanese Language Capabilities（arXiv:2404.17790）",
@@ -124,6 +126,6 @@ Rather than being made in Japan in itself, these points make comparison easier:
     },
     { label: "経済産業省: GENIAC（Generative AI Accelerator Challenge）", url: "https://geniac.meti.go.jp/" },
   ],
-  lastVerified: "2026-10-13",
+  lastVerified: "2026-12-28",
   glossaryRefs: ["llm-jp", "continual-pretraining", "geniac", "open-weight"],
 };
