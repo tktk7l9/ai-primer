@@ -1032,9 +1032,10 @@ body > div[lang] > main {
   padding-left: 1.2em;
 }
 
-/* One link per list item, so each is a standalone target (SHIG 13). */
+/* One link per list item, so each is a standalone target (SHIG 13). inline-flex, not inline-block:
+   its baseline is the first line, so the bullet stays there when a long title wraps. */
 .sources li a {
-  display: inline-block;
+  display: inline-flex;
   padding-block: 0.25rem;
 }
 

@@ -18,7 +18,7 @@ const securityHeaders = [
   { key: "X-DNS-Prefetch-Control", value: "on" },
   {
     key: "Permissions-Policy",
-    value: "geolocation=(), camera=(), microphone=(), payment=(), usb=(), interest-cohort=()",
+    value: "geolocation=(), camera=(), microphone=(), payment=(), usb=()",
   },
 ];
 
