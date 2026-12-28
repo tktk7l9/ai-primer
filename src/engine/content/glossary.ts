@@ -3254,6 +3254,30 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     ],
     lastVerified: "2026-10-13",
   },
+  {
+    id: "post-quantum-cryptography",
+    term: { ja: "耐量子暗号（PQC）", en: "Post-quantum cryptography (PQC)" },
+    definition: {
+      ja: "将来の量子コンピューターでも解けないと考えられている数学を使う、新しい世代の暗号。NISTが規格を決め、ブラウザなどの更新で少しずつ切り替えが進んでいる。2026年12月、AIの会社がいまの暗号の一部に弱点を見つけたと公表し、米国の政府機関は移行を急ぐよう勧告した。弱点は、耐量子暗号の規格には影響しないとされる。",
+      en: "A new generation of cryptography built on mathematics believed to be hard even for future quantum computers. NIST sets the standards, and browsers and other software are switching to it gradually through updates. In December 2026 AI companies disclosed that they had found weaknesses in some of today's cryptography, and US agencies urged a faster move. The weaknesses are said not to affect the post-quantum standards.",
+    },
+    relatedLessonIds: ["ai-and-security-08"],
+    sources: [
+      {
+        label: "NIST: Statement on the implications of recent research on cryptographic security（2026-12-03）",
+        url: "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+      },
+      {
+        label: "Mozilla: Post-quantum transition（2026-12-03）",
+        url: "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+      },
+      {
+        label: "Anthropic: Joint statement on recent advances in cryptography（2026-12-05）",
+        url: "https://www.anthropic.com/news/joint-statement-cryptography",
+      },
+    ],
+    lastVerified: "2026-12-28",
+  },
 ];
 
 /** The entries for `ids`, in the order given; unknown ids are skipped (content.test.ts rejects them). */

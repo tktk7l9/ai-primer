@@ -2711,6 +2711,29 @@ export const TIMELINE: readonly TimelineEvent[] = [
     ],
   },
   {
+    id: "2026-ai-cryptography-weaknesses",
+    date: "2026-12-05",
+    precision: "day",
+    title: {
+      ja: "OpenAIとAnthropic、AIで暗号の弱点を見つけたと共同で公表",
+      en: "OpenAI and Anthropic Disclose Weaknesses in Cryptography Found With AI",
+    },
+    summary: {
+      ja: "両社の研究者が、公開前のAIを試していたとき、インターネットを守る暗号の一部に、それぞれ別に数学の弱点を見つけたと認めた。差し迫った脅威ではなく、耐量子暗号の規格には影響しないとし、どの暗号かと方法は伏せた。3日前の12月2日には、米国の国家安全保障局（NSA）が、耐量子暗号へただちに移るよう勧告していた。",
+      en: "The companies acknowledged that their researchers, while testing unreleased AI, had separately found mathematical weaknesses in some of the cryptography that protects the internet. They said there was no immediate threat and no effect on post-quantum standards, and withheld which cryptography it was and how it was done. Three days earlier, on December 2, the US National Security Agency (NSA) had advised an immediate move to post-quantum cryptography.",
+    },
+    sources: [
+      {
+        label: "Anthropic: Joint statement on recent advances in cryptography (2026-12-05)",
+        url: "https://www.anthropic.com/news/joint-statement-cryptography",
+      },
+      {
+        label: "ITmedia NEWS: 米国家安全保障局（NSA）、耐量子暗号への移行を急ぐよう勧告（2026-12-03）",
+        url: "https://www.itmedia.co.jp/news/article/2612/03/2000003670/",
+      },
+    ],
+  },
+  {
     id: "2026-gpt-6-3-astra",
     date: "2026-12-11",
     precision: "day",
@@ -2814,6 +2837,42 @@ export const TIMELINE: readonly TimelineEvent[] = [
     },
     sources: [
       { label: "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6", url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" },
+    ],
+  },
+  {
+    id: "2026-openai-voyager",
+    date: "2026-12-21",
+    precision: "day",
+    title: {
+      ja: "OpenAI、強力なAIを限られた組織にだけ渡す「Voyager」を開始",
+      en: "OpenAI Starts Voyager, Giving Selected Organizations Its Most Capable AI",
+    },
+    summary: {
+      ja: "OpenAIが、選んだ企業や研究機関に新しいAIを先に使わせる取り組み「Voyager」を始め、最初のモデル「GPT-Ada」を渡した。自社の基準で、サイバー攻撃に使える力が最も高い段階に達したと判定している。用途ごとに許可を出し、危険と対策を確かめながら範囲を広げるとしており、一般の利用者は使えない。",
+      en: "OpenAI began Voyager, a program that gives selected companies and research organizations early access to new AI, starting with a model called GPT-Ada. By the company's own framework, its ability to be used in cyberattacks reaches the highest level. Access is granted for specific uses and will widen as risks and safeguards are checked; the general public cannot use it.",
+    },
+    sources: [
+      { label: "OpenAI: Voyager", url: "https://openai.com/index/voyager/" },
+      { label: "New AI Models: December 2026 release log", url: "https://newaimodels.org/releases/2026-12" },
+    ],
+  },
+  {
+    id: "2026-gemini-cryptanalysis-safeguards",
+    date: "2026-12-27",
+    precision: "day",
+    title: {
+      ja: "Google、暗号を破る手伝いをGeminiに断らせるしくみを導入",
+      en: "Google Makes Gemini Refuse to Help Break Widely Used Cryptography",
+    },
+    summary: {
+      ja: "Googleが、広く使われている暗号を破ることや弱めることへの協力を、最新のGeminiに断らせるしくみを入れ始めた。AIによって、いまの暗号が破られる危険が早まっているためだという。教科書の範囲の学習、新しい暗号への切り替え、守るための作業は、これまでどおり頼める。まちがって断ることがあることも認めた。",
+      en: "Google began adding safeguards that make its latest Gemini models refuse to help break or weaken widely used cryptography, saying that AI is speeding up the risk to today's systems. Textbook study, moving to new cryptography and defensive work remain possible. It acknowledged that the models will sometimes refuse by mistake.",
+    },
+    sources: [
+      {
+        label: "Google DeepMind: Dedicated cryptanalysis safeguards for Gemini (2026-12-27)",
+        url: "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      },
     ],
   },
 ];
